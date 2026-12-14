@@ -87,10 +87,6 @@ aside { display: none; min-height: 0; border: 1px solid var(--line); background:
 .map-actions button { font-size: 12px; }
 .panel { position: absolute; z-index: 650; bottom: 22px; left: 16px; width: min(365px, calc(100% - 80px)); max-height: 65%; overflow: auto; padding: 14px; border: 1px solid #E2E6ED; border-radius: 5px; background: #ffffff; box-shadow: 0 10px 36px #151B2B24; }
 .close { position: sticky; top: 0; z-index: 1; float: right; min-height: 34px; padding: 0 9px; font-size: 23px; }
-.place-image { margin: 0 0 10px; }
-.place-image img { display: block; width: 100%; height: 120px; object-fit: cover; border-radius: 3px; }
-.place-image figcaption { margin-top: 4px; font: 10px var(--mono); color: var(--muted); }
-.place-image a { color: inherit; }
 .panel h2 { margin: 6px 0; font-size: 23px; line-height: 1.12; }
 .panel h2 { overflow-wrap: anywhere; }
 .help { color: var(--muted); font-size: 12px; margin: 6px 0; }
@@ -115,7 +111,6 @@ aside { display: none; min-height: 0; border: 1px solid var(--line); background:
   .list-mode .map-wrap { display: none; }
   .panel { left: 6px; bottom: 18px; width: calc(100% - 48px); max-height: 58%; padding: 11px; }
   .panel h2 { font-size: 19px; }
-  .place-image img { height: 86px; }
 }
 .toolbar,.row,.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
 .toolbar,.row{justify-content:space-between}
@@ -137,11 +132,10 @@ dialog h2{margin:0 0 15px;letter-spacing:-.04em}
 #matches{max-height:160px;overflow:auto}
 .cluster,.number{display:grid;place-items:center;background:var(--accent);border:2px solid #ffffff;box-shadow:0 0 0 3px #245BFF22;border-radius:100%;color:#ffffff;font:700 13px var(--mono)}
 .cluster.done{background:#1543D9;color:#ffffff;border-color:var(--seen);box-shadow:none}
-.number{background:#fff;color:var(--ink);border-color:#245BFF}
+.number{background:#fff;color:var(--ink);border-color:#245BFF;white-space:nowrap;border-radius:20px}
 #tripKey{position:absolute;bottom:22px;left:8px;z-index:470;max-width:calc(100% - 70px);background:#fffffffa;padding:8px;font-size:12px;border-radius:6px}
 #tripKey button{font-size:12px;padding:5px;min-height:32px}
 .panel{max-height:82%;border-radius:10px}
-.place-image img{height:160px}
 :root{--surface:#ffffff;--panel:#F5F7FA;--line:#E2E6ED;--ink:#151B2B;--muted:#626D80;--accent:#245BFF;--seen:#1543D9;--shadow:0 6px 24px #151B2B24,0 1px 3px #151B2B24}
 body,button,input,select,.leaflet-container,.tools button,.row button,.links button,.cluster,.number{font-family:Onest,system-ui,sans-serif}
 body{overflow:hidden;font-variant-numeric:tabular-nums}
@@ -200,9 +194,6 @@ aside{background:#ffffff;border:0;border-right:1px solid var(--line);padding-top
 .panel,dialog{background:#ffffff;border:1px solid #E2E6ED;border-radius:20px;box-shadow:var(--shadow);padding:20px;scrollbar-width:thin;scrollbar-color:#E2E6ED transparent;overscroll-behavior:contain}
 .panel{left:24px;bottom:24px;max-height:calc(100% - 104px);width:388px}
 .close{display:flex;border-radius:50%;width:36px;min-height:36px;background:#fffffffa;backdrop-filter:blur(8px);padding:0;top:0;margin:-6px -6px -30px 0}
-.place-image{margin:-20px -20px 16px;position:relative}
-.place-image img{height:200px;border-radius:0}
-.place-image figcaption{position:absolute;inset:auto 0 0;padding:8px 16px;background:#151B2Bcc;color:white;font:11px Onest,sans-serif}
 .panel h2{font-size:24px;letter-spacing:-.04em;margin:6px 30px 8px 0;outline:none}
 .links{gap:8px;margin:16px 0 12px}
 .links a,.links .route,.links button{font-size:13px;padding:8px 12px;line-height:1.3}
@@ -255,8 +246,6 @@ dialog h2{font-size:26px;margin:0 0 24px}
 .layout.list-mode .workspace{grid-template-columns:1fr}
 aside{padding:0}
 .panel{left:0;bottom:0;width:100%;border-radius:20px 20px 0 0;max-height:72%;padding:16px}
-.place-image{margin:-16px -16px 12px}
-.place-image img{height:clamp(112px,20dvh,184px)}
 .map-actions{right:10px;bottom:118px}
 .leaflet-right .leaflet-control-zoom{margin-right:10px;margin-bottom:8px}
 dialog{padding:18px;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;max-height:93dvh;padding-bottom:max(20px,env(safe-area-inset-bottom))}
@@ -266,15 +255,11 @@ dialog{padding:18px;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px
 @media(max-width:365px){.filters .dot{display:none}.filters button{font-size:12px}.brand{gap:4px}.brand svg{width:21px}.top{padding-inline:8px;gap:6px 3px}.tools,.toolbar{padding-inline:8px}}
 @media(max-height:500px) and (orientation:landscape){.top{display:flex;min-height:0;padding:4px 8px}.lookup{width:28%}.brand{font-size:14px}.tools,.toolbar{position:absolute;top:6px;padding:0;background:transparent}.tools{display:flex}.filters button,.tools button{font-size:12px;padding-inline:6px}.panel{max-height:96%;width:360px;bottom:0}.layout.list-mode aside{padding-top:60px}}
 .panel .close{margin:0 0 -36px;top:0;position:sticky}
-.panel .place-image{margin-top:-20px}
-.panel:has(.place-image:not([hidden])){padding-top:0}
-.panel:has(.place-image:not([hidden])) .place-image{margin-top:0}
-.panel:has(.place-image:not([hidden])) .close{transform:translateY(12px);top:0}
 .panel .links{display:grid;grid-template-columns:auto 1fr 40px;gap:6px}
 .panel .links>*{padding:8px;white-space:nowrap;min-width:0}
 .panel #photos{background:#F5F7FA;border:1px solid var(--line);color:#151B2B}
 .panel #photos:hover{background:#E2E6ED}
-@media(max-width:760px){.map-actions{top:12px;bottom:auto}.panel .links>*{font-size:clamp(11px,3.35vw,13px);padding:6px}.panel .links a{gap:4px}.panel .links{grid-template-columns:auto 1fr 40px}.panel .place-image{margin-top:0}}
+@media(max-width:760px){.map-actions{top:12px;bottom:auto}.panel .links>*{font-size:clamp(11px,3.35vw,13px);padding:6px}.panel .links a{gap:4px}.panel .links{grid-template-columns:auto 1fr 40px}}
 @media(max-width:360px){.panel .links .route svg{display:none}.panel{padding-inline:12px}}
 /* Native modal layer keeps Leaflet controls below the active sheet. */
 dialog.panel{position:fixed;inset:auto auto 24px 24px;margin:0;max-height:calc(100dvh - 64px);max-width:calc(100vw - 48px)}
@@ -333,7 +318,6 @@ body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--ac
  #panel .links .route{background:#F5F7FA;color:#151B2B;border:1px solid #E2E6ED;font-weight:500}
  #panel .links .route:hover{background:#E2E6ED}
  #panel #name{font-size:clamp(21px,1.8vw,26px)}
- #panel .place-image img{height:clamp(154px,23vh,240px)}
  #panel #conditions{background:#EAF0FF;padding:14px;border:0;border-radius:14px;margin:18px 0}
  #panel #sun{line-height:1.8}
  #panel .golden{display:flex;width:fit-content}
@@ -423,7 +407,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
 #tripActions svg,#suggest svg{width:20px;height:20px}
 #panel .sheetHead{padding-block:10px}
 #panel .sheetBody{padding-top:18px}
-#panel #placeImage{margin:-18px calc(-1 * var(--pad)) 18px}
 #panel #name{margin:0;line-height:1.2;font-size:clamp(20px,1.7vw,24px);overflow-wrap:anywhere;max-height:24dvh;overflow:auto}
 #panel #blurb{font-size:16px;line-height:1.5}
 #panel #access,#panel .help,#panel #sun,#panel #sun b,#panel #sky{font-size:14px;line-height:1.5}
@@ -514,7 +497,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
 .pin::after{box-shadow:0 1px 5px #151B2B40}
 .pin.visited::after{background:white;border-color:var(--seen)}
 .filters button[aria-pressed=true] .count{color:inherit}
-.place-image figcaption a{color:white;text-decoration:underline}
 .search::placeholder{color:var(--muted);opacity:1}
 .search:focus{border-color:var(--accent)}
 dialog[open]{box-shadow:0 18px 60px #151B2B26}
@@ -784,10 +766,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
       <dialog id="panel" class="panel" aria-labelledby="name">
         <header class="sheetHead"><h2 id="name" tabindex="-1"></h2><button class="close" id="close" aria-label="Закрыть карточку"><i data-icon="x"></i></button>
         </header><div class="sheetBody" id="placeBody">
-        <figure id="placeImage" class="place-image" hidden>
-          <img id="image" alt="">
-          <figcaption><a id="credit" target="_blank" rel="noopener"></a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> · кадрировано</figcaption>
-        </figure>
 
 
         <div id="evDetails" hidden>  <div id="evMeta"></div>
@@ -801,7 +779,7 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
   <div id="evMessage" role="status"></div>
 </div><div id="placeDetails">
         <button id="visit" type="button" aria-pressed="false">Посетил</button>
-        <small id="visitHint" aria-live="polite"></small><div id="precision" class="help"></div>
+        <small id="visitHint" role="status" aria-live="polite"></small><div id="precision" class="help"></div>
         <div class="links"><button id="add">Добавить в маршрут</button>
           <a id="route" class="route" target="_blank" rel="noopener">Маршрут ↗</a>
           <a id="photos" target="_blank" rel="noopener" aria-label="Фото места" title="Фото места"><i data-icon="image"></i></a>
@@ -825,11 +803,11 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <div class="row"><label>Старт и финиш<select id="origin"><option value="">Калининград</option><option value="gps">Моё положение</option></select></label>
 <label>За рулём<select id="budget"><option value="60">До 1 ч</option><option value="90">До 1 ч 30 мин</option><option value="120">До 2 ч</option><option value="180">До 3 ч</option><option value="240">До 4 ч</option><option value="360">До 6 ч</option><option value="9999" selected>Без лимита</option></select></label></div>
 <div class="row"><label>Места<select id="scope"><option value="unvisited">Не был</option><option value="all">Все</option><option value="visited">Был</option></select></label></div>
-<div class="help">Подберём до трёх остановок с учётом погоды. Считаем дорогу туда и обратно без пробок и времени на осмотр.</div>
+<div class="help">Автоподбор: до трёх мест с учётом текущей погоды. События добавляйте вручную из афиши. Считаем дорогу туда и обратно без пробок и времени на осмотр.</div>
 <button class="primary" id="suggest"><i data-icon="route"></i><span id="suggestLabel">Подобрать поездку</span></button>
 <div class="hint" id="replaceHint" hidden>Новый подбор заменит текущие остановки.</div>
 </details>
-<div id="summary" role="status" aria-live="polite"></div>
+<div id="summary" tabindex="-1" role="status" aria-live="polite"></div>
 <div class="row" id="stopHead"><h3>Остановки</h3><button id="emptyTrip">Очистить</button></div>
 <div class="hint" id="manualHint">Добавьте до шести мест вручную или выберите «Подобрать поездку».</div>
 <div id="stops"></div>
@@ -854,7 +832,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 const SEED = [{"id":"p1","name":"Зеленоградск","category":"Побережье","lat":54.959,"lon":20.475,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p2","name":"Светлогорск","category":"Побережье","lat":54.943,"lon":20.151,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p3","name":"Донское","category":"Побережье","lat":54.939,"lon":19.96,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p4","name":"Янтарный","category":"Побережье","lat":54.871,"lon":19.939,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p5","name":"Балтийск","category":"Побережье","lat":54.645,"lon":19.892,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p6","name":"Балтийская коса","category":"Природа","lat":54.62,"lon":19.87,"note":"На косу из Балтийска ходит паром. Расписание и условия перевозки автомобиля публикует оператор.\n\nИсточники:\nhttps://baltparom.ru/\nhttps://visit-kaliningrad.ru/info/how-to-get/kak-dobratsya-na-baltiyskuyu-kosu.php","approx":true,"status":"unvisited","date":""},{"id":"p7","name":"Куршская коса","category":"Природа","lat":55.15,"lon":20.85,"note":"Коса входит в национальный парк. Правила, льготы и билеты опубликованы на сайте парка.\n\nИсточники:\nhttps://park-kosa.ru/pravila-poseshheniya\nhttps://park-kosa.ru/stoimost-uslug-i-lgotyi","approx":true,"status":"unvisited","date":""},{"id":"p8","name":"Светлый","category":"Город","lat":54.677,"lon":20.135,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p9","name":"Заливино","category":"Побережье","lat":54.902,"lon":20.899,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p10","name":"Полесск","category":"Город","lat":54.862,"lon":21.102,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p11","name":"Советск","category":"Город","lat":55.081,"lon":21.888,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p12","name":"Черняховск","category":"Город","lat":54.631,"lon":21.811,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p13","name":"Правдинск","category":"Город","lat":54.443,"lon":21.018,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p14","name":"Мамоново","category":"Город","lat":54.464,"lon":19.94,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p15","name":"Багратионовск","category":"Город","lat":54.386,"lon":20.64,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p16","name":"Гусев","category":"Город","lat":54.592,"lon":22.201,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p17","name":"Гвардейск","category":"Город","lat":54.647,"lon":21.071,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p18","name":"Знаменск","category":"Город","lat":54.616,"lon":21.227,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p19","name":"Замок Бальга","category":"Руины","lat":54.552555,"lon":19.969368,"note":"Сохранились руины форбурга. Метка стоит у руин; последние метры маршрута могут быть пешими.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/castles/castle-balga/\nhttps://kenigo.ru/galereya/zamok-balga/","approx":false,"status":"unvisited","date":""},{"id":"p20","name":"Виштынецкое озеро","category":"Природа","lat":54.451787,"lon":22.700753,"note":"Ориентир на российском берегу у посёлка Ягодное. Это пограничная зона и национальный парк. До поездки проверьте требования к документам, пропускам и разрешению на посещение на сайте парка.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/nature/vishtynetskoe-ozero/\nhttps://www.vishtynets.park-kosa.ru/gostyam-regiona.html\nhttps://vishtynets.park-kosa.ru/oformlenie-elektronnyix-propuskov.html\nhttps://www.openstreetmap.org/node/6578074685","approx":true,"status":"unvisited","date":""},{"id":"p21","name":"Кирха Меляукен · Залесье","category":"Архитектура","lat":54.84261,"lon":21.521155,"note":"Кирха в Залесье. Для съёмки ориентируйся на фасад. Подтверждённого регулярного доступа внутрь нет.\n\nИсточники:\nhttps://visitprussia.com/map/mehlauken_kirche/","approx":false,"status":"unvisited","date":""},{"id":"p22","name":"Железнодорожный","category":"Город","lat":54.36,"lon":21.305,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"p23","name":"Шлюз № 5 Мазурского канала · Озерки","category":"Инженерное","lat":54.398,"lon":21.4006,"note":"Шлюз Георгенфельде в Озерках Правдинского округа. Работает как туристический объект, с кафе и парковкой. Расписание и билеты у оператора.\n\nИсточники:\nhttps://www.georgenfelde.ru/\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/shlyuz-5-mazursokgo-kanala/","approx":true,"status":"unvisited","date":""},{"id":"p24","name":"Светлая башня · Светлое","category":"Архитектура","lat":54.5799,"lon":20.35896,"note":"Арт-студия в исторической водонапорной башне Коббельбуде у станции Светлое. Выставки, экскурсии и условия посещения публикует сама студия.\n\nИсточники:\nhttps://svetlayabashnya.ru/\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/khudozhestvennaya-studiya-svetlaya-bashnya/","approx":false,"status":"unvisited","date":""},{"id":"p25","name":"Башенный водосброс","category":"Инженерное","lat":null,"lon":null,"note":"Не удалось однозначно определить, какой именно водосброс был посещён. Возможный вариант — башенный водовыпуск Правдинской ГЭС-3 на Лаве. Метки пока нет.","approx":false,"status":"unvisited","date":""},{"id":"p26","name":"Токаревский железнодорожный мост · Красная","category":"Инженерное","lat":54.416484,"lon":22.397397,"note":"Пятиарочный железнодорожный мост через Красную возле Токаревки. Для съёмки выбирай разрешённый подход с берега. Если маршрут проходит по нацпарку, действуют его правила.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/bridges/zheleznodorozhnyy-most-cherez-reku-krasnuyu/\nhttps://yandex.ru/maps/org/zheleznodorozhny_arochny_most/140324971303/\nhttps://vishtynets.park-kosa.ru/rules.html","approx":false,"status":"unvisited","date":""},{"id":"p27","name":"Ворота усадьбы в поле","category":"Руины","lat":null,"lon":null,"note":"Ворота имения Перкаллен у Ольховатки существуют, но связь с этой записью не подтверждена. Метки пока нет.\n\nИсточники:\nhttps://yandex.ru/maps/org/vorota_imeniya_perkallen/107872212841/","approx":false,"status":"unvisited","date":""},{"id":"p28","name":"Замок Рагнит · Неман","category":"Архитектура","lat":55.039007,"lon":22.029886,"note":"Ул. Победы, 47. Двор и подвалы посещают с экскурсией по предварительной записи. Часть замка реставрируется.\n\nИсточники:\nhttps://dh39.ru/замок-рагнит/\nhttps://visit-kaliningrad.ru/entertainment/sights/castles/zamok-ragnit/","approx":false,"status":"unvisited","date":""},{"id":"p29","name":"Башня Бисмарка · Горино","category":"Руины","lat":55.020147,"lon":22.115293,"note":"Башня в Горино на реставрации. На 7 ноября 2026 публичное открытие и подъём не подтверждены.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/bashnya-bismarka/\nhttps://kaliningrad-news.ru/society/2026/11/05/109729.html","approx":false,"status":"unvisited","date":""},{"id":"p30","name":"Кирха Патерсвальде · Большая Поляна","category":"Архитектура","lat":54.594502,"lon":21.215083,"note":"Кирха используется для выставок и событий арт-резиденции «Суходолье». Для интерьера сверяй афишу или договаривайся с организаторами. Для съёмки снаружи — шпиль и кирпичный фасад.\n\nИсточники:\nhttps://visitprussia.com/map/paterswalde_kirche/\nhttps://visit-kaliningrad.ru/news/PremiyaTurizmbudushchego2026/","approx":true,"status":"unvisited","date":""},{"id":"p31","name":"Гросс-Вонсдорф · Курортное","category":"Руины","lat":54.469749,"lon":21.12248,"note":"Сохранились надвратная башня и фундаменты замка. Вход в башню и подъём не подтверждены.\n\nИсточники:\nhttps://visitprussia.com/map/burg_gross_wohnsdorf/","approx":false,"status":"unvisited","date":""},{"id":"p32","name":"Кирха Алленбург · Дружба","category":"Архитектура","lat":54.490283,"lon":21.196383,"note":"Знаменское шоссе, 2. В кирхе есть музей. По данным ТИЦ, в ноябре–марте обычно открыта по выходным, в будни — по запросу. Расписание на сайте кирхи отличается. Контакт: +7 906 238-78-07.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirha-allenburg/\nhttps://allenburg.ru/kak-dobratsya","approx":false,"status":"unvisited","date":""},{"id":"p33","name":"Озёрск","category":"Город","lat":54.41,"lon":22.012,"note":"Метка обозначает город. Для съёмки — Озёрская ГЭС на Анграпе с моста и кирха Даркемена. ГЭС действующая, свободный вход внутрь не подтверждён.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/ozerskaya-gidroelektrostantsiya/\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirha-darkemen/","approx":true,"status":"unvisited","date":""},{"id":"castle-kaymen","name":"Замок Каймен · Заречье","category":"Руины","lat":54.784507,"lon":20.887089,"note":"Руины орденского замка у дороги в южной части Заречья. Источники:\nhttps://k39.online/zamok-kaimen\nhttps://yandex.ru/maps/org/zamok_kaymen/138745498657/","approx":false,"status":"unvisited","date":""},{"id":"kirha-botenen","name":"Кирха Ботенена · Тростники","category":"Руины","lat":54.798752,"lon":20.878379,"note":"Руины приходской кирхи Каймена на кладбище в посёлке Тростники. Сохранились башня без шпиля и фрагменты стен.\n\nИсточник:\nhttps://visitprussia.com/map/kaimen_kirche/","approx":false,"status":"unvisited","date":""},{"id":"filinskaya-bay","name":"Филинская бухта · верхняя смотровая","category":"Природа","lat":54.94677,"lon":20.02805,"note":"Для съёмки — дуга бухты, прибой и лесистый обрыв. Подъезд со стороны Флотской улицы в Приморье. Снимать лучше с тропы, подальше от края. Часть берега занята стройкой.\n\nИсточники:\nhttps://k39.online/filinskaya-bukhta\nhttps://yandex.ru/maps/org/filinskaya_bukhta/29942403269/","approx":false,"status":"unvisited","date":""},{"id":"krone-forest-park","name":"Лесопарк Теодора Кроне · Калининград","category":"Природа","lat":54.719933,"lon":20.427852,"note":"Для съёмки — ручей на дне оврага, старые деревья и влажная листва. Начать прогулку можно со стороны пересечения Химической улицы и Тенистой аллеи.\n\nИсточники:\nhttps://day-off39.ru/otdykh-v-kaliningrade-i-oblasti/kaliningrad/park-imeni-teodora-krone\nhttps://yandex.ru/maps/org/lesopark_imeni_teodora_krone/86277934952/","approx":true,"status":"unvisited","date":""},{"id":"sokolniki-beach","name":"Пляж Сокольники · Балтийское море","category":"Природа","lat":54.937441,"lon":20.36469,"note":"Для съёмки — рябь на песке, дюны и сосны за береговой полосой. Выход к морю со стороны остановочного пункта Сокольники-Новые.\n\nИсточники:\nhttps://turkaliningrad.ru/plyaji/plyazh-v-sokolnikakh/\nhttps://yandex.ru/maps/org/plyazh/203178253631/","approx":true,"status":"unvisited","date":""},{"id":"ashmann-park","name":"Парк Макса Ашманна · Калининград","category":"Природа","lat":54.74901,"lon":20.51528,"note":"Для съёмки — отражения в Лесном озере, камыши и лиственные аллеи. Начать прогулку можно со стороны Малой Лесной улицы.\n\nИсточники:\nhttps://www.klgd.ru/city/tourism/sights_k/detail.php?ID=176868\nhttps://www.klgd.ru/activity/municipal_services/improvement/komfortnaya-sreda/blagoustroystvo-obektov-v-2023-godu/park-im-maksa-ashmanna.php","approx":true,"status":"unvisited","date":""},{"id":"blue-lakes-pribrezhny","name":"Голубые озёра · Калининград","category":"Природа","lat":54.656861,"lon":20.377833,"note":"Для съёмки — заросли у воды и отражения в небольших заливах. Для подъезда ориентируйся на оборудованную площадку со стороны Прибрежного, указанную на сайте турцентра.\n\nИсточники:\nhttps://visit-kaliningrad.ru/tourism/plyazhi/golubye-ozera/\nhttps://istok39.ru/golub_ozera","approx":true,"status":"unvisited","date":""},{"id":"shenfliz-lake","name":"Озеро Шенфлиз · Калининград","category":"Природа","lat":54.664444,"lon":20.536389,"note":"Для съёмки — лодочные причалы, отражения и низкие облака над водой. Подход к берегу со стороны улицы Дзержинского.\n\nИсточники:\nhttps://day-off39.ru/otdykh-v-kaliningrade-i-oblasti/kaliningrad/ozero-shenflis\nhttps://www.klgd.ru/press/news/detail.php?ID=100036405","approx":true,"status":"unvisited","date":""},{"id":"pilkopa-trail","name":"Экотропа «Пилкопа» · Морское","category":"Природа","lat":55.231529,"lon":20.914289,"note":"Для съёмки — сосны на дюне, деревянный настил и панорама моря и залива. Метка у музея в Морском, через который проходит тропа. Вход на тропу свободный, для въезда в нацпарк действуют его правила.\n\nИсточники:\nhttps://morskoe.museum/visit\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/istoriko-etnograficheskiy-muzey-v-morskom-i-ekotropa-pilkopa/","approx":true,"status":"unvisited","date":""},{"id":"kornevka-river","name":"Берег Корневки · Корнево","category":"Природа","lat":54.450555,"lon":20.29463,"note":"Для съёмки — течение, камни и деревья над водой. Ориентир для подхода — старая водяная мельница Цинтена. Снимай с берега, здание и плотину обходи снаружи.\n\nИсточники:\nhttps://www.archaeology39.ru/nashi-proektyi/arxeologicheskie-issledovaniya-v-pos-kornevo-czinten\nhttps://www.velozapad.ru/announcements\nhttps://yandex.ru/maps/org/vodyanaya_melnitsa_tsintena/126315926512/","approx":true,"status":"unvisited","date":""},{"id":"pravdinsk-lava-footbridge","name":"Подвесной мост через Лаву · Правдинск","category":"Инженерное","lat":54.436236,"lon":21.01291,"note":"С берега можно снять тросы и деревянный настил на фоне воды и леса. Ориентир — переулок Черняховского. Для кадра с мостом переходить на другой берег не требуется.\n\nИсточники:\nhttps://tempwilzze.bridgemeister.com/bridge.php?bid=6730\nhttps://yandex.ru/maps/org/podvesnoy_most/63477371258/","approx":false,"status":"unvisited","date":""},{"id":"polessk-eagle-bridge","name":"Орлиный мост через Дейму · Полесск","category":"Инженерное","lat":54.864167,"lon":21.114722,"note":"С набережной сними мост в профиль с отражением в Дейме, а на 135 мм — детали старых разводных механизмов. Ориентир — мост у Заречной улицы.\n\nИсточники:\nhttps://www.komandirovka.ru/sights/polessk/orlinyiy-most/\nhttps://yandex.ru/maps/org/orliny_most_razvodnyye_mekhanizmy/217381176415/","approx":false,"status":"unvisited","date":""},{"id":"golovkino-polessky-canal","name":"Берег Полесского канала · Головкино","category":"Природа","lat":54.975716,"lon":21.282316,"note":"Для съёмки — туман над прямым каналом, камыш и лодки, если будут на воде. Метка показывает участок канала рядом с посёлком. Ориентир для выезда — Головкино, где в октябре 2026 открыли новый мост через Немонин.\n\nИсточники:\nhttps://waterresources.ru/kanaly/polesskiy-kanal/\nhttps://fishing-report.ru/34796/\nhttps://kgd.ru/news/society/item/119369-v-polesskom-okruge-otkryli-dvizhenie-po-novomu-mostu-cherez-reku-nemonin","approx":true,"status":"unvisited","date":""},{"id":"rybachy-pier","name":"Пирс в Черногорской бухте · Рыбачий","category":"Побережье","lat":55.156615,"lon":20.855765,"note":"Для съёмки — залив, линии причала, лодки и декоративный маяк. Метка поставлена на пирс из официального пешеходного маршрута нацпарка. Для въезда на Куршскую косу действуют правила парка.\n\nИсточники:\nhttps://park-kosa.ru/ot-rossittena-do-ryibachego.pdf\nhttps://visit-kaliningrad.ru/blog/mayaki-kaliningradskoy-oblasti/","approx":false,"status":"unvisited","date":""},{"id":"rossitten-forest-trail","name":"Экотропа «Росситтенский лес» · Рыбачий","category":"Природа","lat":55.159863,"lon":20.841719,"note":"Для съёмки — длинная перспектива лесной просеки, стволы и смена света на выходе к морю. Метка стоит у старта на морской стороне шоссе, рядом с остановкой «Посёлок Рыбачий».\n\nИсточники:\nhttps://www.park-kosa.ru/rossittenskiy-les-28ekologicheskaya-tropa29\nhttps://ecotropy.ru/catalog/kaliningradskaya-oblast/rossittenskiy-les/","approx":false,"status":"unvisited","date":""},{"id":"brachert-cliff-trail","name":"Тропа Брахерта над морем · Отрадное","category":"Природа","lat":54.940819,"lon":20.116747,"note":"Для съёмки — стволы над обрывом, море сквозь ветки и ритм волнорезов. Метка у дома-музея в Отрадном, западного конца прогулки из Светлогорска. Снимай с верхней тропы и оборудованных видовых площадок.\n\nИсточники:\nhttps://kgdmore.ru/brakhert-otradnoe.html\nhttps://www.svetlogorsk-tourism.ru/health/trails/marshrut-5/\nhttps://yandex.ru/maps/org/dom_muzey_germana_brakherta/1019700973/","approx":true,"status":"unvisited","date":""},{"id":"zabava-river-mouth","name":"Устье реки Забавы · Куликово","category":"Побережье","lat":54.941072,"lon":20.311672,"note":"Для съёмки — линия речного устья на песке и контраст спокойной воды с прибоем. Подойди по береговой велодорожке или со стороны Дорожной улицы. Метка стоит у самого устья.\n\nИсточники:\nhttps://www.plantarium.ru/lang/en/page/landscape/id/86355.html\nhttps://ruwest.ru/news/147208/","approx":false,"status":"unvisited","date":""},{"id":"svetly-marine-canal-walk","name":"Набережная морского канала · Светлый","category":"Побережье","lat":54.670909,"lon":20.138378,"note":"Для съёмки — широкая линия канала, суда на дальнем плане и огни у воды в сумерках. Ориентир — прогулочная зона на Набережной улице.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/naberezhnaya-v-gorode-svetlyy/\nhttps://kedo.ru/svetlaya-naberezhnaya/","approx":true,"status":"unvisited","date":""},{"id":"znamensk-lava-mouth","name":"Слияние Лавы и Преголи · Знаменск","category":"Природа","lat":54.620486,"lon":21.226886,"note":"Для съёмки — два направления речного русла, прибрежные ивы и отражения. Метка у слияния рек. Подъездной ориентир — Набережная, 2А, у фермы Тюниных.\n\nИсточники:\nhttps://www.plantarium.ru/lang/en/page/landscapes/point/13022.html\nhttps://visit-kaliningrad.ru/food/ferma-tyuninykh/","approx":true,"status":"unvisited","date":""},{"id":"lake-sinyavino","name":"Синявинское озеро · у Янтарного","category":"Природа","lat":54.879203,"lon":19.943404,"note":"Озеро в бывшем янтарном карьере. Для съёмки — вода и крутые берега. У оборудованных зон и частных участков берега разные условия доступа.\n\nИсточники:\nhttps://www.yantarkld.ru/tourist/mesta/ozero-yantarnoe/","approx":true,"status":"unvisited","date":""},{"id":"zinten-water-tower","name":"Водонапорная башня Цинтена · Корнево","category":"Архитектура","lat":54.445831,"lon":20.289475,"note":"Историческая водонапорная башня в Корнево.\n\nИсточники:\nhttps://yandex.ru/maps/org/vodonapornaya_bashnya_tsintena/20273891414/\nhttps://commons.wikimedia.org/wiki/Category:Kornevo_water_tower","approx":false,"status":"unvisited","date":""},{"id":"kirha-gross-legitten","name":"Кирха Гросс-Легиттен · Тургенево","category":"Архитектура","lat":54.843865,"lon":21.024532,"note":"Кирха в Тургенево, с памятником погибшим в Первой мировой на фасаде. Условия доступа внутрь уточняй перед поездкой.\n\nИсточники:\nhttps://visit-kaliningrad.ru/excursions/dorogoy-pervykh-pereselentsev-labiau-i-valdvinkel/\nhttps://yandex.by/maps/org/kirkha_gross_legitten/136798495892/","approx":false,"status":"unvisited","date":""},{"id":"labiau-brewery-polessk","name":"Пивоварня Лабиау · Полесск","category":"Архитектура","lat":54.85982,"lon":21.112117,"note":"Историческая пивоварня Альберта Бланкенштейна. Рабочая улица, 5.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/gorodskie-zdaniya/pivovarnya-alberta-blankenshteyna/\nhttps://kenigo.ru/galereya/pivovarnya-v-polesske/","approx":false,"status":"unvisited","date":""},{"id":"millenium-tumanovka","name":"База отдыха «Миллениум» · Тумановка","category":"База отдыха","lat":54.635959,"lon":20.94403,"note":"Гвардейская улица, 35.\n\nИсточники:\nhttps://millenium39.ru/\nhttps://yandex.com/maps/org/millenium/189917425420/","approx":false,"status":"unvisited","date":""},{"id":"linkenhof-vesyoly","name":"База отдыха «Линкенхоф» · Весёлый","category":"База отдыха","lat":54.63727,"lon":20.96034,"note":"Турбаза у посёлка Весёлый.\n\nИсточники:\nhttps://linkenhof.ru/rules\nhttps://yandex.com/maps/org/linkenkhof/219286425448/","approx":false,"status":"unvisited","date":""},{"id":"semiklyuchye-krasnolesye","name":"Семиключье · истоки Синей","category":"Природа","lat":54.395057,"lon":22.374012,"note":"Для съёмки — родники, ручей и старая липовая аллея. Метка стоит у эколого-исторического музея на Школьной, 5А, как ориентир в Краснолесье. К родникам иди по указателям экотропы «Как рождается река». Для посещения нацпарка проверь билет и границы доступной зоны.\n\nИсточники:\nhttps://visit-kaliningrad.ru/blog/krasnolesye/\nhttps://vishtynets.park-kosa.ru/map.html\nhttps://yandex.com/maps/org/vishtynetskiy_ekologo_istoricheskiy_muzey/1057994910/","approx":true,"status":"unvisited","date":""},{"id":"rybnoye-lake-lesistoye","name":"Озеро Рыбное · Лесистое","category":"Природа","lat":54.422188,"lon":22.589072,"note":"Для съёмки — вид на озеро и холмистые гряды со стороны Лесистого. Метка обозначает водоём. Подъезд и доступ к берегу сверяй по карте нацпарка.\n\nИсточники:\nhttps://istok39.ru/ozero_rubmoye_park\nhttps://visit-kaliningrad.ru/blog/krasnolesye/\nhttps://vishtynets.park-kosa.ru/map.html","approx":true,"status":"unvisited","date":""},{"id":"protochnoye-lake-borovikovo","name":"Озеро Проточное · Боровиково","category":"Природа","lat":54.401667,"lon":22.608889,"note":"Ледниковое озеро и лесной берег. Метка обозначает водоём. Вход на пеший маршрут со стороны Боровиково ищи по схеме нацпарка. Готовность настилов и состояние тропы уточни перед выездом.\n\nИсточники:\nhttps://www.geonames.org/search.html?q=Kaliningrad%2C+Russia&startRow=50\nhttps://vishtynets.park-kosa.ru/map.html\nhttps://ruwest.ru/news/161708/","approx":true,"status":"unvisited","date":""},{"id":"dozor-hill-vishtynets","name":"Гора Дозор · Виштынецкий нацпарк","category":"Природа","lat":54.422222,"lon":22.546667,"note":"Для съёмки — лесная тропа и перепады рельефа. Метка на вершине. Начало пешего маршрута и открытые участки сверяй со схемой нацпарка. Готовность настилов и состояние тропы уточни перед выездом.\n\nИсточники:\nhttps://world-ocean.ru/images/fond-morskoe-nasledie-otechestva/samaya-samaya.pdf\nhttps://vishtynets.park-kosa.ru/map.html\nhttps://ruwest.ru/news/161708/","approx":false,"status":"unvisited","date":""},{"id":"ozyorsk-hydroelectric-station","name":"Озёрская ГЭС · Анграпа","category":"Инженерное","lat":54.40814,"lon":22.01853,"note":"Для съёмки — здание станции и поток Анграпы. Снимай с общедоступного берега или моста. ГЭС действующая. Свободный вход внутрь не подтверждён.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/ozerskaya-gidroelektrostantsiya/\nhttps://kgdmore.ru/ozyorsk-darkemen-putevoditel.html\nhttps://ru.aroundus.com/p/9406968-oziorskaia-ges","approx":false,"status":"unvisited","date":""},{"id":"sheshupe-dam-krasnoznamensk","name":"Плотина на Шешупе · Краснознаменск","category":"Инженерное","lat":54.947418,"lon":22.492784,"note":"С берега можно снять сброс воды и бетонные конструкции. Доступ непосредственно на сооружение не подтверждён.\n\nИсточники:\nhttps://yandex.com/maps/org/157084386457/\nhttps://world-ocean.ru/images/fond-morskoe-nasledie-otechestva/samaya-samaya.pdf","approx":false,"status":"unvisited","date":""},{"id":"krasnoznamensk-local-museum","name":"Краеведческий музей · Краснознаменск","category":"Музей","lat":54.942095,"lon":22.489321,"note":"Местная история Лазденена и окрестных посёлков. Перед поездкой проверь часы и условия съёмки внутри. Удобно совместить с берегом Шешупе.\n\nИсточник:\nhttps://yandex.com/maps/org/krayevedcheskiy_muzey/79391440719/","approx":false,"status":"unvisited","date":""},{"id":"dobrovolsk-water-tower","name":"Водонапорная башня · Добровольск","category":"Архитектура","lat":54.770336,"lon":22.499493,"note":"Остановка по пути между Гусевом и Краснознаменском. Башню и силуэт снимай снаружи с общедоступной стороны. Доступ внутрь не подтверждён.\n\nИсточник:\nhttps://yandex.com/maps/org/vodonapornaya_bashnya/98897341172/","approx":false,"status":"unvisited","date":""},{"id":"chernyakhovsk-gorodskaya-dolina","name":"Парк «Городская долина» · Черняховск","category":"Природа","lat":54.632502,"lon":21.8052,"note":"Верхнее озеро, отражения, старый мостик и прогулочные дорожки. Подход со стороны Калининградской улицы.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/skvery-i-parki/gorodskoj-park/\nhttps://yandex.com/maps/org/park_gorodskaya_dolina/5355599041/","approx":false,"status":"unvisited","date":""},{"id":"chernyakhovsk-gorbaty-bridge","name":"Горбатый пешеходный мост · Черняховск","category":"Инженерное","lat":54.638952,"lon":21.812518,"note":"Сними профиль пешеходного моста и изгиб реки. Можно совместить с прогулкой по Городской долине.\n\nИсточник:\nhttps://yandex.com/maps/org/gorbaty_peshekhodny_most/151427524479/","approx":false,"status":"unvisited","date":""},{"id":"nesterov-water-tower","name":"Водонапорная башня · Нестеров","category":"Архитектура","lat":54.625837,"lon":22.577732,"note":"Для съёмки — кирпичная башня в старом квартале у улицы Черняховского. Снимай с общедоступной стороны. Вход на башню не подтверждён.\n\nИсточники:\nhttps://yandex.com/maps/org/nesterovskaya_vodonapornaya_bashnya/1035886299/reviews/\nhttps://travelto.ru/cities/rossiya/kaliningradskaya-oblast/nesterov/","approx":false,"status":"unvisited","date":""},{"id":"gusev-pissa-riverside","name":"Набережная Писсы · Гусев","category":"Природа","lat":54.589888,"lon":22.21221,"note":"Метка у Городского парка на Школьной. Отсюда можно пройти вдоль Писсы в сторону Грэсовского леса по городской «Тропе здоровья». Для съёмки — мосты, отражения и длинные планы вдоль реки.\n\nИсточники:\nhttps://www.admgusev.ru/city/turizm/turway/m4.php\nhttps://yandex.com/maps/org/gorodskoy_park/73957093157/","approx":true,"status":"unvisited","date":""},{"id":"gusev-ivanov-museum","name":"Историко-краеведческий музей им. Иванова · Гусев","category":"Музей","lat":54.596386,"lon":22.206055,"note":"Московская, 36А. Для съёмки — фасад и детали старого здания. Часы работы и условия съёмки в залах проверь у музея.\n\nИсточники:\nhttps://gikm.ru/\nhttps://yandex.com/maps/org/gusevsky_istoriko_krayevedchesky_muzey_imeni_a_m_ivanova/1020307741/","approx":false,"status":"unvisited","date":""},{"id":"rudau-melnikovo","name":"Кирха Рудау · парк-музей в Мельниково","category":"Архитектура","lat":54.872309,"lon":20.46044,"note":"Парк-музей в Мельниково. Кирха на реставрации; для съёмки доступны историческая аллея и наружные виды. Режим и условия посещения у ТИЦ.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirkha-rudau-park-muzey/","approx":false,"status":"unvisited","date":""},{"id":"domnovo","name":"Домново","category":"Посёлок","lat":54.4277495,"lon":20.829425,"note":"Посёлок в Правдинском округе. Метка показывает центр посёлка.\n\nИсточник:\nhttps://kgd.2rus.org/domnovo/karta/yandex/","approx":true,"status":"unvisited","date":""},{"id":"kirha-arnau","name":"Кирха Арнау · Родники","category":"Архитектура","lat":54.700669,"lon":20.667169,"note":"Историческая кирха на территории Свято-Екатерининского монастыря. Посещение и съёмку интерьера согласуй с монастырём.\n\nИсточники:\nhttps://ekateriny.cerkov.ru/o-monastyre/restavraciya/\nhttps://visitprussia.com/map/kirche_arnau/","approx":false,"status":"unvisited","date":""},{"id":"bolshoe-mohovoe","name":"Большое Моховое болото · район Громово","category":"Природа","lat":54.965556,"lon":21.413333,"note":"Смотровую площадку демонтировали в 2026 году. Метка обозначает болото, а не вход на тропу. Подход лучше уточнить у местного гида до выезда.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/nature/bolshoe-mokhovoe-boloto/","approx":true,"status":"unvisited","date":""},{"id":"brandenburg-ushakovo","name":"Замок Бранденбург · Ушаково","category":"Руины","lat":54.613786,"lon":20.248424,"note":"Замок в Ушаково у Калининградского залива. Оператор публикует расписание, билеты и информацию о мероприятиях.\n\nИсточники:\nhttps://xn--80abke2bcq.xn--p1ai/\nhttps://visit-kaliningrad.ru/entertainment/sights/castles/castle-brandenburg/","approx":false,"status":"unvisited","date":""},{"id":"castle-neuhausen","name":"Замок Нойхаузен · Гурьевск","category":"Архитектура","lat":54.775218,"lon":20.620051,"note":"В Гурьевске работает музей в отреставрированном замке. Билеты и экскурсии публикует музей.\n\nИсточники:\nhttps://neuhausen.ru/\nhttps://visit-kaliningrad.ru/entertainment/sights/castles/zamok-nojhauzen/","approx":false,"status":"unvisited","date":""},{"id":"castle-schaaken","name":"Замок Шаакен · Некрасово","category":"Архитектура","lat":54.906382,"lon":20.66875,"note":"Музейный комплекс в Некрасово. Для съёмки — руины, двор и экспозиции. Расписание экскурсий и билеты на сайте замка.\n\nИсточники:\nhttps://zamok-shaaken.ru/excursion/","approx":false,"status":"unvisited","date":""},{"id":"castle-waldau","name":"Замок Вальдау · Низовье","category":"Архитектура","lat":54.700504,"lon":20.742975,"note":"Во флигеле работает музей «Вальдавский замок». Доступ в основной корпус и посещение музея уточняй отдельно.\n\nИсточники:\nhttps://ckd-gur.ru/музей-вальдавский-замок/\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/muzey-zamok-valdau/","approx":false,"status":"unvisited","date":""},{"id":"druzhba","name":"Дружба","category":"Посёлок","lat":54.491,"lon":21.194,"note":"Метка обозначает посёлок.","approx":true,"status":"unvisited","date":""},{"id":"georgenburg-stud","name":"Конезавод Георгенбург · Маёвка","category":"Архитектура","lat":54.6634,"lon":21.8036,"note":"Действующий конезавод в Маёвке. Экскурсии и катание по предварительной записи. Съёмку с лошадьми и в конюшнях согласуй при записи.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/activities/horseback-riding/georgenburg-horses/","approx":true,"status":"unvisited","date":""},{"id":"heinrichswalde-slavsk","name":"Кирха Хайнрихсвальде · Славск","category":"Архитектура","lat":55.046664,"lon":21.686974,"note":"Кирха на Советской, 6. Для съёмки — фасад и шпиль. Регулярный доступ внутрь не подтверждён.\n\nИсточники:\nhttps://visitprussia.com/map/heinrichswalde_kirche/","approx":false,"status":"unvisited","date":""},{"id":"kaukehmen-yasnoe","name":"Кирха Каукемена · Ясное","category":"Архитектура","lat":55.174953,"lon":21.54594,"note":"Кирха в Ясном. Муниципалитет планировал благоустроить площадку у здания. Открытие интерьера для посетителей не подтверждено.\n\nИсточники:\nhttps://visitprussia.com/map/kaukehmen_kirche/\nhttps://www.newkaliningrad.ru/news/briefs/community/24152696-mesto-dlya-fotosessiy-vlasti-rasskazali-o-planakh-na-kirkhu-v-poselke-yasnoe.html","approx":false,"status":"unvisited","date":""},{"id":"kirha-alt-lappienen","name":"Кирха Альт-Ляппинен · Большие Бережки","category":"Руины","lat":55.094721,"lon":21.419394,"note":"Руины кирхи в Больших Бережках, у дамбы Матросовки. Подтверждённого организованного посещения внутри руин нет.\n\nИсточники:\nhttps://kenigo.ru/galereya/kirha-alt-lyappinena/","approx":false,"status":"unvisited","date":""},{"id":"kirha-heiligenwalde","name":"Кирха Хайлигенвальде · Ушаково у Преголи","category":"Архитектура","lat":54.680829,"lon":20.83157,"note":"Храм Святого Николая в Ушаково у Преголи, ул. Школьная, 9. Для входа и съёмки интерьера свяжись со смотрителем.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirha-hajligenvalde/\nhttps://visitprussia.com/map/heiligenwalde_kirche/","approx":false,"status":"unvisited","date":""},{"id":"kirha-kumehnen","name":"Кирха Куменен · Кумачёво","category":"Руины","lat":54.820308,"lon":20.212659,"note":"Руины в Кумачёво. Регулярный вход внутрь не подтверждён. Для съёмки — стены и кладка снаружи.\n\nИсточники:\nhttps://visitprussia.com/map/kumehnen_kirche/\nhttps://yandex.com/maps/org/kirkha_kumenena/170175324257/","approx":false,"status":"unvisited","date":""},{"id":"kirha-muehlhausen","name":"Кирха Мюльхаузен · Гвардейское","category":"Архитектура","lat":54.485656,"lon":20.638638,"note":"Кирха Святой Анны в Гвардейском Багратионовского округа. Подтверждённого расписания для посетителей нет.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirha-myulhauzen/\nhttps://visitprussia.com/map/muehlhausen_kirche/","approx":false,"status":"unvisited","date":""},{"id":"kirha-powunden","name":"Кирха Святой Барбары · Повунден · Храброво","category":"Архитектура","lat":54.891281,"lon":20.564131,"note":"Руины кирхи Повунден у Храброво.\n\nИсточники:\nhttps://visitprussia.com/map/powunden_kirche/\nhttps://yandex.ru/maps/org/kirkha_svyatoy_barbary/39000017028/","approx":false,"status":"unvisited","date":""},{"id":"kirha-schaaken","name":"Кирха Шаакен · Жемчужное","category":"Архитектура","lat":54.894862,"lon":20.686572,"note":"Руины кирхи Шаакен у Жемчужного.\n\nИсточник:\nhttps://visitprussia.com/map/schaaken_kirche/","approx":false,"status":"unvisited","date":""},{"id":"kirha-schoenwalde","name":"Кирха Шёнвальде · Ярославское","category":"Руины","lat":54.777248,"lon":20.706695,"note":"Консервируемые руины в Ярославском. Для съёмки — башня и кладка снаружи. Доступ на башню не подтверждён.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirkha-shyenvalde/","approx":false,"status":"unvisited","date":""},{"id":"kirha-tarau","name":"Кирха Тарау · Владимирово","category":"Архитектура","lat":54.55932,"lon":20.53268,"note":"Кирха во Владимирово. Здание восстанавливается. Вход и часы уточняй перед поездкой.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/kirhi/kirha-tarau/","approx":false,"status":"unvisited","date":""},{"id":"lake-marinovo","name":"Озеро Мариново · Пугачёво","category":"Природа","lat":54.414444,"lon":22.508333,"note":"Мариново, или Северное, — лесное озеро у Пугачёво. На территории нацпарка действуют его правила; у турбазы отдельные условия прохода.\n\nИсточники:\nhttps://vishtynets.park-kosa.ru/ozero-marinovo%2C-ili-severnoe.html\nhttps://vishtynets.park-kosa.ru/rules.html","approx":true,"status":"unvisited","date":""},{"id":"mazur-lock1-museum","name":"Дом смотрителя и шлюз № 1 · Дружба","category":"Инженерное","lat":54.493533,"lon":21.197033,"note":"Дом-музей у шлюза № 1. Дружба, Мостовая, 6. Режим и билеты у ТИЦ. Свободный проход непосредственно по шлюзу не подтверждён.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/dom-muzey-mazurskiy-kanal/","approx":false,"status":"unvisited","date":""},{"id":"museum-chistye-prudy","name":"Литературный музей · Чистые Пруды","category":"Архитектура","lat":54.455939,"lon":22.433275,"note":"Литературный музей в бывшей кирхе, Центральная, 38. Расписание, билеты и контакты публикует КОИХМ.\n\nИсточники:\nhttps://koihm.ru/museums/literary\nhttps://visitprussia.com/map/tollmingkehmen_kirche/","approx":false,"status":"unvisited","date":""},{"id":"mysovka","name":"Мысовка","category":"Побережье","lat":55.18924,"lon":21.27019,"note":"Посёлок на Разливе у Куршского залива. Для съёмки — лодки и речной пейзаж. Метка обозначает посёлок. Проход на частные причалы не подтверждён.\n\nИсточники:\nhttps://kaskad.tv/novosti/56553-mysovska-pod-slavskom-kraj-rybakov-u-kurshskogo-zaliva","approx":true,"status":"unvisited","date":""},{"id":"neman","name":"Неман","category":"Город","lat":55.03111,"lon":22.02639,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"slavsk","name":"Славск","category":"Город","lat":55.0425,"lon":21.67704,"note":"Точка на карте ориентировочная: центр места или территории.","approx":true,"status":"unvisited","date":""},{"id":"trakehnen-yasnaya-polyana","name":"Комплекс Тракенен · Ясная Поляна","category":"Архитектура","lat":54.56669,"lon":22.44297,"note":"Музей истории конезавода работает при школе. Экскурсия по предварительной договорённости. Доступ на территорию школы и в хозяйственные здания уточняй при записи.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/shkola-i-muzey-istorii-konezavoda-trakenen/","approx":true,"status":"unvisited","date":""},{"id":"waldwinkel-school","name":"Старая немецкая школа Вальдвинкель · Ильичёво","category":"Архитектура","lat":54.867423,"lon":21.24867,"note":"Ильичёво, Лесная, 24. Посещение школы-музея с экскурсией по предварительной записи. Условия съёмки уточняй при записи.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/muzej-staraya-nemetskaya-shkola-valdvinkel/\nhttps://museum.rusdeutsch.ru/Museen/184","approx":false,"status":"unvisited","date":""},{"id":"zaalau-kamenskoe","name":"Замок Заалау · Каменское","category":"Руины","lat":54.655852,"lon":21.550512,"note":"Руины замка в Каменском. В октябре 2026 у объекта сменился собственник. Публичный режим посещения не подтверждён.\n\nИсточники:\nhttps://klops.ru/afisha/2026-10-23/393560-bolno-kogda-takie-veschi-razrushayutsya-kaliningradskiy-pisatel-kupil-ruiny-zamka-zaalau-v-kamenskom","approx":false,"status":"unvisited","date":""},{"id":"sovetsk-history","name":"Музей истории города Советска","category":"Музей","lat":55.081458,"lon":21.900247,"note":"Как Тильзит стал Советском? В музее можно проследить историю города от подписания Тильзитского мира до первых послевоенных лет. Начните здесь прогулку по улице Победы. Адрес — Победы, 34.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/muzej-istorii-goroda-sovetska/","approx":false,"status":"unvisited","date":""},{"id":"chernyakhovsk-history","name":"Музей истории Черняховска","category":"Музей","lat":54.634594,"lon":21.813854,"note":"В бывшей пекарне на Крупской, 6 работает частный музей. Здесь собраны предметы быта разных эпох и подлинные вещи времён Первой мировой войны. После музея можно дойти до замка Инстербург.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/muzej-istorii-chernyahovska/","approx":false,"status":"unvisited","date":""},{"id":"tilsit-ragnit-cheese","name":"Сыроварня «Тильзит-Рагнит» · Неман","category":"Гастрономия","lat":55.038542,"lon":22.030994,"note":"Рядом с замком Рагнит варят местный тильзитер. Можно посмотреть, как делают сыр, и попробовать его на дегустации. Время экскурсии или мастер-класса согласуйте с сыроварней заранее. Победы, 51А.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/village/syrovarnya-regiona-tilzit-ragnit/\nhttps://www.openstreetmap.org/way/679089543","approx":false,"status":"unvisited","date":""},{"id":"insterburg-castle","name":"Замок Инстербург · Черняховск","category":"Архитектура","lat":54.639853,"lon":21.806406,"note":"Замок XIV века на Замковой, 1. Рассмотрите кладку сохранившихся стен и руины цитадели. Для группы заранее согласуйте посещение с замком.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/castles/zamok-insterburg/","approx":false,"status":"unvisited","date":""},{"id":"rinderort-lighthouse","name":"Маяк Риндерорта · Заливино","category":"Побережье","lat":54.901415,"lon":21.058259,"note":"Кирпичная башня с винтовой лестницей у Куршского залива. В доме смотрителя — экспозиция о жизни маячника. Ориентир — улица Причальная. Перед поездкой проверьте сезонный график музея.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/sightseeings/mayak-v-posyelke-zalivino/","approx":false,"status":"unvisited","date":""},{"id":"gusev-shemyakin","name":"Мемориальный парк и скульптура Шемякина · Гусев","category":"Архитектура","lat":54.609085,"lon":22.201793,"note":"В парке на территории «Технополиса GS» найдите композицию Михаила Шемякина «Памяти забытой войны, изменившей ход истории». Рядом — силуэты солдат и «Шар войны». Уточните доступ на территорию перед поездкой.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/sights/pamyatniki/pamyatnik-pamyati-zabytoj-vojny-izmenivshej-hod-istorii/","approx":false,"status":"unvisited","date":""},{"id":"patefon-zheleznodorozhny","name":"Музей-кафе «Патефон» · Железнодорожный","category":"Музей","lat":54.362,"lon":21.304187,"note":"Шарманки, фонографы и музыкальные шкатулки из частной коллекции. Загляните во время прогулки по посёлку. На экскурсию с рассказом о механической музыке запишитесь заранее. Коммунистическая, 1.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/culture/museums/muzeya-kafe-patefon/","approx":false,"status":"unvisited","date":""},{"id":"mushkino-safari","name":"Сафари-парк «Мушкино»","category":"Природа","lat":54.554064,"lon":20.279335,"note":"Здесь разводят благородных оленей и ланей. Для поездки с детьми можно выбрать мини-зоопарк или конную прогулку. Время и место встречи согласуйте с хозяйством. Посёлок Мушкино, 5А.\n\nИсточники:\nhttps://visit-kaliningrad.ru/entertainment/village/safari-park-mushkino/","approx":false,"status":"unvisited","date":""}];
-const IMAGE_CREDITS = {"p19":{"author":"Edward YS","source":"https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_%D0%91%D0%B0%D0%BB%D1%8C%D0%B3%D0%B0_%28%D1%80%D1%83%D0%B8%D0%BD%D1%8B%29%2C_%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg"},"p28":{"author":"Jenek64","source":"https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BC%D0%BE%D0%BA_%D0%A0%D0%B0%D0%B3%D0%BD%D0%B8%D1%82_%D0%B2_2021_%D0%B3%D0%BE%D0%B4%D1%83.jpg"},"kirha-alt-lappienen":{"author":"Padonak39","source":"https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5_%D0%91%D0%B5%D1%80%D0%B5%D0%B6%D0%BA%D0%B8_%D0%BA%D0%B8%D1%80%D1%85%D0%B0_%D0%B8%D1%8E%D0%BB%D1%8C_2021.jpg"}};
 const $ = id => document.getElementById(id);
 const labels = {visited: 'Был', unvisited: 'Не был'};
 const prefersReducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -911,7 +888,7 @@ function visitCard(p){
  const seen=p.status==='visited';
  $('visit').setAttribute('aria-pressed',String(seen));
  $('visit').textContent=seen?'✓ Посетил':'Посетил';
- $('visitHint').textContent=!savedLocally?'Хранение недоступно. Отметки действуют до перезагрузки.':seen?'Нажмите ещё раз, чтобы снять отметку.':'Отметки сохраняются только в этом браузере.';
+ $('visitHint').textContent=!savedLocally?'Не удалось сохранить отметку. Разрешите хранение данных в браузере.':seen?'Нажмите ещё раз, чтобы снять отметку.':'Отметки сохраняются только в этом браузере.';
 }
 function applyVisits(){
  for(const p of places){
@@ -925,23 +902,24 @@ function applyVisits(){
 }
 function refreshVisits(){
  applyVisits();
- if(selected&&!visible().some(x=>x.id===selected)){const p=places.find(x=>x.id===selected);closePlace(true);if(p)toast(visits.has(p.id)?'Отмечено как посещённое':'Отметка снята')}
+ if(selected&&returnFocus!=='route'&&!visible().some(x=>x.id===selected)){const p=places.find(x=>x.id===selected);closePlace(true);if(p)toast(visits.has(p.id)?'Отмечено как посещённое':'Отметка снята')}
  else render();
 }
-function saveVisits(){
+function saveVisits(before){
  try{
   if(visits.size)localStorage.setItem(visitKey,JSON.stringify(Object.fromEntries(visits)));
   else localStorage.removeItem(visitKey);
   savedLocally=true;
- }catch{savedLocally=false}
- refreshVisits();
+ }catch{savedLocally=false;visits=before;applyVisits();return false}
+ refreshVisits();return true;
 }
 $('visit').onclick=()=>{
  const p=places.find(x=>x.id===selected);
  if(!p)return;
+ const before=new Map(visits);
  if(visits.has(p.id))visits.delete(p.id);
  else visits.set(p.id,new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Kaliningrad'}).format(new Date()));
- saveVisits();
+ saveVisits(before);
 };
 $('resetVisits').onclick=()=>{
  $('visitExplain').textContent='Количество отметок в этом браузере — '+visits.size+'. Удалим их все. Маршрут сохранится.';
@@ -949,15 +927,16 @@ $('resetVisits').onclick=()=>{
 };
 $('confirmReset').onclick=()=>{
  $('visitConfirm').close();
- visits.clear();
+ const before=visits;visits=new Map();
+ if(!saveVisits(before)){toast('Не удалось сохранить сброс в браузере');$('resetVisits').focus();return}
  if(filter==='visited'){
   filter='all';
   for(const b of $('filters').querySelectorAll('[data-filter]'))b.setAttribute('aria-pressed',String(b.dataset.filter===filter));
  }
- saveVisits();
+ render();
  if(map&&!selected&&$('tripKey').hidden&&(!compact.matches||!listMode()))fitPlaces(visible());
  $('showMap').focus();
- toast(savedLocally?'Посещения сброшены':'Не удалось сохранить сброс в браузере');
+ toast('Посещения сброшены');
 };
 window.addEventListener('storage',e=>{
  if(e.key!==visitKey&&e.key!==null)return;
@@ -1061,9 +1040,9 @@ let calculating=false;
 function syncControls(){
  const locked=$('trip').open||(compact.matches&&$('panel').open);
  for(const id of ['plan','export','editRoute','hideRoute'])$(id).disabled=locked||!ready;
- const venue=eventsUI.venueFor($('evDetails').dataset.place);
+ const eventStop=eventsUI.find(selected);
  const point=places.find(x=>x.id===selected),full=stops.length>=6;
- for(const [button,p] of [[$('add'),point],[$('evAdd'),venue]]){
+ for(const [button,p] of [[$('add'),point],[$('evAdd'),eventStop]]){
   const included=!!p&&stops.some(stop=>stop.id===p.id);
   button.disabled=calculating||$('trip').open||!p||(!included&&(full||!valid(p)));
   button.toggleAttribute('data-in-route',included);
@@ -1087,14 +1066,29 @@ function syncControls(){
 $('trip').addEventListener('close',()=>{
  if(calculating){calculating=false;resetTrip()}
  syncControls();
- if(!stops.length&&document.activeElement===document.body)$('plan').focus({preventScroll:true})
+ if(document.activeElement===document.body)(stops.length?$('editRoute'):$('plan')).focus({preventScroll:true})
 });
 // Only store public stop IDs in this tab, never GPS coordinates or a calculated path.
 const routeKey='kgd-trip.stops.v1';
+const eventTime=p=>p.date.split('-').reverse().join('.')+' в '+p.start;
+const coordKey=p=>p.lat+','+p.lon;
+function groupStops(items){
+ const groups=new Map();
+ for(const p of items){
+  const k=coordKey(p);
+  if(!groups.has(k))groups.set(k,[]);
+  groups.get(k).push(p)
+ }
+ return [...groups.values()].map(g=>g.sort((a,b)=>(a.begin||0)-(b.begin||0)))
+}
 function restoreStops(){
  try{
   const ids=JSON.parse(sessionStorage.getItem(routeKey)||'[]');
-  if(Array.isArray(ids))stops=[...new Set(ids)].map(id=>eventsUI.venueFor(id)).filter(p=>p&&valid(p)).slice(0,6)
+  if(Array.isArray(ids)){
+   const unique=[...new Set(ids.filter(id=>typeof id==='string'))].slice(0,6);
+   stops=unique.map(id=>eventsUI.find(id)||eventsUI.venueFor(id)).filter(p=>p&&valid(p));
+   if(stops.length<unique.length)toast('Некоторые остановки больше недоступны. Проверьте маршрут.')
+  }
  }catch{}
  resetTrip()
 }
@@ -1108,7 +1102,7 @@ function resetTrip(){
  $('draw').hidden=$('drive').hidden=true;$('summary').textContent='';
 
  $('stops').innerHTML=stops.map((p,i)=>{
- const [title,...rest]=p.name.split(' · ');
+ const [title,...rest]=p.event?[p.title,eventTime(p),p.venue,p.town]:p.name.split(' · ');
  return '<div class="stop"><b class="idx">'+(i+1)+'</b><div class="stopText">'+escape(title)+(p.approx?' ≈':'')+(rest.length?'<small>'+escape(rest.join(' · '))+'</small>':'')+'</div><button aria-label="Убрать '+escape(p.name)+'" data-remove="'+i+'">'+icon('x')+'</button></div>'
  }).join('');
  if(!stops.length)$('settings').open=true;
@@ -1189,20 +1183,22 @@ async function plan(auto){
  if(calculating)return;
  resetTrip();calculating=true;syncControls();const token=task,limit=+$('budget').value*60;
  const say=s=>{if(token===task){$('summary').textContent=s;$('summary').scrollIntoView({block:'nearest'})}};
- say('Считаю дорогу…');
+ say('Считаю дорогу…');$('summary').focus({preventScroll:true});
  try{
  const start=$('origin').value==='gps'?await locate():places.find(p=>p.id===$('origin').value)||city;
  if(token!==task)return;
  let pool=auto?places.filter(p=>valid(p)&&p.id!==start.id&&($('scope').value==='all'||p.status===$('scope').value)).sort((a,b)=>km(start,a)-km(start,b)).slice(0,55):stops.slice();
  if(!pool.length)return say($('scope').value==='visited'&&!visits.size?'Нет посещённых мест. Выберите «Все» или «Не был».':'Нет подходящих мест. Измените фильтры.');
  if(!auto&&pool.some(x=>x.id===start.id))return say('Уберите стартовую точку из остановок. Она уже включена в маршрут.');
- const ps=[start,...pool];
+ const groups=groupStops(pool);
+ const members=new Map(groups.map(g=>[g[0],g]));
+ const ps=[start,...members.keys()];
  let matrix,estimate=false;
  try{matrix=(await road('table/v1/driving/'+coords(ps)+'?annotations=duration')).durations}catch{}
  if(!matrix){estimate=true;matrix=ps.map(a=>ps.map(b=>a===b?0:km(a,b)*95+300))}
  if(token!==task)return;
  const options=circuits(matrix,limit,auto);
- if(!options.length)return say((estimate?'Дороги недоступны. По примерной оценке ':'')+(auto?'Ничего не укладывается в лимит. Увеличьте время или смените тему.':'Не удалось соединить остановки по дорогам.'));
+ if(!options.length)return say((estimate?'Дороги недоступны. По примерной оценке ':'')+(auto?'Ничего не укладывается в лимит. Увеличьте время или смените старт.':'Не удалось соединить остановки по дорогам.'));
  for(const o of options){
  o.points=o.order.slice(1).map(i=>ps[i]);
  o.key=o.points.map(p=>p.id).sort().join();
@@ -1229,33 +1225,53 @@ async function plan(auto){
  }
  if(token!==task)return;
  const pick=shortlist[0],all=[start,...pick.points,start];
- let route;
- try{route=(await road('route/v1/driving/'+coords(all)+'?overview=full&geometries=geojson&steps=false')).routes[0]}catch{}
+ let route,waypoints;
+ try{const response=await road('route/v1/driving/'+coords(all)+'?overview=full&geometries=geojson&steps=false');route=response.routes[0];waypoints=response.waypoints}catch{}
  if(token!==task)return;
  const duration=route?.duration??pick.total;
  if(auto&&duration>limit)return say('После уточнения дороги маршрут длиннее лимита. Увеличьте время.');
  const c=auto?pick.sky:await weather(pick.points[0]);
  if(token!==task)return;
- previous=pick.key;stops=pick.points;startPoint=start;resetTrip();
+ previous=pick.key;stops=pick.points.flatMap(p=>members.get(p));startPoint=start;resetTrip();
  line=route?route.geometry.coordinates.map(([lon,lat])=>[lat,lon]):all.map(p=>[p.lat,p.lon]);
  const title=(!route?'Схема · ':'')+(route?Math.round(route.distance/1000)+' км · ':estimate?'Грубая оценка · ':'')+mins(duration)+' за рулём';
- const note=[duration>limit?'Превышен лимит времени.':'',route?'':'Схема по прямой. Проверьте дорогу в Яндексе.',stops.some(p=>p.approx)?'≈ Метка ориентировочная.':'',route?.waypoints?.some(x=>x.distance>300)?'От дороги до метки больше 300 м.':''].filter(Boolean).join(' ');
+ const agenda=stops.filter(p=>p.event);
+ const clashes=agenda.some((e,i)=>agenda.slice(0,i).some(a=>a.begin>=e.begin||(a.end&&a.finish>e.begin)));
+ const note=[new Set(agenda.map(e=>e.date)).size>1?'События в разные дни.':'',agenda.length?'Маршрут рассчитан по дорогам, без учёта расписания событий.':'',agenda.some(e=>e.finish<Date.now())?'Есть завершившиеся события.':'',clashes?'Время событий пересекается или нарушен порядок.':'',stops.length>pick.points.length?'Совпадающие адреса объединены на карте.':'',duration>limit?'Превышен лимит времени.':'',route?'':'Схема по прямой. Проверьте дорогу в Яндексе.',stops.some(p=>p.approx)?'≈ Метка ориентировочная.':'',waypoints?.some(x=>x.distance>300)?'От дороги до метки больше 300 м.':''].filter(Boolean).join(' ');
  $('summary').innerHTML='<div class="metrics"><div><small>За рулём</small><b>'+mins(duration)+'</b></div><div><small>Расстояние</small><b>'+(route?Math.round(route.distance/1000)+' км':'Нет данных')+'</b></div></div>'+
  '<div class="return">'+icon('route')+'<span>'+escape(start.name)+' · туда и обратно</span></div>'+
- '<div class="forecast"><strong>'+escape((pick.sample||stops[0]).name)+'</strong><div>'+conditions(c)+'</div></div>'+
+ '<div class="forecast"><strong>Погода сейчас · '+escape((pick.sample||stops[0]).name)+'</strong><div>'+conditions(c)+'</div></div>'+
  (note?'<div class="notice">'+escape((estimate&&!route?'Грубая оценка. ':'')+note)+'</div>':'');
  $('drive').href='https://yandex.ru/maps/?rtt=auto&rtext='+all.map(p=>p.lat+','+p.lon).join('~');
  $('drive').hidden=false;$('draw').hidden=!map;$('settings').open=false;syncControls();
  $('routeTitle').textContent=title;$('draw').onclick=()=>drawTrip(!!route);
  $('tripBody').scrollTop=0
  }catch{say('Не удалось рассчитать. Проверьте доступ к геопозиции или выберите другую точку старта.')}
- finally{if(token===task){calculating=false;syncControls()}}
+ finally{if(token===task){calculating=false;syncControls();if($('trip').open&&[document.body,$('trip')].includes(document.activeElement))$('summary').focus()}}
 }
 $('calculate').onclick=()=>plan(false);$('suggest').onclick=()=>plan(true);
 function drawTrip(real){
  $('trip').close();closePlace();setView(false);resizeMap();routeLayer?.clearLayers();routeLayer=L.layerGroup().addTo(map);
  L.polyline(line,{weight:4,color:'#245BFF',opacity:.8,dashArray:real?null:'6 9'}).addTo(routeLayer);
- [startPoint,...stops].forEach((p,i)=>L.marker([p.lat,p.lon],{zIndexOffset:1000,icon:L.divIcon({className:'number',html:String(i||'А'),iconSize:[26,26]})}).addTo(routeLayer).bindTooltip(escape(p.name)).on('click',()=>i&&places.some(x=>x.id===p.id)?reveal(p.id):planner()));
+ [[startPoint],...groupStops(stops)].forEach((group,index)=>{
+  const p=group[0],numbers=index?group.length>1?(stops.indexOf(p)+1)+'–'+(stops.indexOf(group.at(-1))+1):String(stops.indexOf(p)+1):'А';
+  const label=group.map(item=>item.name+(item.event?' · '+eventTime(item):'')).join('; ');
+  const marker=L.marker([p.lat,p.lon],{autoPanOnFocus:false,zIndexOffset:1000,icon:L.divIcon({className:'number',html:numbers,iconSize:[Math.max(26,numbers.length*10+8),26]})}).addTo(routeLayer).bindTooltip(escape(label));
+  const el=marker.getElement();el.setAttribute('aria-label',numbers+' · '+label);el.dataset.stopId=p.id||'start';el.dataset.stopIds=JSON.stringify(group.map(x=>x.id));
+  marker.on('click',()=>{
+   if(!index)return planner();
+   if(group.length===1)return openPlace(p.id,'route');
+   const box=document.createElement('div');box.className='evChoices';
+   L.DomEvent.disableScrollPropagation(box);
+   for(const item of group){
+    const button=document.createElement('button');button.type='button';
+    button.textContent=item.name+(item.event?' · '+eventTime(item):'');
+    button.onclick=()=>{map.closePopup();openPlace(item.id,'route')};box.append(button)
+   }
+   L.popup({minWidth:200,maxWidth:250}).setLatLng(marker.getLatLng()).setContent(box).openOn(map);
+   box.querySelector('button').focus({preventScroll:true})
+  })
+ });
  $('tripKey').hidden=false;requestAnimationFrame(()=>map.fitBounds(line,{paddingTopLeft:[32,92],paddingBottomRight:[40,100],maxZoom:14}))
 }
 
@@ -1276,7 +1292,7 @@ const eventsUI=(()=>{
  const price=e=>typeof e.price==='string'?e.price:e.price===0?'Бесплатно':e.price==null?'Цена уточняется':e.price+' ₽';
  SEED.filter(valid).sort((a,b)=>a.name.localeCompare(b.name,'ru')).forEach(p=>$('evFrom').add(new Option(p.name,p.id)));
  function matches(e,now){
-  if(e.finish<=now)return false;
+  if(e.finish<=now||e.date>ymd(now+6*day))return false;
   const today=ymd(now);
   switch(opt.when){
    case 'now':return !!e.end&&e.begin<=now&&now<e.finish;
@@ -1335,8 +1351,6 @@ const eventsUI=(()=>{
   if(opt.mode==='off')return [];
   const words=norm($('search').value.trim()).split(/\s+/),now=Date.now();
   return catalog.filter(e=>{
-   const venue=places.find(p=>p.id===e.place);
-   if(filter!=='all'&&venue?.status!==filter)return false;
    const text=norm([e.title,e.town,e.venue,'событие события'].join(' '));
    return matches(e,now)&&words.every(w=>text.includes(w))
   })
@@ -1394,8 +1408,7 @@ const eventsUI=(()=>{
   $('evCalc').disabled=false;routeLink();
  }
  function openEvent(e){
-  if(!e)return;chosen=e;$('evDetails').dataset.place=e.place;
-  $('placeImage').hidden=true;
+  if(!e)return;chosen=e;
   $('evMeta').innerHTML='<b>'+format(e.begin,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+' · '+e.start+(e.end?'–'+e.end:'')+'</b><span>Калининградское время · '+escape(price(e))+'</span><span>'+escape(e.town)+' · '+escape(e.venue)+'</span>';
   $('evDescription').textContent=e.description;
   $('evSource').hidden=!e.source;if(e.source)$('evSource').href=e.source;
@@ -1416,7 +1429,7 @@ const eventsUI=(()=>{
    const depart=e.begin-(Math.ceil(duration/60)+15)*60000;
    const now=Date.now();
    const advice=e.finish<=now?'Событие завершилось.':depart<now?'К началу с запасом уже не успеть.':'Выезд '+dateLabel(depart)+' в '+clock(depart)+' с запасом 15 минут.';
-   info.textContent='На машине около '+mins(duration)+' без пробок. '+advice;
+   info.textContent='На машине около '+mins(duration)+' без пробок. '+advice+(r.waypoints?.some(x=>x.distance>300)?' От дороги до метки больше 300 м.':'');
   }catch{if(serial===job)info.textContent=from?'Время недоступно. Проверьте маршрут в Яндекс Картах.':'Геопозиция недоступна. Выберите другую точку старта.'}
   finally{if(serial===job)$('evCalc').disabled=false}
  };
@@ -1430,9 +1443,7 @@ const eventsUI=(()=>{
  };
 
  $('evAdd').onclick=()=>{
-  const venue=venueFor(chosen.place);
-  if(!venue)return;
-  toggleStop(venue);
+  toggleStop(chosen);
  };
  function clearLink(){
   serial++;
@@ -1442,6 +1453,7 @@ const eventsUI=(()=>{
   if(!ready||!location.hash.startsWith('#events/'))return;
   const e=find('event-'+location.hash.slice(8));
   if(!e||e.finish<=Date.now()){clearLink();toast('Событие завершилось или снято с афиши');return}
+  if(e.date>ymd(Date.now()+6*day)){openPlace(e.id,'link');return}
   if(!results().includes(e)){reset();$('search').value='';choose('all')}
   openPlace(e.id,'link')
  }
@@ -1539,21 +1551,6 @@ function setView(listMode) {
   requestAnimationFrame(resizeMap);
 }
 
-function showPhoto(p) {
-  $('placeImage').querySelector('figcaption').innerHTML='<a id="credit" target="_blank" rel="noopener"></a>';
-  $('placeImage').querySelector('figcaption').insertAdjacentHTML('beforeend',' · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · кадрировано');
-  const photo = IMAGE_CREDITS[p.id];
-  $('placeImage').hidden = !photo;
-  if (!photo) {
-    $('image').removeAttribute('src');
-    return;
-  }
-  $('image').alt = p.name;
-  $('image').src = './' + p.id + '.webp?v=1';
-  $('credit').textContent = photo.author;
-  $('credit').href = photo.source;
-}
-
 function openPlace(id, source) {
   const p = places.find(item => item.id === id)||eventsUI.find(id);
   if (!p) return;
@@ -1575,7 +1572,6 @@ function openPlace(id, source) {
   $('precision').hidden = !precision;
   card(p,note);
   $('photos').href = 'https://yandex.ru/images/search?text=' + encodeURIComponent(p.name + ' Калининградская область');
-  showPhoto(p);
   }
 
   if(!$('panel').open)panelMode();
@@ -1605,8 +1601,8 @@ function closePlace(restoreFocus = false) {
   if (returnFocus === 'list' && listMode()) {
     ([...$('list').querySelectorAll('[data-id]')].find(button => button.dataset.id === id)||$('found')).focus();
   } else {
-    const marker = [...$('map').querySelectorAll('[data-place-id]')].find(element => element.dataset.placeId === id);
-    (marker || $('showMap')).focus();
+    const marker = (returnFocus==='route'&&[...$('map').querySelectorAll('[data-stop-id]')].find(el=>JSON.parse(el.dataset.stopIds).includes(id)))||[...$('map').querySelectorAll('[data-place-id]')].find(element => element.dataset.placeId === id);
+    (marker || $('showMap')).focus({preventScroll:true});
   }
 }
 
@@ -1673,7 +1669,6 @@ for(const modal of document.querySelectorAll('dialog')){
  });
  modal.addEventListener('close',syncControls)
 }
-$('image').onerror = () => $('placeImage').hidden = true;
 $('regionHome').onclick = () => {
   searchWasMap=false;
   if(selected)closePlace();
