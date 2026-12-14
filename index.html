@@ -300,8 +300,7 @@ button[aria-busy=true]:disabled{cursor:progress!important}
 /* Keep map and details in separate desktop columns */
 body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--accent);border-color:transparent;box-shadow:var(--shadow)}
 #noPoints{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);z-index:600;display:grid;gap:12px;padding:20px;text-align:center;border-radius:16px;background:var(--panel);box-shadow:var(--shadow)}
-#emptyReset,#clear{color:var(--accent);background:transparent}
-#clear{font-size:13px;border:0}
+#emptyReset{color:var(--accent);background:transparent}
 #list{scrollbar-width:thin;scrollbar-color:#E2E6ED transparent}
 #list .selected{background:#EAF0FF;box-shadow:inset 3px 0 var(--accent)}
 #list .item{align-items:flex-start}
@@ -358,22 +357,15 @@ body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--ac
 }
 @media(min-width:761px) and (max-width:950px){
  .toolbar,.tools{padding:10px 8px;gap:6px}
- #clear{padding:4px}
  .top{display:flex}
 }
 @media(max-width:760px){
  .toolbar{position:static;flex-wrap:wrap;gap:6px}
- .toolbar #clear{padding:0 6px;min-height:30px}
  .toolbar .filters button{min-height:38px}
  .toolbar .filters{min-width:0}
  #panel .close{margin-bottom:-40px}
  .tools{position:static;display:grid;grid-template-columns:1fr}
  .map-wrap{isolation:isolate}
-}
-@media(max-width:380px){
- .toolbar:has(#clear:not([hidden])) .dot{display:none}
- .toolbar:has(#clear:not([hidden])) .filters button{padding-inline:3px;font-size:12px;gap:3px}
- #clear{font-size:12px}
 }
 @media(min-width:761px){
  body .layout:has(#panel[open]) .tools #plan:enabled{color:var(--ink);border-color:#E2E6ED}
@@ -464,10 +456,9 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
 #list .item small{font-size:14px}
 #list .item{padding:16px}
 #list .item .dot{margin-top:8px}
-#plan,.filters button,#clear,.mode{min-height:44px;font-size:15px}
+#plan,.filters button,.mode{min-height:44px;font-size:15px}
 #plan{min-height:48px}
 .filters .count{font-size:13px}
-#clear{padding-inline:6px}
 #map .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
 #map .leaflet-control-zoom .leaflet-disabled{color:#626D80}
 #map .leaflet-tooltip{font-size:15px}
@@ -493,7 +484,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #plan{min-height:52px;font-size:17px}
  .filters button{font-size:14px;gap:5px}
  .toolbar .filters button{min-height:42px}
- #clear{font-size:14px}
  #tripKey{grid-template-columns:1fr auto;gap:0;max-width:calc(100% - 74px)}
  #tripKey #routeTitle{grid-column:1;grid-row:1;padding:2px 6px}
  #tripKey #hideRoute{grid-column:2;grid-row:1/3}
@@ -507,9 +497,8 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  .top{gap:6px 2px;padding-inline:8px}
  .mode{width:42px}
  .toolbar .filters .dot{display:none}
- .toolbar .filters button,.toolbar:has(#clear:not([hidden])) .filters button{font-size:14px;padding:0 4px}
+ .toolbar .filters button{font-size:14px;padding:0 4px}
  .toolbar{padding-inline:8px;gap:4px}
- .toolbar:has(#clear:not([hidden])) .filters .count{display:none}
  #trip .row{gap:8px}
  #trip .row label{width:calc(50% - 4px)}
  #trip #stops .stop{gap:8px}
@@ -525,8 +514,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #trip[open],dialog#panel[open]{max-height:100dvh}
  .sheetHead{padding-block:4px}
  #tripActions{padding-block:6px}
-}
-@media(max-width:380px){
 }
 
 .leaflet-tile-pane{filter:saturate(.56) brightness(1.035) hue-rotate(10deg)}
@@ -598,7 +585,6 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
  #evButton{padding-inline:9px;white-space:nowrap;font-size:14px}
 }
 @media(max-width:760px){
- .toolbar:has(#clear:not([hidden])) .filters .count{display:none}
  .toolbar .filters button{padding-inline:6px}
 }
 @media(max-width:420px){
@@ -642,8 +628,6 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 #matches .item{justify-content:space-between}
 #tripActions>*,#trip #suggest,#panel .links>*{white-space:normal;line-height:1.3}
 #trip #stops .stop button,.head-actions .mode,.close{min-width:44px;min-height:44px}
-#clear{gap:4px;white-space:nowrap;min-height:44px;color:#1543d9}
-#clear svg{width:18px;height:18px}
 #evForm label,#evFields,.evDrive{grid-template-columns:minmax(0,1fr);min-width:0}
 #evForm select,#evFrom{max-width:100%}
 #evDetails .evPair button{padding-inline:5px}
@@ -659,10 +643,6 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
  .top .lookup{flex:1 1 270px;max-width:340px}
  .top .brand{flex:1 1 335px;justify-content:flex-start}
  .top{gap:10px;padding-inline:12px}
-}
-@media(max-width:1050px){
- .toolbar #clear span{display:none}
- .layout .toolbar #clear{display:flex;width:44px;min-height:44px;flex:none;padding:0;background:#eaf0ff;border-radius:12px}
 }
 @media(max-width:760px){
  .top{gap:4px 6px;padding:6px 12px 8px}
@@ -684,11 +664,10 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
  .top .brand{font-size:clamp(15px,4vw,17px);gap:6px}
  .top .brand svg{width:22px;height:22px}
  .layout .toolbar{padding-inline:8px;gap:4px}
- .toolbar .filters .dot,.toolbar:has(#clear:not([hidden])) .filters .count{display:none}
+ .toolbar .filters .dot{display:none}
 }
 @media(max-width:389px){
  .toolbar .filters .count{display:none}
- .layout .toolbar:has(#clear:not([hidden])) .filters button{font-size:12px;padding-inline:1px}
  .top .brand svg{display:none}
 }
 @media(max-width:350px){
@@ -785,8 +764,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 @media(max-width:390px){
  .layout .toolbar .filters .count{display:none}
  .layout .toolbar .filters{min-width:125px}
- .layout .toolbar:has(#clear:not([hidden])) .filters button{padding-inline:3px}
- .layout .toolbar:has(#clear:not([hidden])) #evButton{max-width:84px}
 }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
@@ -809,7 +786,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <button data-filter="unvisited" aria-pressed="false"><i class="dot unvisited"></i>Не был <span class="count" id="unvisitedCount"></span></button>
 </nav>
 <div class="eventControls" role="group" aria-label="События на карте"><button id="evButton" title="Фильтры событий" aria-haspopup="dialog"><i data-icon="calendar"></i><span id="evLabel">Места и события</span></button><button id="toggleMapEvents" type="button" aria-label="Скрыть события на карте"><i data-icon="eye"></i></button></div>
-<button id="clear" title="Очистить фильтры" aria-label="Сбросить фильтры" hidden><i data-icon="x"></i><span>Очистить фильтры</span></button>
 </div>
 <div class="tools"><button id="plan" aria-label="Куда поехать?" class="primary"><i data-icon="route"></i><span id="planLabel">Куда поехать?</span></button></div>
   <div class="workspace">
@@ -1567,7 +1543,7 @@ function syncMapState(items){
  $('noPoints').hidden=!ready||listMode()||!!items.length&&!hiddenEvents;
  $('noPoints').querySelector('span').textContent=hiddenEvents?'События скрыты на карте':emptyText();
  $('emptyReset').textContent=hiddenEvents?'Показать события':'Сбросить фильтры';
- $('emptyReset').onclick=hiddenEvents?()=>$('toggleMapEvents').click():$('clear').onclick;
+ $('emptyReset').onclick=hiddenEvents?()=>$('toggleMapEvents').click():resetFilters;
  $('fit').disabled=!items.some(p=>valid(p)&&eventsUI.onMap(p));
 }
 function render(){
@@ -1577,7 +1553,6 @@ function render(){
   const items=visible();
   $('found').textContent='Найдено · '+items.length;
   $('evButton').classList.toggle('applied',eventsUI.active());
-  $('clear').hidden=!eventsUI.active()&&filter==='all'&&!$('search').value;
   syncMapState(items);
   $('list').setAttribute('aria-busy','false');
 
@@ -1709,7 +1684,7 @@ function closePlace(restoreFocus = false) {
 }
 
 $('list').onclick = e => {
-  if(e.target.closest('[data-clear-list]')){$('clear').click();return}
+  if(e.target.closest('[data-clear-list]')){resetFilters();return}
   const button = e.target.closest('[data-id]');
   if (button) openPlace(button.dataset.id, 'list');
 };
@@ -1732,11 +1707,11 @@ function updateResults(){
  $('list').scrollTop=0;
  requestAnimationFrame(()=>{resizeMap();if(map&&!selected&&$('tripKey').hidden&&(!compact.matches||!listMode()))fitPlaces(visible())});
 }
-$('clear').onclick=$('emptyReset').onclick=()=>{
+function resetFilters(){
  eventsUI.reset();
  $('search').value='';
  if(searchWasMap)setView(false);searchWasMap=false;choose('all');$('filters').querySelector('[data-filter=all]').focus({preventScroll:true})
-};
+}
 $('search').oninput=()=>{
  if($('search').value.trim()){
   if(!listMode())searchWasMap=true;
