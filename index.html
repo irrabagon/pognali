@@ -806,11 +806,14 @@ aside:has(> #editRoute:not([hidden])) #list{flex:1}
  aside > #editRoute{min-height:44px;margin-block:4px;padding-block:6px}
  aside:has(> #editRoute:not([hidden])) .list-head{padding-block:3px}
 }
-#panel .links #add[data-in-route]:enabled,#panel #evAdd[data-in-route]:enabled{
- color:#a62b26;background:#fff3f1;border:1px solid #f1c7c3
+/* Keep action labels regular and route removals unfilled in every state. */
+button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zoom a{font-weight:400!important}
+#panel :is(#add,#evAdd)[data-in-route],#trip #stops button[data-remove],#trip #emptyTrip{
+ color:#D10058!important;background:transparent!important;border-color:transparent!important;
+ box-shadow:none!important;transition:none
 }
-#panel .links #add[data-in-route]:enabled:is(:hover,:active),#panel #evAdd[data-in-route]:enabled:is(:hover,:active){
- color:#90221d;background:#ffe4e1
+:is(#add,#evAdd)[data-in-route]:focus-visible,#stops button[data-remove]:focus-visible,#emptyTrip:focus-visible{
+ outline:2px solid #D10058;outline-offset:2px
 }
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
