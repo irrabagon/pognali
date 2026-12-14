@@ -811,7 +811,7 @@ aside:has(> #editRoute:not([hidden])) #list{flex:1}
 /* Keep action labels regular and route removals unfilled in every state. */
 button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zoom a{font-weight:400!important}
 #panel :is(#add,#evAdd)[data-in-route],#trip #stops button[data-remove],#trip #emptyTrip{
- color:#D10058!important;background:transparent!important;border-color:transparent!important;
+ color:#D10058!important;background:transparent!important;border:1px solid currentColor!important;text-decoration:none!important;
  box-shadow:none!important;transition:none
 }
 :is(#add,#evAdd)[data-in-route]:focus-visible,#stops button[data-remove]:focus-visible,#emptyTrip:focus-visible{
