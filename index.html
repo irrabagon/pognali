@@ -521,7 +521,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #clear{font-size:14px}
  #tripKey{grid-template-columns:1fr auto;gap:0;max-width:calc(100% - 74px)}
  #tripKey #routeTitle{grid-column:1;grid-row:1;padding:2px 6px}
- #tripKey #editRoute{grid-column:1;grid-row:2;background:none;color:var(--accent);border:0;justify-content:flex-start;padding:0 6px}
  #tripKey #hideRoute{grid-column:2;grid-row:1/3}
  #grid{gap:12px}
 }
@@ -773,6 +772,32 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 @media(max-width:760px){.top h1.brand svg{width:132px}}
 @media(max-height:500px) and (orientation:landscape){.top h1.brand svg{width:105px}}
 
+
+/* Keep trip suggestions and the current itinerary independently accessible. */
+#editRoute {
+ position:absolute;z-index:610;inset:auto 0 30px;margin-inline:auto;
+ width:max-content;max-width:calc(100% - 140px);min-height:48px;
+ padding:10px 20px;gap:8px;border:0;border-radius:16px;
+ background:#245BFF;color:#fff;box-shadow:0 6px 20px #12338e38,0 1px 4px #151b2b30;
+ font:700 16px/1.2 Onest,system-ui,sans-serif;white-space:nowrap;
+}
+#editRoute:enabled:hover,#editRoute:enabled:active{background:#1543D9;color:#fff}
+#editRoute:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #1543D9}
+#tripKey{top:12px;bottom:auto;left:12px;grid-template-columns:1fr auto;max-width:calc(100% - 84px)}
+#tripKey #hideRoute{grid-row:1}
+#evDetails .evPair #evAdd{flex:1.55;white-space:normal;line-height:1.25}
+.map-wrap{container-type:inline-size}
+@container(max-width:350px){
+ #editRoute{padding:10px 12px;font-size:15px;gap:6px;max-width:calc(100% - 116px)}
+}
+@container(max-width:290px){
+ #editRoute{margin-left:8px;max-width:calc(100% - 80px);white-space:normal}
+ #editRoute svg{display:none}
+}
+body:has(#editRoute:not([hidden])) .toast{bottom:94px}
+@media(max-width:760px) and (min-height:501px), (max-width:520px){
+ body:has(#editRoute:not([hidden])) .toast{bottom:calc(164px + env(safe-area-inset-bottom))}
+}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 </head>
@@ -806,7 +831,8 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
     <section class="map-wrap" aria-label="Карта мест и событий">
       <div id="map"></div>
       <div class="map-actions"><button id="fit" aria-label="Вся область" title="Вся область"><i data-icon="expand"></i></button></div>
-      <div id="tripKey" hidden><span id="routeTitle"></span> <button id="editRoute">Маршрут</button> <button id="hideRoute" aria-label="Скрыть маршрут"><i data-icon="x"></i></button></div>
+      <button id="editRoute" type="button" aria-haspopup="dialog" aria-controls="trip" hidden><i data-icon="route"></i>Мой маршрут</button>
+      <div id="tripKey" hidden><span id="routeTitle"></span> <button id="hideRoute" aria-label="Скрыть маршрут"><i data-icon="x"></i></button></div>
       <div id="noPoints" hidden role="status"><span>Ничего не найдено</span><button id="emptyReset">Сбросить фильтры</button></div>
     </section>
       <dialog id="panel" class="panel" aria-labelledby="name">
@@ -826,12 +852,12 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
   <button id="evCalc">Когда выехать?</button>
   <div id="evResult" role="status">При расчёте координаты передаются в OSRM.</div></div>
   <a class="primary" id="evGo" target="_blank" rel="noopener">В Яндекс Карты <i data-icon="arrow"></i></a>
-  <div class="evPair"><button id="evAdd">В маршрут +</button><button id="evShare">Поделиться</button></div>
+  <div class="evPair"><button id="evAdd">Добавить в маршрут</button><button id="evShare">Поделиться</button></div>
   <div id="evMessage" role="status"></div>
 </div><div id="placeDetails">
         <button id="visit" type="button" aria-pressed="false">Посетил</button>
         <small id="visitHint" aria-live="polite"></small><div id="precision" class="help"></div>
-        <div class="links"><button id="add">В маршрут +</button>
+        <div class="links"><button id="add">Добавить в маршрут</button>
           <a id="route" class="route" target="_blank" rel="noopener">Маршрут ↗</a>
           <a id="photos" target="_blank" rel="noopener" aria-label="Фото места" title="Фото места"><i data-icon="image"></i></a>
         </div>
@@ -1111,15 +1137,16 @@ function syncControls(){
  for(const id of ['plan','export','editRoute','hideRoute'])$(id).disabled=locked||!ready;
  const venue=eventsUI.venueFor($('evDetails').dataset.place);
  $('evAdd').disabled=!venue||stops.includes(venue)||stops.length>=6||calculating||$('trip').open;
- $('evAdd').textContent=stops.includes(venue)?'В маршруте':stops.length>=6?'Лимит 6 точек':'В маршрут +';
+ $('evAdd').textContent=stops.includes(venue)?'В маршруте':stops.length>=6?'Лимит 6 точек':'Добавить в маршрут';
  const point=places.find(x=>x.id===selected),already=stops.includes(point),full=stops.length>=6;
  $('add').disabled=!point||!valid(point)||already||full||calculating||$('trip').open;
- $('add').textContent=already?'В маршруте':full?'Лимит 6 точек':point&&!valid(point)?'Нет координат':'В маршрут +';
+ $('add').textContent=already?'В маршруте':full?'Лимит 6 точек':point&&!valid(point)?'Нет координат':'Добавить в маршрут';
  $('calculate').disabled=calculating||!stops.length;
  $('suggestLabel').textContent=calculating?'Рассчитываю…':stops.length?'Подобрать заново':'Подобрать поездку';
  $('emptyTrip').hidden=!stops.length;
  $('tripActions').hidden=!stops.length;
- $('tripTitle').textContent=stops.length?'Мой маршрут':'Куда поехать?';
+ $('editRoute').hidden=!stops.length;
+ $('tripTitle').textContent=stops.length&&!$('settings').open?'Мой маршрут':'Куда поехать?';
  $('calculate').hidden=!$('drive').hidden;
  $('calculate').textContent=calculating?'Рассчитываю…':stops.length>1?'Оптимизировать маршрут':'Рассчитать маршрут';
  $('emptyTrip').disabled=calculating||!stops.length;
@@ -1149,8 +1176,6 @@ function resetTrip(){
  $('manualHint').hidden=!!stops.length;
  $('suggestLabel').textContent=stops.length?'Подобрать заново':'Подобрать поездку';
  $('replaceHint').hidden=!stops.length;
- $('planLabel').textContent=stops.length?'Маршрут · '+stops.length:'Куда поехать?';
- $('plan').setAttribute('aria-label',$('planLabel').textContent);
 }
 function add(p){
  if(!p||stops.includes(p))return;
@@ -1158,11 +1183,12 @@ function add(p){
  stops.push(p);resetTrip();$('settings').open=false;
  if($('trip').open){$('findStop').blur();$('tripBody').scrollTop=$('tripBody').scrollHeight}
 }
-function planner(){
- if(!$('trip').open){$('settings').open=!stops.length;$('trip').showModal();syncControls();$('tripBody').scrollTop=0}
+$('settings').addEventListener('toggle',()=>{if($('trip').open)syncControls()});
+function planner(suggest=false){
+ if(!$('trip').open){$('settings').open=suggest||!stops.length;$('trip').showModal();syncControls();$('tripBody').scrollTop=0}
 }
-$('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';$('genre').value=$('theme').value;}planner()};
-$('add').onclick=()=>{const p=places.find(x=>x.id===selected);add(p);if(compact.matches)planner();else toast('Добавлено в маршрут · '+stops.length+' из 6')};
+$('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';$('genre').value=$('theme').value;}planner(true)};
+$('add').onclick=()=>{const p=places.find(x=>x.id===selected);add(p);if(compact.matches){closePlace();$('editRoute').focus({preventScroll:true})}};
 $('stops').onclick=e=>{const x=e.target.closest('[data-remove]');if(x){stops.splice(+x.dataset.remove,1);resetTrip()}};
 $('emptyTrip').onclick=()=>{stops=[];resetTrip()};
 $('findStop').oninput=()=>{
@@ -1171,7 +1197,7 @@ $('findStop').oninput=()=>{
 };
 $('matches').onclick=e=>{if(e.target.dataset.pick)add(places.find(p=>p.id===e.target.dataset.pick))};
 for(const id of ['origin','budget','genre','scope'])$(id).onchange=resetTrip;
-$('editRoute').onclick=planner;$('hideRoute').onclick=()=>{routeLayer?.clearLayers();$('tripKey').hidden=true};
+$('editRoute').onclick=()=>planner();$('hideRoute').onclick=()=>{routeLayer?.clearLayers();$('tripKey').hidden=true};
 $('findStop').onkeydown=e=>{
  if(e.key==='Enter'&&!e.isComposing){
   e.preventDefault();$('matches').querySelector('[data-pick]')?.click()
@@ -1272,7 +1298,7 @@ function drawTrip(real){
  $('trip').close();closePlace();setView(false);resizeMap();routeLayer?.clearLayers();routeLayer=L.layerGroup().addTo(map);
  L.polyline(line,{weight:4,color:'#245BFF',opacity:.8,dashArray:real?null:'6 9'}).addTo(routeLayer);
  [startPoint,...stops].forEach((p,i)=>L.marker([p.lat,p.lon],{zIndexOffset:1000,icon:L.divIcon({className:'number',html:String(i||'А'),iconSize:[26,26]})}).addTo(routeLayer).bindTooltip(escape(p.name)).on('click',()=>i&&places.some(x=>x.id===p.id)?reveal(p.id):planner()));
- $('tripKey').hidden=false;requestAnimationFrame(()=>map.fitBounds(line,{paddingTopLeft:[32,44],paddingBottomRight:[40,100],maxZoom:14}))
+ $('tripKey').hidden=false;requestAnimationFrame(()=>map.fitBounds(line,{paddingTopLeft:[32,92],paddingBottomRight:[40,100],maxZoom:14}))
 }
 
 const eventsUI=(()=>{
@@ -1476,7 +1502,7 @@ const eventsUI=(()=>{
   if(!venue)return;
   add(venue);syncControls();
   $('evMessage').textContent='Площадка добавлена. Планировщик учитывает только время в пути.';
-  if(compact.matches)planner()
+  if(compact.matches){closePlace();$('editRoute').focus({preventScroll:true})}
  };
  function clearLink(){
   serial++;
