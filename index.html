@@ -601,16 +601,7 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
 #map .evChoices small{display:block;color:#1F2937;font-size:13px;margin-bottom:3px}
 
 .map-actions{display:flex;flex-direction:column;align-items:center;gap:8px}
-#toggleMapEvents{position:relative;width:44px;min-height:44px;padding:0;color:var(--accent)}
-#toggleMapEvents svg{width:21px;height:21px}
-#toggleMapEvents.muted{color:var(--muted)}
-#toggleMapEvents.muted:after{content:'';position:absolute;width:26px;height:2px;background:currentColor;box-shadow:0 0 0 1.5px white;transform:rotate(-45deg);border-radius:1px}
 
-.eventControls{display:flex;align-items:stretch;flex:none}
-.eventControls:has(#toggleMapEvents:not([hidden])) #evButton{border-radius:12px 0 0 12px}
-.eventControls #toggleMapEvents{border-radius:0 12px 12px 0;border-left:0;display:inline-flex;align-items:center;justify-content:center}
-.eventControls #toggleMapEvents[hidden]{display:none}
-.eventControls button:focus-visible{position:relative;z-index:1}
 /* The header and filter controls keep their touch targets at narrow widths. */
 .top{flex-shrink:0}
 .top .lookup,.top .search,.top .brand,.sheetBody,.evPair>*{min-width:0}
@@ -756,8 +747,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 @media(max-width:490px){
  .layout .toolbar .filters .dot{display:none}
  .layout .toolbar #evButton{white-space:normal;min-width:0;padding-inline:4px}
- .eventControls{min-width:0;flex:0 1 auto}
- .eventControls #toggleMapEvents{flex:none}
  .layout .toolbar .filters{flex:1 0 auto}
  .layout .toolbar .filters button{flex:1 0 auto}
 }
@@ -785,7 +774,7 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <button data-filter="visited" aria-pressed="false"><i class="dot visited"></i>Был <span class="count" id="visitedCount"></span></button>
 <button data-filter="unvisited" aria-pressed="false"><i class="dot unvisited"></i>Не был <span class="count" id="unvisitedCount"></span></button>
 </nav>
-<div class="eventControls" role="group" aria-label="События на карте"><button id="evButton" title="Фильтры событий" aria-haspopup="dialog"><i data-icon="calendar"></i><span id="evLabel">Места и события</span></button><button id="toggleMapEvents" type="button" aria-label="Скрыть события на карте"><i data-icon="eye"></i></button></div>
+<button id="evButton" title="Фильтры событий" aria-haspopup="dialog"><i data-icon="calendar"></i><span id="evLabel">Места и события</span></button>
 </div>
 <div class="tools"><button id="plan" aria-label="Куда поехать?" class="primary"><i data-icon="route"></i><span id="planLabel">Куда поехать?</span></button></div>
   <div class="workspace">
@@ -986,7 +975,6 @@ $('confirmReset').onclick=()=>{
  toast(savedLocally?'Посещения сброшены':'Не удалось сохранить сброс в браузере');
 };
 window.addEventListener('storage',e=>{
- if(e.key==='kgd-trip.hideMapEvents.v1'||e.key===null)eventsUI.syncVisibility(e.newValue==='1');
  if(e.key!==visitKey&&e.key!==null)return;
  if($('visitConfirm').open)$('visitConfirm').close();
  visits=readVisits();
@@ -1337,21 +1325,6 @@ const eventsUI=(()=>{
   try{localStorage.setItem(filterKey,JSON.stringify(opt))}catch{}
  }
  saveFilters();
- const visibilityKey='kgd-trip.hideMapEvents.v1';
- let hiddenOnMap=false;
- try{hiddenOnMap=localStorage.getItem(visibilityKey)==='1'}catch{}
- const toggle=$('toggleMapEvents');
- const onMap=p=>!p.event||!hiddenOnMap||opt.mode==='only';
- function syncVisibility(value){
-  hiddenOnMap=value;
-  if(hiddenOnMap&&find(selected)&&opt.mode==='both')closePlace();else render()
- }
- toggle.onclick=()=>{
-  hiddenOnMap=!hiddenOnMap;
-  try{localStorage.setItem(visibilityKey,hiddenOnMap?'1':'0')}catch{}
-  syncVisibility(hiddenOnMap);
-  toast(hiddenOnMap?'События скрыты на карте':'События видны на карте')
- };
  const find=id=>catalog.find(e=>e.id===id);
  const active=()=>Object.keys(opt).some(k=>opt[k]!==defaults()[k]);
  const reset=()=>{opt=defaults();saveFilters()};
@@ -1371,10 +1344,6 @@ const eventsUI=(()=>{
   e.preventDefault();
   for(const [k,id] of Object.entries(fields))opt[k]=$(id).value;
   if(opt.mode==='off')opt={...defaults(),mode:'off'};
-  if(opt.mode!=='off'&&hiddenOnMap&&(opt.mode==='only'||opt.when!=='all')){
-   hiddenOnMap=false;
-   try{localStorage.removeItem(visibilityKey)}catch{}
-  }
   saveFilters();
   $('evFilters').close();
   if(opt.mode==='only'){choose('all')}else updateResults()
@@ -1400,12 +1369,6 @@ const eventsUI=(()=>{
   }
   if(popup){popup.remove();popup=null}
   layer.clearLayers();
-  toggle.hidden=opt.mode!=='both';
-  toggle.title=hiddenOnMap?'Показать события на карте':'Скрыть события на карте';
-  toggle.setAttribute('aria-label',toggle.title);
-  toggle.classList.toggle('muted',hiddenOnMap);
-  if(hiddenOnMap&&opt.mode!=='only')return;
-
   const groups=[];
   for(const e of items){
    const xy=map.latLngToLayerPoint([e.lat,e.lon]);
@@ -1515,7 +1478,7 @@ const eventsUI=(()=>{
  }
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSchedule()});
  setInterval(()=>{if(!document.hidden)refreshSchedule()},60000);
- return {syncVisibility,onMap,venueFor,results,find,draw,row,active,only:()=>opt.mode==='only',reset,open:openEvent,link,clearLink}
+ return {venueFor,results,find,draw,row,active,only:()=>opt.mode==='only',reset,open:openEvent,link,clearLink}
 })();
 
 resetTrip();
@@ -1539,12 +1502,10 @@ function emptyText(){
  return 'Нет мест по этим фильтрам.';
 }
 function syncMapState(items){
- const hiddenEvents=items.length>0&&items.every(p=>!eventsUI.onMap(p));
- $('noPoints').hidden=!ready||listMode()||!!items.length&&!hiddenEvents;
- $('noPoints').querySelector('span').textContent=hiddenEvents?'События скрыты на карте':emptyText();
- $('emptyReset').textContent=hiddenEvents?'Показать события':'Сбросить фильтры';
- $('emptyReset').onclick=hiddenEvents?()=>$('toggleMapEvents').click():resetFilters;
- $('fit').disabled=!items.some(p=>valid(p)&&eventsUI.onMap(p));
+ $('noPoints').hidden=!ready||listMode()||!!items.length;
+ $('noPoints').querySelector('span').textContent=emptyText();
+ $('emptyReset').onclick=resetFilters;
+ $('fit').disabled=!items.some(valid);
 }
 function render(){
   if(!ready)return;
@@ -1776,7 +1737,7 @@ $('export').onclick = exportData;
 
 function fitPlaces(items) {
   resizeMap();
-  const points = items.filter(p => eventsUI.onMap(p) && valid(p)).map(p => [p.lat, p.lon]);
+  const points = items.filter(valid).map(p => [p.lat, p.lon]);
   if (points.length) map.fitBounds(points, {paddingTopLeft:[38,62],paddingBottomRight:[48,54], maxZoom: 12, animate: false});
 }
 
@@ -1811,7 +1772,7 @@ if (window.L) {
   fitPlaces(places);
 } else {
   $('map').innerHTML = '<div class="empty">Карта не загрузилась. Места доступны в списке.</div>';
-  $('toggleMapEvents').hidden=true;$('fit').hidden = true;$('showMap').disabled=true;
+  $('fit').hidden = true;$('showMap').disabled=true;
   setView(true);
 }
 $('list').textContent='Загружаю места…';
