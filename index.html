@@ -776,10 +776,10 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 /* Keep trip suggestions and the current itinerary independently accessible. */
 #editRoute {
  position:absolute;z-index:610;inset:auto 0 30px;margin-inline:auto;
- width:max-content;max-width:calc(100% - 140px);min-height:48px;
+ width:240px;max-width:calc(100% - 140px);min-height:56px;
  padding:10px 20px;gap:8px;border:0;border-radius:16px;
  background:#245BFF;color:#fff;box-shadow:0 6px 20px #12338e38,0 1px 4px #151b2b30;
- font:700 16px/1.2 Onest,system-ui,sans-serif;white-space:nowrap;
+ font:700 17px/1.2 Onest,system-ui,sans-serif;white-space:nowrap;
 }
 #editRoute:enabled:hover,#editRoute:enabled:active{background:#1543D9;color:#fff}
 #editRoute:focus-visible{outline:3px solid #fff;box-shadow:0 0 0 6px #1543D9}
@@ -788,7 +788,7 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 #evDetails .evPair #evAdd{flex:1.55;white-space:normal;line-height:1.25}
 .map-wrap{container-type:inline-size}
 @container(max-width:350px){
- #editRoute{padding:10px 12px;font-size:15px;gap:6px;max-width:calc(100% - 116px)}
+ #editRoute{padding:10px 12px;font-size:16px;gap:6px;max-width:calc(100% - 122px)}
 }
 @container(max-width:290px){
  #editRoute{margin-left:8px;max-width:calc(100% - 80px);white-space:normal}
@@ -1229,9 +1229,9 @@ $('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'vi
 function toggleStop(p){
  if(!p||calculating||$('trip').open)return;
  const i=stops.findIndex(stop=>stop.id===p.id);
- if(i>=0){stops.splice(i,1);resetTrip();return false}
+ if(i>=0){stops.splice(i,1);resetTrip();return}
  if(!valid(p)||stops.length>=6)return;
- add(p);return true
+ add(p)
 }
 $('add').onclick=()=>toggleStop(places.find(x=>x.id===selected));
 $('stops').onclick=e=>{
@@ -1551,8 +1551,7 @@ const eventsUI=(()=>{
  $('evAdd').onclick=()=>{
   const venue=venueFor(chosen.place);
   if(!venue)return;
-  const added=toggleStop(venue);
-  $('evMessage').textContent=added?'Площадка добавлена. Планировщик учитывает только время в пути.':'Площадка удалена из маршрута.'
+  toggleStop(venue);
  };
  function clearLink(){
   serial++;
