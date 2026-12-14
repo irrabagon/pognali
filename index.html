@@ -138,11 +138,6 @@ dialog h2{margin:0 0 15px;letter-spacing:-.04em}
 .stop{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;font-size:13px}
 .stop button{min-height:32px;padding:4px 9px}
 #matches{max-height:160px;overflow:auto}
-#gallery{width:min(870px,96vw)}
-#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(215px,100%),1fr));gap:16px;margin-top:18px}
-#grid img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block;margin-bottom:6px}
-#grid a{color:inherit;text-decoration:none}
-#grid button{width:100%;border:0;text-align:left;padding:4px 0;color:var(--accent)}
 .cluster,.number{display:grid;place-items:center;background:var(--accent);border:2px solid #ffffff;box-shadow:0 0 0 3px #245BFF22;border-radius:100%;color:#ffffff;font:700 13px var(--mono)}
 .cluster.done{background:#1543D9;color:#ffffff;border-color:var(--seen);box-shadow:none}
 .number{background:#fff;color:var(--ink);border-color:#245BFF}
@@ -246,8 +241,6 @@ dialog h2{font-size:26px;margin:0 0 24px}
 #suggest+.row{border-top:1px solid var(--line);margin-top:12px}
 #summary:not(:empty),.stop{background:#F5F7FA;border-radius:10px;padding:12px}
 .stop{padding:6px 8px 6px 12px}
-#grid img{border-radius:12px}
-#grid button{justify-content:flex-start}
 #tripKey{border-radius:12px;left:20px;bottom:24px}
 @keyframes rise{from{transform:translateY(16px);opacity:0}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:no-preference){dialog[open]{animation:rise .22s ease-out}}
@@ -277,7 +270,6 @@ aside{padding:0}
 .map-actions{right:10px;bottom:118px}
 .leaflet-right .leaflet-control-zoom{margin-right:10px;margin-bottom:8px}
 dialog{padding:18px;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;max-height:93dvh;padding-bottom:max(20px,env(safe-area-inset-bottom))}
-#grid{grid-template-columns:1fr 1fr}
 #tripKey{left:8px}
 .row select{font-size:16px}
 }
@@ -292,7 +284,6 @@ dialog{padding:18px;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px
 .panel .links>*{padding:8px;white-space:nowrap;min-width:0}
 .panel #photos{background:#F5F7FA;border:1px solid var(--line);color:#151B2B}
 .panel #photos:hover{background:#E2E6ED}
-#grid button{font-size:14px}
 @media(max-width:760px){.map-actions{top:12px;bottom:auto}.panel .links>*{font-size:clamp(11px,3.35vw,13px);padding:6px}.panel .links a{gap:4px}.panel .links{grid-template-columns:auto 1fr 40px}.panel .place-image{margin-top:0}}
 @media(max-width:360px){.panel .links .route svg{display:none}.panel{padding-inline:12px}}
 /* Native modal layer keeps Leaflet controls below the active sheet. */
@@ -399,7 +390,7 @@ body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--ac
  #panel .links #add:disabled{color:#626D80!important;background-color:#E2E6ED!important}
 }
 /* Shared sheets. Only the content scrolls. */
-#trip[open],#gallery[open],dialog#panel[open]{
+#trip[open],dialog#panel[open]{
  --pad:24px;display:flex;flex-direction:column;overflow:hidden;padding:0;max-height:92dvh;
 }
 #trip{width:min(540px,100%)}
@@ -457,9 +448,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
 #tripActions #drive:hover{background:#1543D9}
 #tripActions #draw:hover{background:#E2E6ED}
 #tripActions svg,#suggest svg{width:20px;height:20px}
-#gallery .sheetBody>a{display:inline-flex;align-items:center;gap:8px;min-height:48px;font-size:16px}
-#grid{gap:18px;margin-top:10px}
-#grid button{font-size:16px;min-height:44px;line-height:1.25}
 #panel .sheetHead{padding-block:10px}
 #panel .place-meta{display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center;margin:0;font-size:14px}
 #panel #category{padding:0;font-size:14px}
@@ -503,7 +491,7 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #panel #conditions{padding-bottom:0}
 }
 @media(max-width:760px){
- #trip[open],#gallery[open],dialog#panel[open]{--pad:18px;max-height:94dvh}
+ #trip[open],dialog#panel[open]{--pad:18px;max-height:94dvh}
  dialog#panel[open]{max-height:83dvh}
  .sheetHead{padding-block:10px}
  .sheetHead h2{font-size:23px}
@@ -522,10 +510,9 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #tripKey{grid-template-columns:1fr auto;gap:0;max-width:calc(100% - 74px)}
  #tripKey #routeTitle{grid-column:1;grid-row:1;padding:2px 6px}
  #tripKey #hideRoute{grid-column:2;grid-row:1/3}
- #grid{gap:12px}
 }
 @media(max-width:385px){
- #trip[open],#gallery[open],dialog#panel[open]{--pad:14px}
+ #trip[open],dialog#panel[open]{--pad:14px}
  #tripActions{grid-template-columns:1fr;gap:8px;padding-top:10px}
  #tripActions>*{min-height:48px}
  .brand{font-size:15px;gap:4px}
@@ -536,7 +523,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  .toolbar .filters button,.toolbar:has(#clear:not([hidden])) .filters button{font-size:14px;padding:0 4px}
  .toolbar{padding-inline:8px;gap:4px}
  .toolbar:has(#clear:not([hidden])) .filters .count{display:none}
- #grid{grid-template-columns:1fr}
  #trip .row{gap:8px}
  #trip .row label{width:calc(50% - 4px)}
  #trip #stops .stop{gap:8px}
@@ -549,7 +535,7 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #trip .row label{width:100%}
 }
 @media(max-height:500px){
- #trip[open],#gallery[open],dialog#panel[open]{max-height:100dvh}
+ #trip[open],dialog#panel[open]{max-height:100dvh}
  .sheetHead{padding-block:4px}
  #tripActions{padding-block:6px}
 }
@@ -916,7 +902,6 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 </div>
 <footer id="tripActions" hidden><button class="primary" id="calculate">Рассчитать маршрут</button><button id="draw" hidden><i data-icon="map"></i>На карте</button><a class="route" id="drive" hidden target="_blank" rel="noopener">В Яндекс Карты <i data-icon="arrow"></i></a></footer>
 </dialog>
-<dialog id="gallery" aria-label="Фотографии"><header class="sheetHead"><h2 autofocus tabindex="-1">Фотографии</h2><button class="close" data-dismiss aria-label="Закрыть"><i data-icon="x"></i></button></header><div class="sheetBody"><a href="https://unsplash.com/@irrabagon" target="_blank" rel="noopener">Александр Попадьин · Unsplash <i data-icon="arrow"></i></a><div id="grid"></div></div></dialog>
 
 <dialog id="evFilters" aria-labelledby="evFiltersTitle">
  <header class="sheetHead"><h2 id="evFiltersTitle">События</h2><button class="close" data-dismiss aria-label="Закрыть фильтры"><i data-icon="x"></i></button></header>
@@ -1073,11 +1058,6 @@ function conditions(c){
  const [t,desc,w,v]=sky(c).split(' · ');
  return '<span>'+icon(c.weather_code===0?'sun':'cloud')+t+' · '+desc+'</span><span>'+icon('wind')+w+'</span>'+(v?'<span title="Видимость">'+icon('eye')+v.replace('видимость ','')+'</span>':'')
 }
-const albums={
-p1:['1790364653471-e8c6b7c2a5a0','2ppbsXHrHEI'],p2:['1789497813464-c5f7e3f6e923','z1QSwk6xoRc'],p5:['1790880180542-534aecf8c4c2','nC7Ftz_yduo'],
-p17:['1787857934688-a4e1662ddfcb','CsdPMWT_PP0'],p11:['1775931316439-76db54b7a584','2XW3yKcF0sg'],p10:['1786282667688-742dd35b3747','CXoRpXCD8ds'],p16:['1753640732153-5781a7f81fc4','I-CIjZxwDAA'],p15:['1785864563254-3b8a5e665ff9','YDW3QpCCm0A'],p12:['1774189710127-7c02f961f367','AAS6KczQpog'],p14:['1793204641393-459fa1a96c83','mYBbTsvC0wY']};
-const photoURL=id=>'https://images.unsplash.com/photo-'+albums[id][0]+'?auto=format&fit=max&w=800&q=80';
-const original=id=>'https://unsplash.com/photos/'+albums[id][1];
 const topics={'Природа':/природ|лес|озер|парк|болот|троп|гор[аы] |берег|кос[аы]|исток|бухт|пляж|устье|побереж/, 'Вода':/рек[аи]|мор[ея]|гэс|водосброс|плотин|пляж|шлюз|озер|набереж|канал|берег|бухт|мост|пирс|побереж|коса|слияние|устье/,'Индустриал':/гэс|завод|водонапор|пивовар|мельниц|плотин|шлюз|водосброс|мост|промышл/,'Архитектура':/кирх|замок|усадьб|школ|музе|башн|мост|архитектур|город|замк|пивовар|дом |ворота/,'Руины':/руин|заброш|разруш|развалин|бальга|каймен|заалау|бранденбург|ботенена|вонсдорф/};
 const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[«»„“”".,·–—-]+/g,' ').replace(/\s+/g,' ').trim();
 const topic=(p,t)=>!t||topics[t].test(norm(p.name+' '+p.category+(t==='Руины'?' '+p.note:'')));
@@ -1097,8 +1077,6 @@ function locate(){
  ok(here)},no,{timeout:10000,maximumAge:60000})
  })}
 $('theme').onchange=updateResults;
-$('grid').onclick=e=>{if(e.target.dataset.show){$('gallery').close();reveal(e.target.dataset.show)}};
-function reveal(id){eventsUI.reset();$('theme').value='';$('search').value='';choose('all');openPlace(id,'gallery')}
 document.querySelectorAll('[data-dismiss]').forEach(x=>x.onclick=()=>x.closest('dialog').close());
 const forecastCache=new Map();
 async function request(url){
@@ -1157,7 +1135,7 @@ function card(p,note){
 
 let calculating=false;
 function syncControls(){
- const locked=$('trip').open||$('gallery').open||(compact.matches&&$('panel').open);
+ const locked=$('trip').open||(compact.matches&&$('panel').open);
  for(const id of ['plan','export','editRoute','hideRoute'])$(id).disabled=locked||!ready;
  const venue=eventsUI.venueFor($('evDetails').dataset.place);
  const point=places.find(x=>x.id===selected),full=stops.length>=6;
@@ -1668,10 +1646,6 @@ function setView(listMode) {
 
 function showPhoto(p) {
   $('placeImage').querySelector('figcaption').innerHTML='<a id="credit" target="_blank" rel="noopener"></a>';
-  if(albums[p.id]){
-    $('placeImage').hidden=false;$('image').alt=p.name;$('image').src=photoURL(p.id);
-    $('credit').textContent='Александр Попадьин · Unsplash';$('credit').href=original(p.id);return
-  }
   $('placeImage').querySelector('figcaption').insertAdjacentHTML('beforeend',' · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · кадрировано');
   const photo = IMAGE_CREDITS[p.id];
   $('placeImage').hidden = !photo;
@@ -1712,7 +1686,7 @@ function openPlace(id, source) {
   $('photos').href = 'https://yandex.ru/images/search?text=' + encodeURIComponent(p.name + ' Калининградская область');
   showPhoto(p);
   }
-  if(compact.matches||narrow.matches||source==='gallery')setView(false);
+  if(compact.matches||narrow.matches)setView(false);
   if(!$('panel').open)panelMode();
   syncControls();
   render();
@@ -1796,7 +1770,7 @@ $('search').onkeydown=e=>{
  if(e.key==='Enter'&&!e.isComposing&&norm($('search').value)&&visible().length){e.preventDefault();openPlace(visible()[0].id,'list')}
 };
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&!document.querySelector('dialog:modal')&&!$('visitConfirm').open&&selected&&!compact.matches&&!$('trip').open&&!$('gallery').open&&e.target!==$('search')){
+ if(e.key==='Escape'&&!document.querySelector('dialog:modal')&&!$('visitConfirm').open&&selected&&!compact.matches&&!$('trip').open&&e.target!==$('search')){
   e.preventDefault();closePlace(true)
  }
 });
