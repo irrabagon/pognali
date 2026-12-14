@@ -155,7 +155,8 @@ svg{flex:none}
 .head-actions,.filters{background:#F5F7FA;border:1px solid var(--line);border-radius:13px;padding:3px;gap:2px}
 .mode,.filters button{background:transparent;border:0;color:#626D80;padding:0 14px;min-height:36px;border-radius:9px}
 .mode[aria-pressed=true],.filters button[aria-pressed=true]{color:#1543D9;background:#EAF0FF;box-shadow:0 2px 6px #151B2B24;font-weight:600}
-.head-actions .mode[aria-pressed=false]:hover{color:#626D80;background:#E2E6ED}
+.head-actions .mode[aria-pressed=true]{color:#424B59;background:#E3E6EB;border-color:#C8CDD5;box-shadow:none}
+@media (hover:hover) and (pointer:fine){.head-actions .mode[aria-pressed=false]:hover{color:#626D80;background:#ECEEF2}}
 .filters button:hover{color:#151B2B;background:#EAF0FF}
 .layout{padding:0;position:relative}
 .workspace{gap:0}
@@ -568,10 +569,14 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
 
 #map .evGroup{display:flex;align-items:center;justify-content:center;gap:4px;font-size:14px}
 #map .evGroup::after{left:calc(50% - 5px)}
-#map .evChoices{max-height:min(38dvh,310px);overflow:auto;overscroll-behavior:contain}
-#map .evChoices button{display:block;width:100%;height:auto;white-space:normal;text-align:left;background:white;color:var(--ink);font-size:14px;font-weight:500;line-height:1.35;border:0;border-bottom:1px solid #eee;padding:10px 6px}
-#map .evChoices button:hover{background:#F3F4F6}
-#map .evChoices small{display:block;color:#1F2937;font-size:13px;margin-bottom:3px}
+#groupPicker[open]{--pad:12px;position:fixed;inset:auto;display:flex;flex-direction:column;margin:0;padding:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 10px 32px #14234026}
+#groupPicker::backdrop{background:transparent}
+#groupPicker .sheetHead{padding-block:3px}
+#groupPicker #groupTitle{font-size:17px}
+#groupPicker .evChoices{min-height:0;padding-inline:8px;max-height:310px;overflow:auto;overscroll-behavior:contain}
+#groupPicker .evChoices button{display:block;width:100%;height:auto;white-space:normal;text-align:left;background:white;color:var(--ink);font-size:14px;font-weight:500;line-height:1.35;border:0;border-bottom:1px solid #eee;padding:10px 6px}
+#groupPicker .evChoices button:hover{background:#F3F4F6}
+#groupPicker .evChoices small{display:block;color:#1F2937;font-size:13px;margin-bottom:3px}
 
 .map-actions{display:flex;flex-direction:column;align-items:center;gap:8px}
 
@@ -810,6 +815,10 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 </main>
 <div class="toast" id="toast" role="status"></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<dialog id="groupPicker" aria-labelledby="groupTitle">
+<header class="sheetHead"><h2 id="groupTitle"></h2><button class="close" type="button" aria-label="Закрыть список" data-dismiss><i data-icon="x"></i></button></header>
+<div id="groupChoices" class="evChoices"></div>
+</dialog>
 <dialog id="visitConfirm" aria-labelledby="visitQuestion" aria-describedby="visitExplain">
  <h2 id="visitQuestion">Сбросить посещения?</h2>
  <p id="visitExplain">Все места снова станут непосещёнными в этом браузере. Маршрут сохранится.</p>
@@ -1444,8 +1453,8 @@ function resetTrip(persist=true){
  $('draw').hidden=$('drive').hidden=true;$('summary').textContent='';
 
  $('stops').innerHTML=stops.map((p,i)=>{
- const [title,...rest]=p.event?[p.title,(expired(p)?'Завершилось · ':'')+eventTime(p),p.venue,p.town]:p.name.split(' · ');
- return '<div class="stop"><b class="idx">'+(i+1)+'</b><div class="stopText">'+escape(title)+(p.approx?' ≈':'')+(rest.length?'<small>'+escape(rest.join(' · '))+'</small>':'')+'</div><button aria-label="Убрать '+escape(p.name)+'" data-remove="'+i+'">'+icon('x')+'</button></div>'
+ const [title,...rest]=p.event?[p.title,eventTime(p),p.venue,p.town]:p.name.split(' · ');
+ return '<div class="stop"><b class="idx">'+(i+1)+'</b><div class="stopText">'+escape(title)+(p.approx?' ≈':'')+(rest.length?'<small>'+(p.event?'<span data-expiry="'+i+'"'+(expired(p)?'':' hidden')+'>Завершилось · </span>':'')+escape(rest.join(' · '))+'</small>':'')+'</div><button aria-label="Убрать '+escape(p.name)+'" data-remove="'+i+'">'+icon('x')+'</button></div>'
  }).join('');
  if(!stops.length)$('settings').open=true;
  $('findStop').value='';$('matches').innerHTML='';
@@ -1465,7 +1474,12 @@ function add(p){
  }
 }
 $('settings').addEventListener('toggle',()=>{if($('trip').open)syncControls()});
+function refreshTripTimes(){
+ for(const label of $('stops').querySelectorAll('[data-expiry]'))label.hidden=!expired(stops[+label.dataset.expiry]);
+ if($('tripExpired'))$('tripExpired').hidden=!stops.some(expired)
+}
 function planner(suggest=false){
+ refreshTripTimes();
  if(!$('trip').open){$('settings').open=suggest||!stops.length;$('trip').showModal();syncControls();$('tripBody').scrollTop=0}
 }
 $('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';}planner(true)};
@@ -1529,14 +1543,19 @@ async function plan(auto){
  try{
  const start=$('origin').value==='gps'?await locate():places.find(p=>p.id===$('origin').value)||city;
  if(token!==task)return;
- let pool=auto?places.filter(p=>valid(p)&&p.id!==start.id&&($('scope').value==='all'||p.status===$('scope').value)).sort((a,b)=>km(start,a)-km(start,b)).slice(0,55):stops.slice();
+ let pool=auto?places.filter(p=>valid(p)&&coordKey(p)!==coordKey(start)&&($('scope').value==='all'||p.status===$('scope').value)).sort((a,b)=>km(start,a)-km(start,b)).slice(0,55):stops.slice();
  if(!pool.length)return say($('scope').value==='visited'&&!visits.size?'Нет посещённых мест. Выберите «Все» или «Не был».':'Нет подходящих мест. Измените фильтры.');
- if(!auto&&pool.some(x=>x.id===start.id))return say('Уберите стартовую точку из остановок. Она уже включена в маршрут.');
+ if(!auto&&pool.some(x=>coordKey(x)===coordKey(start))){
+  $('settings').open=true;
+  return say('Старт совпадает с остановкой. Выберите другой старт или уберите эту остановку.')
+ }
  const groups=groupStops(pool);
  const members=new Map(groups.map(g=>[g[0],g]));
  const ps=[start,...members.keys()];
  let matrix,estimate=false;
  try{matrix=(await road('table/v1/driving/'+coords(ps)+'?annotations=duration')).durations}catch{}
+ if(matrix&& !auto && matrix.some((row,i)=>row.some((n,j)=>i!==j&&n===0)))return say('Нулевой участок дороги. Проверьте старт и соседние остановки.');
+ if(matrix)matrix=matrix.map((row,i)=>row.map((n,j)=>i===j||n>0?n:null));
  if(!matrix){estimate=true;matrix=ps.map(a=>ps.map(b=>a===b?0:km(a,b)*95+300))}
  if(token!==task)return;
  const options=circuits(matrix,limit,auto);
@@ -1568,7 +1587,12 @@ async function plan(auto){
  if(token!==task)return;
  const pick=shortlist[0],all=[start,...pick.points,start];
  let route,waypoints;
- try{const response=await road('route/v1/driving/'+coords(all)+'?overview=full&geometries=geojson&steps=false');route=response.routes[0];waypoints=response.waypoints}catch{}
+ try{const response=await road('route/v1/driving/'+coords(all)+'?overview=full&geometries=geojson&steps=false');const first=response.routes?.[0];
+  if(token!==task)return;
+  if(first?.duration===0||first?.distance===0||first?.legs?.some(leg=>leg.duration===0||leg.distance===0))return say('Нулевой участок дороги. Проверьте старт и соседние остановки.');
+  if(first?.geometry?.coordinates?.length>1&&first.duration>0&&first.distance>0){
+   route=first;waypoints=response.waypoints
+  }}catch{}
  if(token!==task)return;
  const duration=route?.duration??pick.total;
  if(auto&&duration>limit)return say('После уточнения дороги маршрут длиннее лимита. Увеличьте время.');
@@ -1579,11 +1603,12 @@ async function plan(auto){
  const title=(!route?'Схема · ':'')+(route?Math.round(route.distance/1000)+' км · ':estimate?'Грубая оценка · ':'')+mins(duration)+' за рулём';
  const agenda=stops.filter(p=>p.event);
  const clashes=agenda.some((e,i)=>agenda.slice(0,i).some(a=>a.begin>=e.begin||(a.end&&a.finish>e.begin)));
- const note=[new Set(agenda.map(e=>e.date)).size>1?'События в разные дни.':'',agenda.length?'Расписание событий не учтено.':'',agenda.some(expired)?'Есть завершившиеся события.':'',clashes?'Время событий пересекается или нарушен порядок.':'',stops.length>pick.points.length?'Совпадающие адреса объединены на карте.':'',duration>limit?'Превышен лимит времени.':'',route?'':'Схема по прямой. Проверьте дорогу в Яндексе.',stops.some(p=>p.approx)?'≈ Метка ориентировочная.':'',waypoints?.some(x=>x.distance>300)?'От дороги до метки больше 300 м.':''].filter(Boolean).join(' ');
+ const note=[new Set(agenda.map(e=>e.date)).size>1?'События в разные дни.':'',agenda.length?'Расписание событий не учтено.':'',clashes?'Время событий пересекается или нарушен порядок.':'',stops.length>pick.points.length?'Совпадающие адреса объединены на карте.':'',duration>limit?'Превышен лимит времени.':'',route?'':'Схема по прямой. Проверьте дорогу в Яндексе.',stops.some(p=>p.approx)?'≈ Метка ориентировочная.':'',waypoints?.some(x=>x.distance>300)?'От дороги до метки больше 300 м.':''].filter(Boolean).join(' ');
  $('summary').innerHTML='<div class="metrics"><div><small>За рулём</small><b>'+mins(duration)+'</b></div><div><small>Расстояние</small><b>'+(route?Math.round(route.distance/1000)+' км':'Нет данных')+'</b></div></div>'+
  '<div class="return">'+icon('route')+'<span>'+escape(start.name)+' · туда и обратно</span></div>'+
  '<div class="forecast"><strong>Погода сейчас · '+escape((pick.sample||stops[0]).name)+'</strong><div>'+conditions(c)+'</div></div>'+
- (note?'<div class="notice">'+escape((estimate&&!route?'Грубая оценка. ':'')+note)+'</div>':'');
+ (note?'<div class="notice">'+escape((estimate&&!route?'Грубая оценка. ':'')+note)+'</div>':'')+
+ (agenda.length?'<div class="notice" id="tripExpired"'+(agenda.some(expired)?'':' hidden')+'>Есть завершившиеся события.</div>':'');
  $('drive').href='https://yandex.ru/maps/?rtt=auto&rtext='+all.map(p=>p.lat+','+p.lon).join('~');
  $('drive').hidden=false;$('draw').hidden=!map;$('settings').open=false;syncControls();
  $('routeTitle').textContent=title;$('draw').onclick=()=>drawTrip(!!route);
@@ -1592,6 +1617,26 @@ async function plan(auto){
  finally{if(token===task){calculating=false;syncControls();if($('trip').open&&[document.body,$('trip')].includes(document.activeElement))$('summary').focus()}}
 }
 $('calculate').onclick=()=>plan(false);$('suggest').onclick=()=>plan(true);
+function openChoices(marker,box,title){
+ const dialog=$('groupPicker'),list=$('groupChoices');
+ if(dialog.open)dialog.close();
+ $('groupTitle').textContent=title;
+ list.replaceChildren(...Array.from(box.children));
+ const position=()=>{
+  const area=$('map').getBoundingClientRect(),at=marker.getBoundingClientRect();
+  const width=Math.min(320,area.width-16);
+  dialog.style.width=width+'px';
+  dialog.style.maxHeight=Math.max(80,area.height-16)+'px';
+  dialog.style.left=Math.max(area.left+8,Math.min(area.right-width-8,at.left+at.width/2-width/2))+'px';
+  dialog.style.top=Math.max(area.top+8,Math.min(area.bottom-dialog.offsetHeight-8,at.top-dialog.offsetHeight-6))+'px'
+ };
+ dialog.showModal();position();list.scrollTop=0;
+ const back=()=>{dialog.close();if(marker.isConnected)marker.focus({preventScroll:true})};
+ dialog.oncancel=e=>{e.preventDefault();back()};
+ dialog.querySelector('[data-dismiss]').onclick=back;
+ list.querySelector('button').focus({preventScroll:true})
+}
+window.addEventListener('resize',()=>{if($('groupPicker').open)$('groupPicker').close()});
 function drawTrip(real){
  $('trip').close();closePlace();setView(false);resizeMap();routeLayer?.clearLayers();routeLayer=L.layerGroup().addTo(map);
  L.polyline(line,{weight:4,color:'#245BFF',opacity:.8,dashArray:real?null:'6 9'}).addTo(routeLayer);
@@ -1608,10 +1653,9 @@ function drawTrip(real){
    for(const item of group){
     const button=document.createElement('button');button.type='button';
     button.textContent=(expired(item)?'Завершилось · ':'')+item.name+(item.event?' · '+eventTime(item):'');
-    button.onclick=()=>{map.closePopup();openPlace(item.id,'route')};box.append(button)
+    button.onclick=()=>{$('groupPicker').close();openPlace(item.id,'route')};box.append(button)
    }
-   L.popup({minWidth:200,maxWidth:250}).setLatLng(marker.getLatLng()).setContent(box).openOn(map);
-   box.querySelector('button').focus({preventScroll:true})
+   openChoices(el,box,'Остановки маршрута')
   })
  });
  $('tripKey').hidden=false;syncMapState(visible());requestAnimationFrame(()=>map.fitBounds(line,{paddingTopLeft:[32,92],paddingBottomRight:[40,100],maxZoom:14}))
@@ -1700,13 +1744,11 @@ const eventsUI=(()=>{
  function row(e){
   return '<button class="item evRow '+(selected===e.id?'selected':'')+'" data-id="'+escape(e.id)+'">'+icon('calendar')+'<span><b>'+escape(e.title)+'</b><small>'+escape(e.town)+' · '+dateLabel(e.begin)+' в '+e.start+'</small></span></button>'
  }
- let popup;
  function draw(items){
   if(!layer){
    layer=L.layerGroup().addTo(map);
    map.on('zoomend',()=>draw(results()))
   }
-  if(popup){popup.remove();popup=null}
   layer.clearLayers();
   const groups=[];
   for(const e of items){
@@ -1723,7 +1765,7 @@ const eventsUI=(()=>{
     icon:L.divIcon({className:'evMarker'+(multi?' evGroup':'')+(focus?' focused':''),html:icon('calendar')+(multi?'<b>'+count+'</b>':''),iconSize:[width,32],iconAnchor:[width/2,55]}),
     zIndexOffset:800,autoPanOnFocus:false,bubblingMouseEvents:false,title
    }).addTo(layer).bindTooltip(escape(title),{direction:'top',offset:[0,-56]});
-   const el=marker.getElement();el.dataset.placeId=e.id;el.setAttribute('aria-label',title);
+   const el=marker.getElement();el.dataset.placeId=e.id;el.dataset.eventIds=events.map(item=>item.id).join(' ');el.setAttribute('aria-label',title);
    marker.on('click',()=>{
     if(!multi)return openPlace(e.id,'marker');
     marker.closeTooltip();
@@ -1732,16 +1774,22 @@ const eventsUI=(()=>{
     for(const item of events){
      const b=document.createElement('button');b.type='button';
      b.innerHTML='<small>'+escape(dateLabel(item.begin)+' · '+item.start+' · '+item.town)+'</small>'+escape(item.title);
-     b.onclick=()=>openPlace(item.id,'list');
+     b.onclick=()=>{$('groupPicker').close();openPlace(item.id,'eventGroup')};
      box.append(b)
     }
-    popup=L.popup({autoPan:false,minWidth:210,maxWidth:260,offset:[0,-50]}).setLatLng(marker.getLatLng()).setContent(box).openOn(map)
+    openChoices(el,box,'События рядом')
    })
   }
  }
  const point=p=>p.lat+','+p.lon;
  function routeLink(){
-  $('evGo').href='https://yandex.ru/maps/?rtt=auto&rtext='+(from?point(from):'')+'~'+point(chosen);
+  const same=from&&point(from)===point(chosen);
+  $('evGo').href=same?'https://yandex.ru/maps/?pt='+chosen.lon+','+chosen.lat+'&z=16':'https://yandex.ru/maps/?rtt=auto&rtext='+(from?point(from):'')+'~'+point(chosen);
+  if(same){
+   $('evResult').textContent='Старт совпадает с местом события. Ехать не нужно.';
+   $('evCalc').disabled=true
+  }
+  return same
  }
  function newStart(){
   serial++;const key=$('evFrom').value;
@@ -1767,17 +1815,17 @@ const eventsUI=(()=>{
   $('evCalc').disabled=true;info.textContent='Рассчитываю дорогу…';
   try{
    const origin=from||await locate();if(serial!==job)return;
-   from=origin;routeLink();
+   from=origin;if(routeLink())return;
    const r=await road('route/v1/driving/'+coords([origin,e])+'?overview=false');
    if(serial!==job)return;
    const duration=r.routes[0].duration;
-   if(!Number.isFinite(duration))throw Error();
+   if(!Number.isFinite(duration)||duration<=0)throw Error();
    const depart=e.begin-(Math.ceil(duration/60)+15)*60000;
    const now=Date.now();
    const advice=e.finish<=now?'Событие завершилось.':depart<now?'К началу с запасом уже не успеть.':'Выезд '+dateLabel(depart)+' в '+clock(depart)+' с запасом 15 минут.';
    info.textContent='На машине около '+mins(duration)+' без пробок. '+advice+(r.waypoints?.some(x=>x.distance>300)?' От дороги до метки больше 300 м.':'');
   }catch{if(serial===job)info.textContent=from?'Время недоступно. Проверьте маршрут в Яндекс Картах.':'Геопозиция недоступна. Выберите другую точку старта.'}
-  finally{if(serial===job)$('evCalc').disabled=false}
+  finally{if(serial===job)$('evCalc').disabled=!!from&&point(from)===point(e)}
  };
  $('evShare').onclick=async()=>{
   const url=location.href.split('#')[0]+'#events/'+chosen.slug;
@@ -1810,13 +1858,19 @@ const eventsUI=(()=>{
  function refreshSchedule(){
   const now=Date.now();
   if(ready&&(ymd(now)!==ymd(stamp)||catalog.some(e=>[e.begin,e.finish].some(t=>t>stamp&&t<=now)))){
+   refreshTripTimes();
    if(find(selected)?.finish<=now&&$('expiredEvent').hidden){closePlace(true);toast('Событие завершилось')}
    else render()
   }
   stamp=now
  }
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshSchedule()});
- setInterval(()=>{if(!document.hidden)refreshSchedule()},60000);
+ function scheduleBoundary(){
+  const now=Date.now();
+  const next=Math.min(60000-now%60000,...catalog.flatMap(e=>[e.begin-now,e.finish-now]).filter(ms=>ms>0));
+  setTimeout(()=>{if(!document.hidden)refreshSchedule();scheduleBoundary()},next+30)
+ }
+ scheduleBoundary();
  return {venueFor,results,find,draw,row,active,only:()=>opt.mode==='only',reset,open:openEvent,link,clearLink}
 })();
 
@@ -1841,10 +1895,15 @@ function emptyText(){
  return 'Нет мест по этим фильтрам.';
 }
 function syncMapState(items){
- $('noPoints').hidden=!ready||listMode()||!!items.length||!$('tripKey').hidden;
- $('noPoints').querySelector('span').textContent=emptyText();
- $('emptyReset').onclick=resetFilters;
- $('fit').disabled=!items.some(valid)&&$('tripKey').hidden;
+ const mapped=items.some(valid),onlyList=items.length>0&&!mapped;
+ $('noPoints').hidden=!ready||listMode()||mapped||!$('tripKey').hidden;
+ $('noPoints').querySelector('span').textContent=onlyList?'Для найденных мест пока нет координат. Откройте их в списке.':emptyText();
+ $('emptyReset').textContent=onlyList?'Открыть список':'Сбросить фильтры';
+ $('emptyReset').onclick=onlyList?()=>{
+  setView(true);
+  ($('list').querySelector('[data-id]')||$('found')).focus({preventScroll:true})
+ }:resetFilters;
+ $('fit').disabled=!mapped&&$('tripKey').hidden;
 }
 function render(){
   if(!ready)return;
@@ -1916,7 +1975,7 @@ function openPlace(id, source) {
     .replace(/^Посещение подтверждено(?: Александром)?\. (?:Точка на карте ориентировочная: центр места или территории\.|Точное положение нужно уточнить\.)\s*/, '')
     .replace(/^Посещение подтверждено Александром \d{2}\.\d{2}\.\d{4}\. Дата самой поездки неизвестна\.\s*/, '')
     .trim();
-  const precision = p.lat === null ? 'Точка на карте пока не уточнена.' : p.approx ? 'Метка ориентировочная.' : '';
+  const precision = p.lat === null ? 'Координаты пока неизвестны. Добавить место в маршрут нельзя.' : p.approx ? 'Метка ориентировочная.' : '';
   $('precision').textContent = precision;
   $('precision').hidden = !precision;
   card(p,note);
@@ -1943,7 +2002,6 @@ function closePlace(restoreFocus = false) {
   selected = null;
   eventsUI.clearLink();
   if($('panel').open) $('panel').close();
-  resizeMap();
   syncControls();
   render();
   if (!restoreFocus) return;
@@ -1951,7 +2009,8 @@ function closePlace(restoreFocus = false) {
   if (returnFocus === 'list' && listMode()) {
     ([...$('list').querySelectorAll('[data-id]')].find(button => button.dataset.id === id)||$('found')).focus();
   } else {
-    const marker = (returnFocus==='route'&&[...$('map').querySelectorAll('[data-stop-id]')].find(el=>JSON.parse(el.dataset.stopIds).includes(id)))||[...$('map').querySelectorAll('[data-place-id]')].find(element => element.dataset.placeId === id);
+    const group=returnFocus==='eventGroup'&&[...$('map').querySelectorAll('[data-event-ids]')].find(el=>el.dataset.eventIds.split(' ').includes(id));
+    const marker = group||(returnFocus==='route'&&[...$('map').querySelectorAll('[data-stop-id]')].find(el=>JSON.parse(el.dataset.stopIds).includes(id)))||[...$('map').querySelectorAll('[data-place-id]')].find(element => element.dataset.placeId === id);
     (marker || (returnFocus==='route'&&!$('editRoute').hidden?$('editRoute'):$('showMap'))).focus({preventScroll:true});
   }
 }
