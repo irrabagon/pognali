@@ -798,6 +798,20 @@ body:has(#editRoute:not([hidden])) .toast{bottom:94px}
 @media(max-width:760px) and (min-height:501px), (max-width:520px){
  body:has(#editRoute:not([hidden])) .toast{bottom:calc(164px + env(safe-area-inset-bottom))}
 }
+
+/* The itinerary remains reachable if the map is replaced by the compact list. */
+aside > #editRoute{position:static;flex:none;margin:10px auto;max-width:calc(100% - 24px)}
+aside:has(> #editRoute:not([hidden])) #list{flex:1}
+@media(max-height:500px){
+ aside > #editRoute{min-height:44px;margin-block:4px;padding-block:6px}
+ aside:has(> #editRoute:not([hidden])) .list-head{padding-block:3px}
+}
+#panel .links #add[data-in-route]:enabled,#panel #evAdd[data-in-route]:enabled{
+ color:#a62b26;background:#fff3f1;border:1px solid #f1c7c3
+}
+#panel .links #add[data-in-route]:enabled:is(:hover,:active),#panel #evAdd[data-in-route]:enabled:is(:hover,:active){
+ color:#90221d;background:#ffe4e1
+}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 </head>
@@ -940,7 +954,12 @@ function panelMode(){
  if(compact.matches)dialog.showModal();else dialog.show();
  syncControls();
 }
-compact.addEventListener('change',()=>{if(selected){if(compact.matches)setView(false);panelMode()}resizeMap()});
+function positionRoute(){
+ const button=$('editRoute');
+ const parent=document.querySelector(compact.matches&&listMode()?'aside':'.map-wrap');
+ if(button.parentElement!==parent)parent.append(button)
+}
+compact.addEventListener('change',()=>{positionRoute();if(selected){if(compact.matches)setView(false);panelMode()}resizeMap()});
 narrow.addEventListener('change',()=>{if(selected&&narrow.matches)setView(false);resizeMap()});
 
 
@@ -1136,11 +1155,13 @@ function syncControls(){
  const locked=$('trip').open||$('gallery').open||(compact.matches&&$('panel').open);
  for(const id of ['plan','export','editRoute','hideRoute'])$(id).disabled=locked||!ready;
  const venue=eventsUI.venueFor($('evDetails').dataset.place);
- $('evAdd').disabled=!venue||stops.includes(venue)||stops.length>=6||calculating||$('trip').open;
- $('evAdd').textContent=stops.includes(venue)?'В маршруте':stops.length>=6?'Лимит 6 точек':'Добавить в маршрут';
- const point=places.find(x=>x.id===selected),already=stops.includes(point),full=stops.length>=6;
- $('add').disabled=!point||!valid(point)||already||full||calculating||$('trip').open;
- $('add').textContent=already?'В маршруте':full?'Лимит 6 точек':point&&!valid(point)?'Нет координат':'Добавить в маршрут';
+ const point=places.find(x=>x.id===selected),full=stops.length>=6;
+ for(const [button,p] of [[$('add'),point],[$('evAdd'),venue]]){
+  const included=!!p&&stops.some(stop=>stop.id===p.id);
+  button.disabled=calculating||$('trip').open||!p||(!included&&(full||!valid(p)));
+  button.toggleAttribute('data-in-route',included);
+  button.textContent=included?'Удалить из маршрута':full?'Лимит 6 точек':p&&!valid(p)?'Нет координат':'Добавить в маршрут';
+ }
  $('calculate').disabled=calculating||!stops.length;
  $('suggestLabel').textContent=calculating?'Рассчитываю…':stops.length?'Подобрать заново':'Подобрать поездку';
  $('emptyTrip').hidden=!stops.length;
@@ -1158,9 +1179,23 @@ function syncControls(){
 }
 $('trip').addEventListener('close',()=>{
  if(calculating){calculating=false;resetTrip()}
- syncControls()
+ syncControls();
+ if(!stops.length&&document.activeElement===document.body)$('plan').focus({preventScroll:true})
 });
+// Only store public stop IDs in this tab, never GPS coordinates or a calculated path.
+const routeKey='kgd-trip.stops.v1';
+function restoreStops(){
+ try{
+  const ids=JSON.parse(sessionStorage.getItem(routeKey)||'[]');
+  if(Array.isArray(ids))stops=[...new Set(ids)].map(id=>eventsUI.venueFor(id)).filter(p=>p&&valid(p)).slice(0,6)
+ }catch{}
+ resetTrip()
+}
 function resetTrip(){
+ if(ready)try{
+  if(stops.length)sessionStorage.setItem(routeKey,JSON.stringify(stops.map(p=>p.id)));
+  else sessionStorage.removeItem(routeKey)
+ }catch{}
  task++;line=[];calculating=false;
  routeLayer?.clearLayers();$('tripKey').hidden=true;
  $('draw').hidden=$('drive').hidden=true;$('summary').textContent='';
@@ -1181,19 +1216,35 @@ function add(p){
  if(!p||stops.includes(p))return;
  if(stops.length>=6){$('summary').textContent='Максимум 6 остановок';return}
  stops.push(p);resetTrip();$('settings').open=false;
- if($('trip').open){$('findStop').blur();$('tripBody').scrollTop=$('tripBody').scrollHeight}
+ if($('trip').open){
+  const next=$('findStop').disabled?$('calculate'):$('findStop');
+  next.focus({preventScroll:true});next.scrollIntoView({block:'nearest'})
+ }
 }
 $('settings').addEventListener('toggle',()=>{if($('trip').open)syncControls()});
 function planner(suggest=false){
  if(!$('trip').open){$('settings').open=suggest||!stops.length;$('trip').showModal();syncControls();$('tripBody').scrollTop=0}
 }
 $('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';$('genre').value=$('theme').value;}planner(true)};
-$('add').onclick=()=>{const p=places.find(x=>x.id===selected);add(p);if(compact.matches){closePlace();$('editRoute').focus({preventScroll:true})}};
-$('stops').onclick=e=>{const x=e.target.closest('[data-remove]');if(x){stops.splice(+x.dataset.remove,1);resetTrip()}};
-$('emptyTrip').onclick=()=>{stops=[];resetTrip()};
+function toggleStop(p){
+ if(!p||calculating||$('trip').open)return;
+ const i=stops.findIndex(stop=>stop.id===p.id);
+ if(i>=0){stops.splice(i,1);resetTrip();return false}
+ if(!valid(p)||stops.length>=6)return;
+ add(p);return true
+}
+$('add').onclick=()=>toggleStop(places.find(x=>x.id===selected));
+$('stops').onclick=e=>{
+ const x=e.target.closest('[data-remove]');if(!x)return;
+ const i=+x.dataset.remove;
+ stops.splice(i,1);resetTrip();
+ const next=$('stops').querySelectorAll('[data-remove]')[Math.min(i,stops.length-1)];
+ (next||$('findStop')).focus()
+};
+$('emptyTrip').onclick=()=>{stops=[];resetTrip();$('tripTitle').focus();$('tripBody').scrollTop=0};
 $('findStop').oninput=()=>{
  const q=norm($('findStop').value.trim());
- $('matches').innerHTML=q?places.filter(p=>valid(p)&&!stops.includes(p)&&q.split(' ').every(w=>norm(p.name).includes(w))).slice(0,8).map(p=>'<button class="item" data-pick="'+escape(p.id)+'">'+escape(p.name)+' +</button>').join('')||'Ничего не найдено':''
+ $('matches').innerHTML=q?places.filter(p=>valid(p)&&!stops.includes(p)&&q.split(' ').every(w=>norm(p.name).includes(w))).sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q)).slice(0,8).map(p=>'<button class="item" data-pick="'+escape(p.id)+'">'+escape(p.name)+' +</button>').join('')||'Ничего не найдено':''
 };
 $('matches').onclick=e=>{if(e.target.dataset.pick)add(places.find(p=>p.id===e.target.dataset.pick))};
 for(const id of ['origin','budget','genre','scope'])$(id).onchange=resetTrip;
@@ -1500,9 +1551,8 @@ const eventsUI=(()=>{
  $('evAdd').onclick=()=>{
   const venue=venueFor(chosen.place);
   if(!venue)return;
-  add(venue);syncControls();
-  $('evMessage').textContent='Площадка добавлена. Планировщик учитывает только время в пути.';
-  if(compact.matches){closePlace();$('editRoute').focus({preventScroll:true})}
+  const added=toggleStop(venue);
+  $('evMessage').textContent=added?'Площадка добавлена. Планировщик учитывает только время в пути.':'Площадка удалена из маршрута.'
  };
  function clearLink(){
   serial++;
@@ -1537,7 +1587,12 @@ function matchesPlace(p){
 }
 function visible(){
  const points=eventsUI.only()?[]:places.filter(p=>matchesPlace(p)&&(filter==='all'||p.status===filter));
- return [...eventsUI.results(),...points]
+ const items=[...eventsUI.results(),...points];
+ const query=norm($('search').value);
+ if(!query)return items;
+ // Keep the first visible result and the Enter action in agreement.
+ const rank=p=>norm(p.name)===query?0:!p.event&&norm(p.name.split(' · ')[0])===query?1:2;
+ return items.sort((a,b)=>rank(a)-rank(b))
 }
 function emptyText(){
  if($('search').value.trim())return 'Ничего не найдено. Проверьте запрос или очистите фильтры.';
@@ -1600,6 +1655,7 @@ function render(){
 function setView(listMode) {
   if(!map)listMode=true;
   $('layout').classList.toggle('list-mode', listMode);
+  positionRoute();
   $('showList').setAttribute('aria-pressed', String(listMode));
   $('showMap').setAttribute('aria-pressed', String(!listMode));
   syncMapState(visible());
@@ -1824,7 +1880,7 @@ request('./places.json').then(data=>{
  $('list').before(Object.assign(document.createElement('small'),{textContent:'Резервная копия. Обновите страницу.'}));
  toast('Нет связи. Показана резервная копия.')
 }).finally(()=>{
- applyVisits();ready=true;syncControls();
+ applyVisits();ready=true;restoreStops();
  places.filter(valid).sort((a,b)=>a.name.localeCompare(b.name,'ru')).forEach(p=>$('origin').add(new Option(p.name,p.id)));
  render();if(map)fitPlaces(visible());eventsUI.link()
 });
