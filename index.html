@@ -150,7 +150,7 @@ dialog h2{margin:0 0 15px;letter-spacing:-.04em}
 body,button,input,select,.leaflet-container,.tools button,.row button,.links button,.cluster,.number{font-family:Onest,system-ui,sans-serif}
 body{overflow:hidden;font-variant-numeric:tabular-nums}
 button,select,.search,.links a{transition:background .18s,border-color .18s,color .18s,transform .18s;min-height:40px;border-radius:10px;font-size:14px;font-weight:500}
-button, .links a,.brand,.lookup,.topic,.golden,#sky span{display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button, .links a,.brand,.lookup,.golden,#sky span{display:inline-flex;align-items:center;justify-content:center;gap:8px}
 button:active{transform:scale(.97)}
 button:disabled{opacity:.5;cursor:default}
 button:hover{background:#EAF0FF;border-color:#626D80}
@@ -159,7 +159,7 @@ svg{flex:none}
 .brand{font-size:20px;letter-spacing:-.7px;font-weight:700;gap:12px;white-space:nowrap;margin-right:auto}
 .brand svg{height:34px;width:34px;color:var(--accent);stroke-width:1.55}
 .lookup{position:relative;width:min(28vw,380px);color:var(--muted)}
-.lookup svg,.topic svg{position:absolute;left:14px;pointer-events:none}
+.lookup svg{position:absolute;left:14px;pointer-events:none}
 .search{padding:0 14px;height:44px;background:#F5F7FA;font-weight:400;border-color:#E2E6ED}
 .lookup input{padding-left:42px}
 .head-actions,.filters{background:#F5F7FA;border:1px solid var(--line);border-radius:13px;padding:3px;gap:2px}
@@ -174,15 +174,13 @@ svg{flex:none}
 .toolbar,.tools,.map-actions{position:absolute;z-index:610;top:20px;gap:12px;margin:0}
 .toolbar{left:24px}
 .tools{right:24px}
-.filters,.topic,.tools button,.map-actions button,.leaflet-control-zoom,#tripKey{background:#fffffffa;box-shadow:var(--shadow);border:1px solid #E2E6ED}
+.filters,.tools button,.map-actions button,.leaflet-control-zoom,#tripKey{background:#fffffffa;box-shadow:var(--shadow);border:1px solid #E2E6ED}
 .filters button{font-size:14px;padding:0 14px;gap:7px}
 .filters .count{font:500 12px Onest,sans-serif;margin:0;color:#626D80}
 .filters .dot{margin:0}
 .filters button[aria-pressed=true] .dot.unvisited{background:var(--accent)}
 .filters button[aria-pressed=true] .dot.visited{border-color:var(--seen)}
-.topic{position:relative;border-radius:12px}
 select{appearance:none;cursor:pointer;background:#F5F7FA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' fill='none' stroke='%23626D80' stroke-width='1.6'/%3E%3C/svg%3E") right 12px center/15px no-repeat;padding:0 34px 0 12px;text-overflow:ellipsis}
-#theme{border:0;background-color:transparent;padding-left:40px;height:42px;width:158px}
 option{background:#F5F7FA}
 .tools button,.map-actions button,.row select{min-height:44px;border-radius:12px;padding-inline:16px;font-size:14px}
 .tools .primary,.primary,.links .route,.primary:hover{color:#ffffff;background:var(--accent);font-weight:700}
@@ -253,13 +251,10 @@ dialog h2{font-size:26px;margin:0 0 24px}
 .search{font-size:16px;height:42px}
 .mode{width:36px;height:36px;padding:0}
 .toolbar,.tools{position:static;flex-wrap:nowrap;gap:8px;background:#ffffff;padding:0 12px 10px;justify-content:space-between}
-.filters,.topic,.tools button{box-shadow:none}
+.filters,.tools button{box-shadow:none}
 .filters{flex:1;background:#F5F7FA;gap:0}
 .filters button{flex:auto;font-size:13px;gap:5px;padding:0 5px}
 .filters .count{font-size:11px}
-.topic{width:30%;max-width:145px;background:#F5F7FA}
-#theme{width:100%;padding:0 22px 0 9px;background-position:right 6px center;font-size:13px}
-.topic svg{display:none}
 .tools{order:3;display:grid;grid-template-columns:1fr;padding:10px 12px max(10px,env(safe-area-inset-bottom));border-top:1px solid var(--line)}
 .tools button{min-height:46px;font-size:15px}
 .layout.list-mode .workspace{grid-template-columns:1fr}
@@ -274,7 +269,7 @@ dialog{padding:18px;width:100%;max-width:100%;margin:auto 0 0;border-radius:22px
 .row select{font-size:16px}
 }
 @media(max-width:365px){.filters .dot{display:none}.filters button{font-size:12px}.brand{gap:4px}.brand svg{width:21px}.top{padding-inline:8px;gap:6px 3px}.tools,.toolbar{padding-inline:8px}}
-@media(max-height:500px) and (orientation:landscape){.top{display:flex;min-height:0;padding:4px 8px}.lookup{width:28%}.brand{font-size:14px}.tools,.toolbar{position:absolute;top:6px;padding:0;background:transparent}.tools{display:flex}.filters button,.tools button,#theme{font-size:12px;padding-inline:6px}.topic{width:84px}.topic svg{display:none}.panel{max-height:96%;width:360px;bottom:0}.layout.list-mode aside{padding-top:60px}}
+@media(max-height:500px) and (orientation:landscape){.top{display:flex;min-height:0;padding:4px 8px}.lookup{width:28%}.brand{font-size:14px}.tools,.toolbar{position:absolute;top:6px;padding:0;background:transparent}.tools{display:flex}.filters button,.tools button{font-size:12px;padding-inline:6px}.panel{max-height:96%;width:360px;bottom:0}.layout.list-mode aside{padding-top:60px}}
 .panel .close{margin:0 0 -36px;top:0;position:sticky}
 .panel .place-image{margin-top:-20px}
 .panel:has(.place-image:not([hidden])){padding-top:0}
@@ -336,7 +331,7 @@ body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--ac
  .toolbar,.tools{position:static;background:none;box-shadow:none;padding:12px 20px;align-items:center}
  .toolbar{justify-content:flex-start;padding-right:0}
  .tools{padding-left:6px}
- .tools button,.toolbar .topic,.toolbar .filters{box-shadow:none}
+ .tools button,.toolbar .filters{box-shadow:none}
  .workspace{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);border-top:1px solid var(--line);overflow:hidden}
  .workspace:has(#panel[open]){grid-template-columns:minmax(0,1fr) clamp(352px,28vw,416px)}
  .layout.list-mode .workspace{grid-template-columns:clamp(268px,23vw,360px) minmax(0,1fr)}
@@ -363,17 +358,12 @@ body:has(dialog[open]) .tools .primary:enabled{color:#ffffff;background:var(--ac
 }
 @media(min-width:761px) and (max-width:950px){
  .toolbar,.tools{padding:10px 8px;gap:6px}
- .toolbar #theme{width:136px;padding-left:34px}
  #clear{padding:4px}
  .top{display:flex}
 }
 @media(max-width:760px){
  .toolbar{position:static;flex-wrap:wrap;gap:6px}
  .toolbar #clear{padding:0 6px;min-height:30px}
- .toolbar:has(#clear:not([hidden])) .topic{width:44px}
- .toolbar:has(#clear:not([hidden])) .topic:has(option:checked:not([value=""])){border-color:var(--accent);color:var(--accent)}
- .toolbar:has(#clear:not([hidden])) .topic svg{display:block;left:12px}
- .toolbar:has(#clear:not([hidden])) #theme{opacity:0}
  .toolbar .filters button{min-height:38px}
  .toolbar .filters{min-width:0}
  #panel .close{margin-bottom:-40px}
@@ -474,10 +464,9 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
 #list .item small{font-size:14px}
 #list .item{padding:16px}
 #list .item .dot{margin-top:8px}
-#plan,.filters button,#theme,#clear,.mode{min-height:44px;font-size:15px}
+#plan,.filters button,#clear,.mode{min-height:44px;font-size:15px}
 #plan{min-height:48px}
 .filters .count{font-size:13px}
-#theme{height:48px}
 #clear{padding-inline:6px}
 #map .leaflet-control-zoom a{width:44px;height:44px;line-height:44px}
 #map .leaflet-control-zoom .leaflet-disabled{color:#626D80}
@@ -504,8 +493,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #plan{min-height:52px;font-size:17px}
  .filters button{font-size:14px;gap:5px}
  .toolbar .filters button{min-height:42px}
- .toolbar .topic{min-width:44px}
- #theme{font-size:15px}
  #clear{font-size:14px}
  #tripKey{grid-template-columns:1fr auto;gap:0;max-width:calc(100% - 74px)}
  #tripKey #routeTitle{grid-column:1;grid-row:1;padding:2px 6px}
@@ -540,11 +527,6 @@ dialog .sheetHead button.close,dialog#panel[open] .sheetHead button#close{
  #tripActions{padding-block:6px}
 }
 @media(max-width:380px){
- .toolbar .topic{width:48px;flex:none}
- .toolbar .topic svg{display:block;left:14px}
- .toolbar .topic #theme{opacity:0}
- .toolbar .topic:has(option:checked:not([value=""])){border-color:var(--accent);color:var(--accent)}
- .toolbar .topic:focus-within{outline:2px solid var(--accent);outline-offset:2px}
 }
 
 .leaflet-tile-pane{filter:saturate(.56) brightness(1.035) hue-rotate(10deg)}
@@ -599,8 +581,8 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
 #evFilters{--pad:20px;padding:0;max-height:90dvh}
 #evFilters[open]{display:flex;flex-direction:column;overflow:hidden}
 #evForm label,.evDrive label{color:var(--muted);font-size:14px;display:grid;gap:6px}
-#evForm label,#evDate{margin:0 0 14px}
-#evForm select,#evDate,#evFrom{height:48px;border:1px solid var(--line);border-radius:12px;font-size:16px;min-width:0;width:100%;padding-left:12px;color:var(--ink);font-weight:500}
+#evForm label{margin:0 0 14px}
+#evForm select,#evFrom{height:48px;border:1px solid var(--line);border-radius:12px;font-size:16px;min-width:0;width:100%;padding-left:12px;color:var(--ink);font-weight:500}
 #evMeta,.evDrive{display:grid;gap:8px;line-height:1.5}
 #evMeta{font-size:15px}
 #evDescription{line-height:1.5;font-size:16px}
@@ -613,17 +595,9 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
 #evGo:hover,.evPair .primary:hover{background:#1543D9}
 @media(max-width:1020px){
  #evButton{padding:0;min-width:44px;min-height:44px}
- #evButton span{display:none}
-}
-@media(max-width:850px){
- .toolbar .topic{width:44px;flex:none}
- .toolbar .topic svg{display:block;left:12px}
- .toolbar .topic #theme{opacity:0;width:100%;padding:0}
- .toolbar .topic:has(option:checked:not([value=""])){border-color:var(--accent);color:var(--accent)}
- .toolbar .topic:focus-within{outline:2px solid var(--accent)}
+ #evButton{padding-inline:9px;white-space:nowrap;font-size:14px}
 }
 @media(max-width:760px){
- .toolbar .topic #theme{height:42px}
  .toolbar:has(#clear:not([hidden])) .filters .count{display:none}
  .toolbar .filters button{padding-inline:6px}
 }
@@ -654,7 +628,7 @@ dialog[open]{box-shadow:0 18px 60px #151B2B26}
 /* The header and filter controls keep their touch targets at narrow widths. */
 .top{flex-shrink:0}
 .top .lookup,.top .search,.top .brand,.sheetBody,.evPair>*{min-width:0}
-.top .head-actions,.top #resetVisits,.toolbar .topic{flex:none}
+.top .head-actions,.top #resetVisits{flex:none}
 .top #resetVisits{width:max-content;min-width:96px;white-space:nowrap;line-height:1.35;padding:0 12px;border-radius:12px;background:#eef3ff}
 body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!important}
 .top #resetVisits:enabled:hover{background:#dfe9ff}
@@ -671,9 +645,7 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 #clear{gap:4px;white-space:nowrap;min-height:44px;color:#1543d9}
 #clear svg{width:18px;height:18px}
 #evForm label,#evFields,.evDrive{grid-template-columns:minmax(0,1fr);min-width:0}
-#evForm select,#evDate,#evFrom{max-width:100%}
-#evDate{display:block;appearance:none;background:#fff;padding-inline:12px}
-#evDate::-webkit-date-and-time-value{text-align:left}
+#evForm select,#evFrom{max-width:100%}
 #evDetails .evPair button{padding-inline:5px}
 #evGo{display:flex}
 @media(min-width:1051px) and (max-width:1190px){
@@ -691,11 +663,6 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
 @media(max-width:1050px){
  .toolbar #clear span{display:none}
  .layout .toolbar #clear{display:flex;width:44px;min-height:44px;flex:none;padding:0;background:#eaf0ff;border-radius:12px}
- .toolbar .topic{width:44px}
- .toolbar .topic svg{display:block;left:12px}
- .toolbar .topic #theme{opacity:0;width:100%;padding:0}
- .toolbar .topic:has(option:checked:not([value=""])){border-color:var(--accent);color:var(--accent);background:#eaf0ff}
- .toolbar .topic:focus-within{outline:2px solid var(--accent)}
 }
 @media(max-width:760px){
  .top{gap:4px 6px;padding:6px 12px 8px}
@@ -708,7 +675,6 @@ body .top #resetVisits:disabled{background:#f5f7fa!important;color:#626d80!impor
  .layout .toolbar{gap:6px;flex-wrap:nowrap}
  .layout .toolbar .filters{gap:0}
  .layout .toolbar .filters button{min-width:0;padding:0 3px;gap:3px}
- .layout .toolbar .topic{width:44px}
  .toast{bottom:calc(86px + env(safe-area-inset-bottom))}
  #panel .links #route{font-size:15px}
  .evPair button{font-size:15px}
@@ -803,6 +769,25 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 :is(#add,#evAdd)[data-in-route]:focus-visible,#stops button[data-remove]:focus-visible,#emptyTrip:focus-visible{
  outline:2px solid #D10058;outline-offset:2px
 }
+#settings .row label:only-child{width:100%}
+@media(max-width:760px){
+ .layout .toolbar #evButton svg{display:none}
+ .layout .toolbar #evButton{font-size:13px;padding-inline:8px;line-height:1.15}
+}
+@media(max-width:490px){
+ .layout .toolbar .filters .dot{display:none}
+ .layout .toolbar #evButton{white-space:normal;min-width:0;padding-inline:4px}
+ .eventControls{min-width:0;flex:0 1 auto}
+ .eventControls #toggleMapEvents{flex:none}
+ .layout .toolbar .filters{flex:1 0 auto}
+ .layout .toolbar .filters button{flex:1 0 auto}
+}
+@media(max-width:390px){
+ .layout .toolbar .filters .count{display:none}
+ .layout .toolbar .filters{min-width:125px}
+ .layout .toolbar:has(#clear:not([hidden])) .filters button{padding-inline:3px}
+ .layout .toolbar:has(#clear:not([hidden])) #evButton{max-width:84px}
+}
 </style>
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 </head>
@@ -823,8 +808,7 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <button data-filter="visited" aria-pressed="false"><i class="dot visited"></i>Был <span class="count" id="visitedCount"></span></button>
 <button data-filter="unvisited" aria-pressed="false"><i class="dot unvisited"></i>Не был <span class="count" id="unvisitedCount"></span></button>
 </nav>
-<label class="topic"><i data-icon="sliders"></i><select id="theme" aria-label="Сюжет"></select></label>
-<div class="eventControls" role="group" aria-label="События на карте"><button id="evButton" aria-label="Фильтры событий" title="Фильтры событий" aria-haspopup="dialog"><i data-icon="calendar"></i><span>События</span></button><button id="toggleMapEvents" type="button" aria-label="Скрыть события на карте"><i data-icon="eye"></i></button></div>
+<div class="eventControls" role="group" aria-label="События на карте"><button id="evButton" title="Фильтры событий" aria-haspopup="dialog"><i data-icon="calendar"></i><span id="evLabel">Места и события</span></button><button id="toggleMapEvents" type="button" aria-label="Скрыть события на карте"><i data-icon="eye"></i></button></div>
 <button id="clear" title="Очистить фильтры" aria-label="Сбросить фильтры" hidden><i data-icon="x"></i><span>Очистить фильтры</span></button>
 </div>
 <div class="tools"><button id="plan" aria-label="Куда поехать?" class="primary"><i data-icon="route"></i><span id="planLabel">Куда поехать?</span></button></div>
@@ -887,7 +871,7 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
 <details id="settings" open><summary>Параметры поездки</summary>
 <div class="row"><label>Старт и финиш<select id="origin"><option value="">Калининград</option><option value="gps">Моё положение</option></select></label>
 <label>За рулём<select id="budget"><option value="60">До 1 ч</option><option value="90">До 1 ч 30 мин</option><option value="120">До 2 ч</option><option value="180">До 3 ч</option><option value="240">До 4 ч</option><option value="360">До 6 ч</option><option value="9999" selected>Без лимита</option></select></label></div>
-<div class="row"><label>Сюжет<select id="genre"></select></label><label>Места<select id="scope"><option value="unvisited">Не был</option><option value="all">Все</option><option value="visited">Был</option></select></label></div>
+<div class="row"><label>Места<select id="scope"><option value="unvisited">Не был</option><option value="all">Все</option><option value="visited">Был</option></select></label></div>
 <div class="help">Подберём до трёх остановок с учётом погоды. Считаем дорогу туда и обратно без пробок и времени на осмотр.</div>
 <button class="primary" id="suggest"><i data-icon="route"></i><span id="suggestLabel">Подобрать поездку</span></button>
 <div class="hint" id="replaceHint" hidden>Новый подбор заменит текущие остановки.</div>
@@ -908,9 +892,7 @@ button,button :is(span,b,strong,small),.links a,#evGo,#drive,.leaflet-control-zo
  <form class="sheetBody" id="evForm">
   <label>На карте и в списке<select id="evMode"><option value="both">Места и события</option><option value="only">Только события</option><option value="off">Только места</option></select></label>
   <div id="evFields">
-   <label>Когда<select id="evWhen"><option value="all">Все даты</option><option value="now">Сейчас</option><option value="today">Сегодня</option><option value="tomorrow">Завтра</option><option value="weekend">Выходные</option><option value="date">Выбрать дату</option></select></label>
-   <input type="date" id="evDate" aria-label="Дата события" hidden>
-   <label>Категория<select id="evKind"></select></label>
+   <label>Когда<select id="evWhen"><option value="all">Все даты</option><option value="now">Сейчас</option><option value="today">Сегодня</option><option value="tomorrow">Завтра</option><option value="weekend">Выходные</option></select></label>
   </div>
   <div class="evPair"><button type="button" id="evReset">Сбросить</button><button type="submit" class="primary">Применить</button></div>
  </form>
@@ -1041,7 +1023,6 @@ const paths={
  list:'M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01',
  search:'M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6',
  image:'M5 3h14q2 0 2 2v14q0 2-2 2H5q-2 0-2-2V5q0-2 2-2M21 15l-5-5L5 21M10 8a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
- sliders:'M3 7h3m4 0h11M3 17h11m4 0h3M10 7a2 2 0 1 1-4 0 2 2 0 1 1 4 0M18 17a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
  locate:'M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0M12 2v3M12 19v3M2 12h3M19 12h3M14 12a2 2 0 1 1-4 0 2 2 0 1 1 4 0',
  route:'M8 6a3 3 0 1 1-6 0 3 3 0 1 1 6 0M22 18a3 3 0 1 1-6 0 3 3 0 1 1 6 0M8 6h10a3 3 0 1 1 0 6H6a3 3 0 1 0 0 6h10',
  expand:'M8 3H3v5M16 3h5v5M3 16v5h5M21 16v5h-5',x:'M6 6l12 12M6 18 18 6',
@@ -1058,10 +1039,7 @@ function conditions(c){
  const [t,desc,w,v]=sky(c).split(' · ');
  return '<span>'+icon(c.weather_code===0?'sun':'cloud')+t+' · '+desc+'</span><span>'+icon('wind')+w+'</span>'+(v?'<span title="Видимость">'+icon('eye')+v.replace('видимость ','')+'</span>':'')
 }
-const topics={'Природа':/природ|лес|озер|парк|болот|троп|гор[аы] |берег|кос[аы]|исток|бухт|пляж|устье|побереж/, 'Вода':/рек[аи]|мор[ея]|гэс|водосброс|плотин|пляж|шлюз|озер|набереж|канал|берег|бухт|мост|пирс|побереж|коса|слияние|устье/,'Индустриал':/гэс|завод|водонапор|пивовар|мельниц|плотин|шлюз|водосброс|мост|промышл/,'Архитектура':/кирх|замок|усадьб|школ|музе|башн|мост|архитектур|город|замк|пивовар|дом |ворота/,'Руины':/руин|заброш|разруш|развалин|бальга|каймен|заалау|бранденбург|ботенена|вонсдорф/};
 const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[«»„“”".,·–—-]+/g,' ').replace(/\s+/g,' ').trim();
-const topic=(p,t)=>!t||topics[t].test(norm(p.name+' '+p.category+(t==='Руины'?' '+p.note:'')));
-for(const el of [$('theme'),$('genre')]) for(const key of ['',...Object.keys(topics)]) el.add(new Option(key||'Сюжеты',key));
 const city={name:'Калининград',lat:54.7104,lon:20.4522};
 let here=null, me, routeLayer, stops=[], line=[], task=0, previous='', startPoint=city;
 const valid=p=>Number.isFinite(p.lat)&&Number.isFinite(p.lon);
@@ -1076,7 +1054,6 @@ function locate(){
  if(map) me=L.circleMarker([here.lat,here.lon],{color:'white',fillColor:'#245BFF',fillOpacity:1,radius:7}).addTo(map);
  ok(here)},no,{timeout:10000,maximumAge:60000})
  })}
-$('theme').onchange=updateResults;
 document.querySelectorAll('[data-dismiss]').forEach(x=>x.onclick=()=>x.closest('dialog').close());
 const forecastCache=new Map();
 async function request(url){
@@ -1208,7 +1185,7 @@ $('settings').addEventListener('toggle',()=>{if($('trip').open)syncControls()});
 function planner(suggest=false){
  if(!$('trip').open){$('settings').open=suggest||!stops.length;$('trip').showModal();syncControls();$('tripBody').scrollTop=0}
 }
-$('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';$('genre').value=$('theme').value;}planner(true)};
+$('plan').onclick=()=>{if(!stops.length){$('scope').value=filter==='visited'?'visited':'unvisited';}planner(true)};
 function toggleStop(p){
  if(!p||calculating||$('trip').open)return;
  const i=stops.findIndex(stop=>stop.id===p.id);
@@ -1230,7 +1207,7 @@ $('findStop').oninput=()=>{
  $('matches').innerHTML=q?places.filter(p=>valid(p)&&!stops.includes(p)&&q.split(' ').every(w=>norm(p.name).includes(w))).sort((a,b)=>Number(norm(b.name)===q)-Number(norm(a.name)===q)).slice(0,8).map(p=>'<button class="item" data-pick="'+escape(p.id)+'">'+escape(p.name)+' +</button>').join('')||'Ничего не найдено':''
 };
 $('matches').onclick=e=>{if(e.target.dataset.pick)add(places.find(p=>p.id===e.target.dataset.pick))};
-for(const id of ['origin','budget','genre','scope'])$(id).onchange=resetTrip;
+for(const id of ['origin','budget','scope'])$(id).onchange=resetTrip;
 $('editRoute').onclick=()=>planner();$('hideRoute').onclick=()=>{routeLayer?.clearLayers();$('tripKey').hidden=true};
 $('findStop').onkeydown=e=>{
  if(e.key==='Enter'&&!e.isComposing){
@@ -1269,7 +1246,7 @@ async function plan(auto){
  try{
  const start=$('origin').value==='gps'?await locate():places.find(p=>p.id===$('origin').value)||city;
  if(token!==task)return;
- let pool=auto?places.filter(p=>valid(p)&&p.id!==start.id&&topic(p,$('genre').value)&&($('scope').value==='all'||p.status===$('scope').value)).sort((a,b)=>km(start,a)-km(start,b)).slice(0,55):stops.slice();
+ let pool=auto?places.filter(p=>valid(p)&&p.id!==start.id&&($('scope').value==='all'||p.status===$('scope').value)).sort((a,b)=>km(start,a)-km(start,b)).slice(0,55):stops.slice();
  if(!pool.length)return say($('scope').value==='visited'&&!visits.size?'Нет посещённых мест. Выберите «Все» или «Не был».':'Нет подходящих мест. Измените фильтры.');
  if(!auto&&pool.some(x=>x.id===start.id))return say('Уберите стартовую точку из остановок. Она уже включена в маршрут.');
  const ps=[start,...pool];
@@ -1347,14 +1324,9 @@ const eventsUI=(()=>{
   const stamp=t=>Date.parse(e.date+'T'+t+':00+02:00');
   return {...e,event:true,id:'event-'+e.id,slug:e.id,name:e.title,begin:stamp(e.start),finish:e.end?stamp(e.end):stamp('23:59')+60000};
  }).sort((a,b)=>a.begin-b.begin);
- const venues=new Map(catalog.map(e=>[e.place,{id:e.place,name:e.venue+' · '+e.town,category:e.category,lat:e.lat,lon:e.lon}]));
+ const venues=new Map(catalog.map(e=>[e.place,{id:e.place,name:e.venue+' · '+e.town,lat:e.lat,lon:e.lon}]));
  const venueFor=id=>places.find(p=>p.id===id)||venues.get(id);
  const price=e=>typeof e.price==='string'?e.price:e.price===0?'Бесплатно':e.price==null?'Цена уточняется':e.price+' ₽';
- const optionList=(el,caption,values)=>{
-  el.add(new Option(caption,''));
-  for(const name of [...new Set(values)].sort((a,b)=>a.localeCompare(b,'ru')))el.add(new Option(name,name))
- };
- optionList($('evKind'),'Все категории',catalog.map(e=>e.category));
  SEED.filter(valid).sort((a,b)=>a.name.localeCompare(b.name,'ru')).forEach(p=>$('evFrom').add(new Option(p.name,p.id)));
  function matches(e,now){
   if(e.finish<=now)return false;
@@ -1363,7 +1335,6 @@ const eventsUI=(()=>{
    case 'now':return !!e.end&&e.begin<=now&&now<e.finish;
    case 'today':return e.date===today;
    case 'tomorrow':return e.date===ymd(now+day);
-   case 'date':return e.date===opt.date;
    case 'weekend':{
     const dow=new Date(today+'T12:00Z').getUTCDay();
     const sat=now+(dow===0?-1:6-dow)*day;
@@ -1372,8 +1343,24 @@ const eventsUI=(()=>{
    default:return true;
   }
  }
- const defaults=()=>({mode:'both',when:'all',kind:'',date:''});
- let opt=defaults(),layer,chosen,serial=0,from=city;
+ const defaults=()=>({mode:'both',when:'all'});
+ const filterKey='kgd-trip.eventFilters.v1';
+ function readFilters(){
+  const next=defaults();
+  try{
+   const saved=JSON.parse(localStorage.getItem(filterKey));
+   if(['both','only','off'].includes(saved?.mode))next.mode=saved.mode;
+   if(next.mode!=='off'&&['all','now','today','tomorrow','weekend'].includes(saved?.when))next.when=saved.when;
+  }catch{}
+  return next
+ }
+ let opt=readFilters(),layer,chosen,serial=0,from=city;
+ function saveFilters(){
+  const label=$('evMode').querySelector('option[value="'+opt.mode+'"]').textContent;
+  $('evLabel').textContent=label;
+  try{localStorage.setItem(filterKey,JSON.stringify(opt))}catch{}
+ }
+ saveFilters();
  const visibilityKey='kgd-trip.hideMapEvents.v1';
  let hiddenOnMap=false;
  try{hiddenOnMap=localStorage.getItem(visibilityKey)==='1'}catch{}
@@ -1391,17 +1378,11 @@ const eventsUI=(()=>{
  };
  const find=id=>catalog.find(e=>e.id===id);
  const active=()=>Object.keys(opt).some(k=>opt[k]!==defaults()[k]);
- const reset=()=>{opt=defaults()};
- const fields={mode:'evMode',when:'evWhen',kind:'evKind',date:'evDate'};
+ const reset=()=>{opt=defaults();saveFilters()};
+ const fields={mode:'evMode',when:'evWhen'};
  function fieldsState(){
   const off=$('evMode').value==='off';
   $('evFields').hidden=off;
-  $('evDate').hidden=off||$('evWhen').value!=='date';
-  const date=$('evDate');
-  date.disabled=date.hidden;
-  date.required=!date.hidden;
-  date.min=ymd(Date.now());
-  if(!date.hidden&&date.value<date.min)date.value=date.min;
  }
  function fill(values){
   for(const [k,id] of Object.entries(fields))$(id).value=values[k];
@@ -1413,14 +1394,14 @@ const eventsUI=(()=>{
  $('evForm').onsubmit=e=>{
   e.preventDefault();
   for(const [k,id] of Object.entries(fields))opt[k]=$(id).value;
-  if(opt.when!=='date')opt.date='';
   if(opt.mode==='off')opt={...defaults(),mode:'off'};
-  if(opt.mode!=='off'&&hiddenOnMap&&(opt.mode==='only'||opt.kind||opt.when!=='all')){
+  if(opt.mode!=='off'&&hiddenOnMap&&(opt.mode==='only'||opt.when!=='all')){
    hiddenOnMap=false;
    try{localStorage.removeItem(visibilityKey)}catch{}
   }
+  saveFilters();
   $('evFilters').close();
-  if(opt.mode==='only'){$('theme').value='';choose('all')}else updateResults()
+  if(opt.mode==='only'){choose('all')}else updateResults()
  };
  function results(){
   if(opt.mode==='off')return [];
@@ -1428,9 +1409,8 @@ const eventsUI=(()=>{
   return catalog.filter(e=>{
    const venue=places.find(p=>p.id===e.place);
    if(filter!=='all'&&venue?.status!==filter)return false;
-   if(!topic(venueFor(e.place),$('theme').value))return false;
-   const text=norm([e.title,e.category,e.town,e.venue,'событие события'].join(' '));
-   return (!opt.kind||opt.kind===e.category)&&matches(e,now)&&words.every(w=>text.includes(w))
+   const text=norm([e.title,e.town,e.venue,'событие события'].join(' '));
+   return matches(e,now)&&words.every(w=>text.includes(w))
   })
  }
  function row(e){
@@ -1494,7 +1474,7 @@ const eventsUI=(()=>{
  function openEvent(e){
   if(!e)return;chosen=e;$('evDetails').dataset.place=e.place;
   $('placeImage').hidden=true;
-  $('category').textContent='Событие · '+e.category;
+  $('category').hidden=true;$('category').textContent='';
   $('status').className='';
   $('status').textContent='';
   $('date').textContent='';
@@ -1544,7 +1524,7 @@ const eventsUI=(()=>{
   if(!ready||!location.hash.startsWith('#events/'))return;
   const e=find('event-'+location.hash.slice(8));
   if(!e||e.finish<=Date.now()){clearLink();toast('Событие завершилось или снято с афиши');return}
-  if(!results().includes(e)){reset();$('search').value='';$('theme').value='';choose('all')}
+  if(!results().includes(e)){reset();$('search').value='';choose('all')}
   openPlace(e.id,'link')
  }
  window.addEventListener('hashchange',link);
@@ -1565,7 +1545,7 @@ const eventsUI=(()=>{
 resetTrip();
 function matchesPlace(p){
  const text=norm([p.name,p.category].join(' '));
- return topic(p,$('theme').value)&&norm($('search').value.trim()).split(/\s+/).every(word=>text.includes(word));
+ return norm($('search').value.trim()).split(/\s+/).every(word=>text.includes(word));
 }
 function visible(){
  const points=eventsUI.only()?[]:places.filter(p=>matchesPlace(p)&&(filter==='all'||p.status===filter));
@@ -1579,7 +1559,7 @@ function visible(){
 function emptyText(){
  if($('search').value.trim())return 'Ничего не найдено. Проверьте запрос или очистите фильтры.';
  if(filter==='visited'&&!visits.size)return 'Пока нет посещённых мест. Откройте карточку места и нажмите «Посетил».';
- if(eventsUI.only())return 'Подходящих событий нет. Выберите другую дату или категорию.';
+ if(eventsUI.only())return 'Подходящих событий нет. Попробуйте другой период.';
  return 'Нет мест по этим фильтрам.';
 }
 function syncMapState(items){
@@ -1597,7 +1577,7 @@ function render(){
   const items=visible();
   $('found').textContent='Найдено · '+items.length;
   $('evButton').classList.toggle('applied',eventsUI.active());
-  $('clear').hidden=!eventsUI.active()&&filter==='all'&&!$('theme').value&&!$('search').value;
+  $('clear').hidden=!eventsUI.active()&&filter==='all'&&!$('search').value;
   syncMapState(items);
   $('list').setAttribute('aria-busy','false');
 
@@ -1666,7 +1646,7 @@ function openPlace(id, source) {
   returnFocus = source;
 
   $('name').textContent = p.name;
-  $('category').textContent = p.category;
+  $('category').hidden=false;$('category').textContent = p.category;
   $('evDetails').hidden=!p.event;
   $('placeDetails').hidden=!!p.event;
   if(p.event)eventsUI.open(p);
@@ -1754,7 +1734,7 @@ function updateResults(){
 }
 $('clear').onclick=$('emptyReset').onclick=()=>{
  eventsUI.reset();
- $('theme').value='';$('search').value='';
+ $('search').value='';
  if(searchWasMap)setView(false);searchWasMap=false;choose('all');$('filters').querySelector('[data-filter=all]').focus({preventScroll:true})
 };
 $('search').oninput=()=>{
