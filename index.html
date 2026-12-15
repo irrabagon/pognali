@@ -1620,6 +1620,7 @@ $('calculate').onclick=()=>plan(false);$('suggest').onclick=()=>plan(true);
 function openChoices(marker,box,title){
  const dialog=$('groupPicker'),list=$('groupChoices');
  if(dialog.open)dialog.close();
+ dialog.dataset.eventIds=marker.dataset.eventIds||'';
  $('groupTitle').textContent=title;
  list.replaceChildren(...Array.from(box.children));
  const position=()=>{
@@ -1631,7 +1632,12 @@ function openChoices(marker,box,title){
   dialog.style.top=Math.max(area.top+8,Math.min(area.bottom-dialog.offsetHeight-8,at.top-dialog.offsetHeight-6))+'px'
  };
  dialog.showModal();position();list.scrollTop=0;
- const back=()=>{dialog.close();if(marker.isConnected)marker.focus({preventScroll:true})};
+ const back=()=>{
+  const ids=dialog.dataset.eventIds;
+  dialog.close();
+  const replacement=ids&&[...$('map').querySelectorAll('[data-event-ids]')].find(el=>el.dataset.eventIds===ids);
+  (marker.isConnected?marker:replacement||$('evButton')).focus({preventScroll:true})
+ };
  dialog.oncancel=e=>{e.preventDefault();back()};
  dialog.querySelector('[data-dismiss]').onclick=back;
  list.querySelector('button').focus({preventScroll:true})
@@ -1747,6 +1753,10 @@ const eventsUI=(()=>{
   if(!layer){
    layer=L.layerGroup().addTo(map);
    map.on('zoomend',()=>draw(results()))
+  }
+  const picker=$('groupPicker');
+  if(picker.open&&picker.dataset.eventIds&&picker.dataset.eventIds.split(' ').some(id=>!items.some(event=>event.id===id))){
+   picker.close();$('evButton').focus({preventScroll:true})
   }
   layer.clearLayers();
   const groups=[];
