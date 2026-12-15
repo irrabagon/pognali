@@ -1848,7 +1848,6 @@ const eventsUI=(()=>{
   if(!ready||!location.hash.startsWith('#events/'))return;
   const e=find('event-'+location.hash.slice(8));
   if(!e||expired(e)){if(selected)closePlace(true);else{clearLink();$('evButton').focus({preventScroll:true})}toast('Событие завершилось или снято с афиши');return}
-  if(e.date>ymd(Date.now()+13*day)){openPlace(e.id,'link');return}
   openPlace(e.id,'link')
  }
  window.addEventListener('hashchange',link);
@@ -1869,7 +1868,7 @@ const eventsUI=(()=>{
   setTimeout(()=>{if(!document.hidden)refreshSchedule();scheduleBoundary()},next+30)
  }
  scheduleBoundary();
- return {venueFor,results,find,draw,row,active,only:()=>opt.mode==='only',reset,open:openEvent,link,clearLink}
+ return {venueFor,results,find,draw,row,active,only:()=>opt.mode==='only',isToday:()=>opt.when==='today',reset,open:openEvent,link,clearLink}
 })();
 
 resetTrip();
@@ -1886,25 +1885,29 @@ function visible(){
  const rank=p=>norm(p.name)===query?0:!p.event&&norm(p.name.split(' · ')[0])===query?1:2;
  return items.sort((a,b)=>rank(a)-rank(b))
 }
+const emptyEvents=()=>eventsUI.only()&&!$('search').value.trim();
+const emptyAction=()=>emptyEvents()?'Изменить период':'Сбросить фильтры';
+const openEmptyAction=()=>{if(emptyEvents())$('evButton').click();else resetFilters()};
 function emptyText(){
  if($('search').value.trim())return 'Ничего не найдено. Проверьте запрос или очистите фильтры.';
  if(filter==='visited'&&!visits.size)return 'Пока нет посещённых мест. Откройте карточку места и нажмите «Посетил».';
- if(eventsUI.only())return 'Подходящих событий нет. Попробуйте другой период.';
+ if(eventsUI.only())return eventsUI.isToday()?'На сегодня больше нет событий.':'В этот период событий нет.';
  return 'Нет мест по этим фильтрам.';
 }
 function syncMapState(items){
  const mapped=items.some(valid),onlyList=items.length>0&&!mapped;
  $('noPoints').hidden=!ready||listMode()||mapped||!$('tripKey').hidden;
  $('noPoints').querySelector('span').textContent=onlyList?'Для найденных мест пока нет координат. Откройте их в списке.':emptyText();
- $('emptyReset').textContent=onlyList?'Открыть список':'Сбросить фильтры';
+ $('emptyReset').textContent=onlyList?'Открыть список':emptyAction();
  $('emptyReset').onclick=onlyList?()=>{
   setView(true);
   ($('list').querySelector('[data-id]')||$('found')).focus({preventScroll:true})
- }:resetFilters;
+ }:openEmptyAction;
  $('fit').disabled=!mapped&&$('tripKey').hidden;
 }
 function render(){
   if(!ready)return;
+  $('filters').hidden=eventsUI.only();
   const matching=places.filter(matchesPlace);
   for(const status of ['visited','unvisited'])$(status+'Count').textContent=matching.filter(p=>p.status===status).length;
   const items=visible();
@@ -1919,7 +1922,7 @@ function render(){
     return '<button class="item ' + (p.id === selected ? 'selected' : '') + '" data-id="' + escape(p.id)
       + '"><i class="dot ' + status + '" aria-hidden="true"></i><span><b>' + escape(p.name) + '</b><small>'
       + escape(p.category) + ' · ' + labels[status] + '</small></span></button>';
-  }).join('') || '<div class="empty" role="status">'+emptyText()+'<button type="button" data-clear-list>Сбросить фильтры</button></div>';
+  }).join('') || '<div class="empty" role="status">'+emptyText()+'<button type="button" data-clear-list>'+emptyAction()+'</button></div>';
 
   if (!markerLayer) return;
   eventsUI.draw(items.filter(p=>p.event));
@@ -2014,14 +2017,13 @@ function closePlace(restoreFocus = false) {
 }
 
 $('list').onclick = e => {
-  if(e.target.closest('[data-clear-list]')){resetFilters();return}
+  if(e.target.closest('[data-clear-list]')){openEmptyAction();return}
   const button = e.target.closest('[data-id]');
   if (button) openPlace(button.dataset.id, 'list');
 };
 $('filters').onclick = e => {
   const button = e.target.closest('[data-filter]');
-  if (!button) return;
-  if(eventsUI.only())eventsUI.reset();
+  if(!button||eventsUI.only())return;
   choose(button.dataset.filter)
 };
 function choose(value){
