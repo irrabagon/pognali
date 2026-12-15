@@ -1420,6 +1420,8 @@ function warnStorage(failed){
 }
 const expired=p=>!!p?.event&&p.finish<=Date.now();
 const eventTime=p=>p.date.split('-').reverse().join('.')+' в '+p.start;
+const routeStopLabel=p=>(expired(p)?'Завершилось · ':'')+p.name+(p.event?' · '+eventTime(p):'');
+let routeTimeUpdates=[];
 const coordKey=p=>p.lat+','+p.lon;
 function groupStops(items){
  const groups=new Map();
@@ -1447,7 +1449,7 @@ function resetTrip(persist=true){
   else sessionStorage.removeItem(routeKey);
   warnStorage(false)
  }catch{warnStorage(true)}
- task++;line=[];calculating=false;
+ task++;line=[];calculating=false;routeTimeUpdates=[];
  routeLayer?.clearLayers();$('tripKey').hidden=true;
  if(ready)syncMapState(visible());
  $('draw').hidden=$('drive').hidden=true;$('summary').textContent='';
@@ -1476,7 +1478,13 @@ function add(p){
 $('settings').addEventListener('toggle',()=>{if($('trip').open)syncControls()});
 function refreshTripTimes(){
  for(const label of $('stops').querySelectorAll('[data-expiry]'))label.hidden=!expired(stops[+label.dataset.expiry]);
- if($('tripExpired'))$('tripExpired').hidden=!stops.some(expired)
+ if($('tripExpired'))$('tripExpired').hidden=!stops.some(expired);
+ for(const update of routeTimeUpdates)update();
+ const picker=$('groupPicker');
+ if(picker.open)for(const button of picker.querySelectorAll('[data-route-agenda-id]')){
+  const item=stops.find(stop=>stop.id===button.dataset.routeAgendaId);
+  if(item){const label=routeStopLabel(item);if(button.textContent!==label)button.textContent=label}
+ }
 }
 function planner(suggest=false){
  refreshTripTimes();
@@ -1644,13 +1652,18 @@ function openChoices(marker,box,title){
 }
 window.addEventListener('resize',()=>{if($('groupPicker').open)$('groupPicker').close()});
 function drawTrip(real){
+ routeTimeUpdates=[];
  $('trip').close();closePlace();setView(false);resizeMap();routeLayer?.clearLayers();routeLayer=L.layerGroup().addTo(map);
  L.polyline(line,{weight:4,color:'#245BFF',opacity:.8,dashArray:real?null:'6 9'}).addTo(routeLayer);
  [[startPoint],...groupStops(stops)].forEach((group,index)=>{
   const p=group[0],numbers=index?group.length>1?(stops.indexOf(p)+1)+'–'+(stops.indexOf(group.at(-1))+1):String(stops.indexOf(p)+1):'А';
-  const label=group.map(item=>item.name+(item.event?' · '+eventTime(item):'')).join('; ');
+  const label=group.map(routeStopLabel).join('; ');
   const marker=L.marker([p.lat,p.lon],{autoPanOnFocus:false,zIndexOffset:1000,icon:L.divIcon({className:'number',html:numbers,iconSize:[Math.max(26,numbers.length*10+8),26]})}).addTo(routeLayer).bindTooltip(escape(label));
   const el=marker.getElement();el.setAttribute('aria-label',numbers+' · '+label);el.dataset.stopId=p.id||'start';el.dataset.stopIds=JSON.stringify(group.map(x=>x.id));
+  if(group.some(item=>item.event))routeTimeUpdates.push(()=>{
+   const next=group.map(routeStopLabel).join('; ');
+   if(el.getAttribute('aria-label')!==numbers+' · '+next){el.setAttribute('aria-label',numbers+' · '+next);marker.setTooltipContent(escape(next))}
+  });
   marker.on('click',()=>{
    if(!index)return planner();
    if(group.length===1)return openPlace(p.id,'route');
@@ -1658,7 +1671,8 @@ function drawTrip(real){
    L.DomEvent.disableScrollPropagation(box);
    for(const item of group){
     const button=document.createElement('button');button.type='button';
-    button.textContent=(expired(item)?'Завершилось · ':'')+item.name+(item.event?' · '+eventTime(item):'');
+    button.dataset.routeAgendaId=item.id;
+    button.textContent=routeStopLabel(item);
     button.onclick=()=>{$('groupPicker').close();openPlace(item.id,'route')};box.append(button)
    }
    openChoices(el,box,'Остановки маршрута')
