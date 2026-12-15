@@ -1678,7 +1678,7 @@ const eventsUI=(()=>{
  const price=e=>typeof e.price==='string'?e.price:e.price===0?'Бесплатно':e.price==null?'Цена уточняется':e.price+' ₽';
  SEED.filter(valid).sort((a,b)=>a.name.localeCompare(b.name,'ru')).forEach(p=>$('evFrom').add(new Option(p.name,p.id)));
  function matches(e,now){
-  if(e.finish<=now||e.date>ymd(now+6*day))return false;
+  if(e.finish<=now||e.date>ymd(now+13*day))return false;
   const today=ymd(now);
   switch(opt.when){
    case 'now':return !!e.end&&e.begin<=now&&now<e.finish;
@@ -1692,14 +1692,13 @@ const eventsUI=(()=>{
    default:return true;
   }
  }
- const defaults=()=>({mode:'both',when:'all'});
+ const defaults=()=>({mode:'both',when:'today'});
  const filterKey='kgd-trip.eventFilters.v1';
  function readFilters(){
   const next=defaults();
   try{
    const saved=JSON.parse(localStorage.getItem(filterKey));
    if(['both','only','off'].includes(saved?.mode))next.mode=saved.mode;
-   if(next.mode!=='off'&&['all','now','today','tomorrow','weekend'].includes(saved?.when))next.when=saved.when;
   }catch{}
   return next
  }
@@ -1707,7 +1706,7 @@ const eventsUI=(()=>{
  function saveFilters(){
   const label=$('evMode').querySelector('option[value="'+opt.mode+'"]').textContent;
   $('evLabel').textContent=label;
-  try{localStorage.setItem(filterKey,JSON.stringify(opt))}catch{}
+  try{localStorage.setItem(filterKey,JSON.stringify({mode:opt.mode}))}catch{}
  }
  saveFilters();
  const find=id=>catalog.find(e=>e.id===id);
@@ -1849,8 +1848,7 @@ const eventsUI=(()=>{
   if(!ready||!location.hash.startsWith('#events/'))return;
   const e=find('event-'+location.hash.slice(8));
   if(!e||expired(e)){if(selected)closePlace(true);else{clearLink();$('evButton').focus({preventScroll:true})}toast('Событие завершилось или снято с афиши');return}
-  if(e.date>ymd(Date.now()+6*day)){openPlace(e.id,'link');return}
-  if(!results().includes(e)){reset();$('search').value='';choose('all')}
+  if(e.date>ymd(Date.now()+13*day)){openPlace(e.id,'link');return}
   openPlace(e.id,'link')
  }
  window.addEventListener('hashchange',link);
