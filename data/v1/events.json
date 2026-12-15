@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Europe/Kaliningrad",
+  "events": [
+    {
+      "id": "fine-arts-15-1200",
+      "name": "Мастерская Щелкунчика",
+      "localDate": "2026-12-15",
+      "startsAtLocal": "2026-12-15T12:00",
+      "endsAtLocal": "2026-12-15T15:00",
+      "placeId": null,
+      "venue": "Музей изобразительных искусств, Ленинский просп., 83",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.705086,
+        "longitude": 20.507253,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/fine-arts-15-1200"
+    },
+    {
+      "id": "fine-arts-20261215-1630",
+      "name": "Песочная анимация",
+      "localDate": "2026-12-15",
+      "startsAtLocal": "2026-12-15T16:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей изобразительных искусств, Ленинский просп., 83",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.705086,
+        "longitude": 20.507253,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/detyam/Pesochnaya_animatsiya/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/fine-arts-20261215-1630"
+    },
+    {
+      "id": "tretyakov-15-1800",
+      "name": "Эрмитаж. Сила искусства",
+      "localDate": "2026-12-15",
+      "startsAtLocal": "2026-12-15T18:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-15-1800"
+    },
+    {
+      "id": "library-15-1830",
+      "name": "Введение в мировые религии",
+      "localDate": "2026-12-15",
+      "startsAtLocal": "2026-12-15T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-15-1830"
+    },
+    {
+      "id": "brachert-16-1500",
+      "name": "Свидетельница времени. Дневники Мии Брахерт",
+      "localDate": "2026-12-16",
+      "startsAtLocal": "2026-12-16T15:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Дом-музей Германа Брахерта, Отрадное, ул. Токарева, 7",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.940667,
+        "longitude": 20.116443,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 400,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/brachert-16-1500"
+    },
+    {
+      "id": "sea-16-1600",
+      "name": "Традиционные орнаменты и символы Китая",
+      "localDate": "2026-12-16",
+      "startsAtLocal": "2026-12-16T16:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Морской выставочный центр Музея Мирового океана, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945134,
+        "longitude": 20.159536,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/sea-16-1600"
+    },
+    {
+      "id": "library-20261216-1830",
+      "name": "КардиоШкола",
+      "localDate": "2026-12-16",
+      "startsAtLocal": "2026-12-16T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-20261216-1830"
+    },
+    {
+      "id": "fine-arts-20261217-1200",
+      "name": "Мастерская Щелкунчика",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T12:00",
+      "endsAtLocal": "2026-12-17T15:00",
+      "placeId": null,
+      "venue": "Музей изобразительных искусств, Ленинский просп., 83",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.705086,
+        "longitude": 20.507253,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/fine-arts-20261217-1200"
+    },
+    {
+      "id": "sea-17-1600",
+      "name": "Георг Форстер. Вокруг света с Джеймсом Куком",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T16:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Морской выставочный центр Музея Мирового океана, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945134,
+        "longitude": 20.159536,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/sea-17-1600"
+    },
+    {
+      "id": "amber-20261217-1600",
+      "name": "Мир кукол",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T16:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей янтаря, пл. Василевского",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72211,
+        "longitude": 20.52306,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 350,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amber-20261217-1600"
+    },
+    {
+      "id": "tilsit-17-1800",
+      "name": "EVA/ADAM. Кофе со счастьем",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T18:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "ТЮЗ «Молодёжный», ул. Театральная, 5",
+      "town": "Советск",
+      "coordinates": {
+        "latitude": 55.084235,
+        "longitude": 21.888494,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 500,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tilsit-17-1800"
+    },
+    {
+      "id": "library-17-1830",
+      "name": "Архетипы математики",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-17-1830"
+    },
+    {
+      "id": "philharmonic-17-1900",
+      "name": "Вертинский",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Филармония им. Е. Ф. Светланова, ул. Б. Хмельницкого, 61а",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.69789,
+        "longitude": 20.509643,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/philharmonic-17-1900"
+    },
+    {
+      "id": "tilsit-20261217-1900",
+      "name": "Особый груз",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "ТЮЗ «Молодёжный», ул. Театральная, 5",
+      "town": "Советск",
+      "coordinates": {
+        "latitude": 55.084235,
+        "longitude": 21.888494,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 700,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Osobyy_gruz/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tilsit-20261217-1900"
+    },
+    {
+      "id": "library-20261217-1900",
+      "name": "Новые книги Андрея Ренскова",
+      "localDate": "2026-12-17",
+      "startsAtLocal": "2026-12-17T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-20261217-1900"
+    },
+    {
+      "id": "sea-20261218-1600",
+      "name": "Волшебный мир индийской сказки",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T16:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Морской выставочный центр Музея Мирового океана, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945134,
+        "longitude": 20.159536,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/sea-20261218-1600"
+    },
+    {
+      "id": "library-20261218-1830",
+      "name": "Таинство любви в динамике современного мира",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-20261218-1830"
+    },
+    {
+      "id": "library-20261218-1830-opera",
+      "name": "Новогодняя опера",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 500,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-20261218-1830-opera"
+    },
+    {
+      "id": "tilsit-18-1900",
+      "name": "Не… любимые",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "ТЮЗ «Молодёжный», ул. Театральная, 5",
+      "town": "Советск",
+      "coordinates": {
+        "latitude": 55.084235,
+        "longitude": 21.888494,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 500,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tilsit-18-1900"
+    },
+    {
+      "id": "cathedral-18-1900",
+      "name": "Свет утренней звезды",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Кафедральный собор, ул. Канта, 1",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.706426,
+        "longitude": 20.512168,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://www.sobor39.ru/events/concerts/night/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/cathedral-18-1900"
+    },
+    {
+      "id": "amberhall-20261218-1900",
+      "name": "Щелкунчик",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Янтарь-холл, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945676,
+        "longitude": 20.159542,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amberhall-20261218-1900"
+    },
+    {
+      "id": "musical-20261218-1900",
+      "name": "Музыкальному театру — 25 лет!",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T19:00",
+      "endsAtLocal": "2026-12-18T21:10",
+      "placeId": null,
+      "venue": "Музыкальный театр, просп. Мира, 87",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72162,
+        "longitude": 20.465554,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://muzteatr39.ru/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/musical-20261218-1900"
+    },
+    {
+      "id": "drama-20261218-1900",
+      "name": "Саша, привет!",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Драматический театр, просп. Мира, 4",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71947,
+        "longitude": 20.49271,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/drama-20261218-1900"
+    },
+    {
+      "id": "tretyakov-18-2000",
+      "name": "Pianissimo. Бен Лепетит",
+      "localDate": "2026-12-18",
+      "startsAtLocal": "2026-12-18T20:00",
+      "endsAtLocal": "2026-12-18T21:20",
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/events/824/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-18-2000"
+    },
+    {
+      "id": "library-19-0900",
+      "name": "Как изучать свою родословную",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T09:00",
+      "endsAtLocal": "2026-12-19T17:00",
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-19-0900"
+    },
+    {
+      "id": "akorus-20261219-1000",
+      "name": "Зимняя музыкальная фермерская ярмарка",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T10:00",
+      "endsAtLocal": "2026-12-19T13:00",
+      "placeId": null,
+      "venue": "АСК «Акорус», ул. Промышленная, 10",
+      "town": "Кутузово",
+      "coordinates": {
+        "latitude": 54.76704,
+        "longitude": 20.53295,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/yarmarki/Osennyaya_yarmarka_v_Akorus/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/akorus-20261219-1000"
+    },
+    {
+      "id": "brachert-19-1100",
+      "name": "Настроение — Отрадное! Новогодняя мастерская",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Дом-музей Германа Брахерта, Отрадное, ул. Токарева, 7",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.940667,
+        "longitude": 20.116443,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 700,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/brachert-19-1100"
+    },
+    {
+      "id": "castle-waldau-19-1100",
+      "name": "Вкусно в Вальдау",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T11:00",
+      "endsAtLocal": null,
+      "placeId": "castle-waldau",
+      "venue": "Замок Вальдау, ул. Калининградская, 20а",
+      "town": "Низовье",
+      "coordinates": {
+        "latitude": 54.700504,
+        "longitude": 20.742975,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kgd.burocultura.ru/events/vkusno-v-valdau",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/castle-waldau-19-1100"
+    },
+    {
+      "id": "rantava-20261219-1100",
+      "name": "Снегурочка и потерянное время",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей «Рантава», ул. Армейская, 6",
+      "town": "Пионерский",
+      "coordinates": {
+        "latitude": 54.952451,
+        "longitude": 20.22789,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/rantava-20261219-1100"
+    },
+    {
+      "id": "tretyakov-20261219-1100",
+      "name": "Щелкунчик · мультфильм",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1100"
+    },
+    {
+      "id": "tretyakov-20261219-1130-dance",
+      "name": "Новогодний хоровод",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T11:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1130-dance"
+    },
+    {
+      "id": "amberhall-19-1200",
+      "name": "Щелкунчик",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T12:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Янтарь-холл, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945676,
+        "longitude": 20.159542,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kgd.burocultura.ru/events/schelkunchik-teatr-russkiy-balet",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amberhall-19-1200"
+    },
+    {
+      "id": "tretyakov-20261219-1200-dance",
+      "name": "Новогодний хоровод",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T12:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1200-dance"
+    },
+    {
+      "id": "tretyakov-20261219-1200",
+      "name": "Аленький цветочек",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T12:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1200"
+    },
+    {
+      "id": "ghost-20261219-1230",
+      "name": "Призраки старого города",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T12:30",
+      "endsAtLocal": "2026-12-19T14:00",
+      "placeId": null,
+      "venue": "Ул. Черняховского, 9",
+      "town": "Железнодорожный",
+      "coordinates": {
+        "latitude": 54.361257,
+        "longitude": 21.305074,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 2400,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Prizraki_starogo_goroda/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/ghost-20261219-1230"
+    },
+    {
+      "id": "rantava-20261219-1300",
+      "name": "Снегурочка и потерянное время",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T13:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей «Рантава», ул. Армейская, 6",
+      "town": "Пионерский",
+      "coordinates": {
+        "latitude": 54.952451,
+        "longitude": 20.22789,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/rantava-20261219-1300"
+    },
+    {
+      "id": "tretyakov-20261219-1300",
+      "name": "Мастерская маски",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T13:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1300"
+    },
+    {
+      "id": "amber-20261219-1400",
+      "name": "Наша семья в Музее янтаря",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T14:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей янтаря, пл. Василевского",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72211,
+        "longitude": 20.52306,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 350,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://ambermuseum.ru/events/all/territoriya-volshebstva-/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amber-20261219-1400"
+    },
+    {
+      "id": "tretyakov-20261219-1400",
+      "name": "Ароматы сказки",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T14:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1400"
+    },
+    {
+      "id": "tretyakov-20261219-1500-talk",
+      "name": "Балетные сказки П. И. Чайковского",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T15:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1500-talk"
+    },
+    {
+      "id": "tretyakov-20261219-1500",
+      "name": "Снежинка для Снегурочки",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T15:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1500"
+    },
+    {
+      "id": "amber-20261219-1600",
+      "name": "Гном с янтарным носом",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T16:00",
+      "endsAtLocal": "2026-12-19T17:30",
+      "placeId": null,
+      "venue": "Музей янтаря, пл. Василевского",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72211,
+        "longitude": 20.52306,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 500,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://ambermuseum.ru/events/all/territoriya-volshebstva-/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amber-20261219-1600"
+    },
+    {
+      "id": "tretyakov-20261219-1600",
+      "name": "Сказочный зоотроп. Фокусы анимации",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T16:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1600"
+    },
+    {
+      "id": "amberhall-19-1700",
+      "name": "Щелкунчик",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T17:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Янтарь-холл, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945676,
+        "longitude": 20.159542,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kgd.burocultura.ru/events/schelkunchik-teatr-russkiy-balet",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/amberhall-19-1700"
+    },
+    {
+      "id": "musical-20261219-1700",
+      "name": "Музыкальному театру — 25 лет!",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T17:00",
+      "endsAtLocal": "2026-12-19T19:10",
+      "placeId": null,
+      "venue": "Музыкальный театр, просп. Мира, 87",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72162,
+        "longitude": 20.465554,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://muzteatr39.ru/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/musical-20261219-1700"
+    },
+    {
+      "id": "tretyakov-20261219-1700",
+      "name": "Мариинский театр. Щелкунчик",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T17:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/events/927/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261219-1700"
+    },
+    {
+      "id": "tilsit-19-1800",
+      "name": "Утиная охота",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "ТЮЗ «Молодёжный», ул. Театральная, 5",
+      "town": "Советск",
+      "coordinates": {
+        "latitude": 55.084235,
+        "longitude": 21.888494,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tilsit-19-1800"
+    },
+    {
+      "id": "cathedral-19-1800",
+      "name": "В ожидании чуда",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Кафедральный собор, ул. Канта, 1",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.706426,
+        "longitude": 20.512168,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://www.sobor39.ru/events/concerts/night/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/cathedral-19-1800"
+    },
+    {
+      "id": "drama-19-1800",
+      "name": "Собачье сердце",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:00",
+      "endsAtLocal": "2026-12-19T20:10",
+      "placeId": null,
+      "venue": "Драматический театр, просп. Мира, 4",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71947,
+        "longitude": 20.49271,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kgd.burocultura.ru/events/sobache-serdtse-10",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/drama-19-1800"
+    },
+    {
+      "id": "philharmonic-20261219-1800",
+      "name": "Звучание вечности",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:00",
+      "endsAtLocal": "2026-12-19T19:30",
+      "placeId": null,
+      "venue": "Филармония им. Е. Ф. Светланова, ул. Б. Хмельницкого, 61а",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.69789,
+        "longitude": 20.509643,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 800,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://filarmonia39.ru/afisha/zvuchanie-vechnosti/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/philharmonic-20261219-1800"
+    },
+    {
+      "id": "library-20261219-1830",
+      "name": "Юбилейный вечер Валерия Алиева",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Областная научная библиотека, просп. Мира, 9/11",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71944,
+        "longitude": 20.49528,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/library-20261219-1830"
+    },
+    {
+      "id": "tapiau-19-1845",
+      "name": "Код единорога",
+      "localDate": "2026-12-19",
+      "startsAtLocal": "2026-12-19T18:45",
+      "endsAtLocal": "2026-12-19T21:00",
+      "placeId": null,
+      "venue": "Замок Тапиау",
+      "town": "Гвардейск",
+      "coordinates": {
+        "latitude": 54.64528,
+        "longitude": 21.07472,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/drugie_meropriyatiya/Gastronomicheskiy_art_vecher_Kod_Edinoroga/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tapiau-19-1845"
+    },
+    {
+      "id": "tretyakov-20-1100",
+      "name": "Сказки старого пианино. Часть 2",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20-1100"
+    },
+    {
+      "id": "zoo-20-1100",
+      "name": "Парикмахеры верблюдов, муравьедов повара",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Зоопарк, просп. Мира, 26",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.720408,
+        "longitude": 20.487598,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/zoo-20-1100"
+    },
+    {
+      "id": "rantava-20261220-1100",
+      "name": "Снегурочка и потерянное время",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей «Рантава», ул. Армейская, 6",
+      "town": "Пионерский",
+      "coordinates": {
+        "latitude": 54.952451,
+        "longitude": 20.22789,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/rantava-20261220-1100"
+    },
+    {
+      "id": "tretyakov-20261220-1100-animals",
+      "name": "Сказочные звери",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1100-animals"
+    },
+    {
+      "id": "tretyakov-20261220-1100-choir",
+      "name": "Открытая новогодняя репетиция «НОРМ ХОР»",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T11:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "free",
+        "amount": 0,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1100-choir"
+    },
+    {
+      "id": "philharmonic-20-1200",
+      "name": "Мойдодыр",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T12:00",
+      "endsAtLocal": "2026-12-20T13:00",
+      "placeId": null,
+      "venue": "Филармония им. Е. Ф. Светланова, ул. Б. Хмельницкого, 61а",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.69789,
+        "longitude": 20.509643,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://filarmonia39.ru/afisha/moydodyr/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/philharmonic-20-1200"
+    },
+    {
+      "id": "tretyakov-20261220-1200",
+      "name": "Перо Жар-птицы",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T12:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1200"
+    },
+    {
+      "id": "rantava-20261220-1300",
+      "name": "Снегурочка и потерянное время",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T13:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Музей «Рантава», ул. Армейская, 6",
+      "town": "Пионерский",
+      "coordinates": {
+        "latitude": 54.952451,
+        "longitude": 20.22789,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/rantava-20261220-1300"
+    },
+    {
+      "id": "sea-20-1330",
+      "name": "В гости к Натуралисту",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T13:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Морской выставочный центр Музея Мирового океана, ул. Ленина, 11",
+      "town": "Светлогорск",
+      "coordinates": {
+        "latitude": 54.945134,
+        "longitude": 20.159536,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/upload/iblock/e99/ywt5cmzwum5nog0d30nwnd0bekxmfspi/Afisha_dekabr_2026_YAnvar-2027.pdf",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/sea-20-1330"
+    },
+    {
+      "id": "tretyakov-20261220-1400",
+      "name": "Сказочник с кистью в руках. Виктор Васнецов",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T14:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1400"
+    },
+    {
+      "id": "tretyakov-20261220-1430",
+      "name": "Сказка за сказкой",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T14:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1430"
+    },
+    {
+      "id": "tretyakov-20261220-1500",
+      "name": "Ковёр-самолёт",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T15:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/news/949/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1500"
+    },
+    {
+      "id": "musical-20261220-1700",
+      "name": "Музыкальному театру — 25 лет!",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T17:00",
+      "endsAtLocal": "2026-12-20T19:10",
+      "placeId": null,
+      "venue": "Музыкальный театр, просп. Мира, 87",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.72162,
+        "longitude": 20.465554,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://muzteatr39.ru/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/musical-20261220-1700"
+    },
+    {
+      "id": "tretyakov-20261220-1700",
+      "name": "Нуреев. Лебединое озеро",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T17:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Третьяковская галерея, Парадная набережная, 3",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.699717,
+        "longitude": 20.523198,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://kaliningrad.tretyakovgallery.ru/events/327/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/tretyakov-20261220-1700"
+    },
+    {
+      "id": "litstage-20261220-1700",
+      "name": "По-чёрному",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T17:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Колледж сервиса и туризма, Ленинский просп., 42Б",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.702064,
+        "longitude": 20.503669,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Po_chernomu/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/litstage-20261220-1700"
+    },
+    {
+      "id": "philharmonic-20-1800",
+      "name": "Мировые шедевры на органе",
+      "localDate": "2026-12-20",
+      "startsAtLocal": "2026-12-20T18:00",
+      "endsAtLocal": "2026-12-20T19:30",
+      "placeId": null,
+      "venue": "Филармония им. Е. Ф. Светланова, ул. Б. Хмельницкого, 61а",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.69789,
+        "longitude": 20.509643,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": 1000,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://filarmonia39.ru/afisha/mirovye-shedevry-na-organe-2026-12-20/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/philharmonic-20-1800"
+    },
+    {
+      "id": "castle-neuhausen-21-1100",
+      "name": "Герцогиня, дракон и новогодний переполох",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T11:00",
+      "endsAtLocal": null,
+      "placeId": "castle-neuhausen",
+      "venue": "Замок Нойхаузен, ул. Заречная, 2",
+      "town": "Гурьевск",
+      "coordinates": {
+        "latitude": 54.775218,
+        "longitude": 20.620051,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://kgd.kassir.ru/detyam/novogodniy-utrennik-v-nastoyaschem-srednevekovom-zamke-noyhauzen",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/castle-neuhausen-21-1100"
+    },
+    {
+      "id": "castle-neuhausen-20261221-1300",
+      "name": "Герцогиня, дракон и новогодний переполох",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T13:00",
+      "endsAtLocal": null,
+      "placeId": "castle-neuhausen",
+      "venue": "Замок Нойхаузен, ул. Заречная, 2",
+      "town": "Гурьевск",
+      "coordinates": {
+        "latitude": 54.775218,
+        "longitude": 20.620051,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://neuhausen.tilda.ws/sobytija/novogodnij-utrennik/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/castle-neuhausen-20261221-1300"
+    },
+    {
+      "id": "castle-neuhausen-20261221-1500",
+      "name": "Герцогиня, дракон и новогодний переполох",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T15:00",
+      "endsAtLocal": null,
+      "placeId": "castle-neuhausen",
+      "venue": "Замок Нойхаузен, ул. Заречная, 2",
+      "town": "Гурьевск",
+      "coordinates": {
+        "latitude": 54.775218,
+        "longitude": 20.620051,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://neuhausen.tilda.ws/sobytija/novogodnij-utrennik/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/castle-neuhausen-20261221-1500"
+    },
+    {
+      "id": "drama-20261221-1500",
+      "name": "Щелкунчик",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T15:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Драматический театр, просп. Мира, 4",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71947,
+        "longitude": 20.49271,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Balet_Petra_Ilicha_CHaykovskogo_SHCHelkunchik_2026/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/drama-20261221-1500"
+    },
+    {
+      "id": "drama-20261221-1900",
+      "name": "Щелкунчик",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T19:00",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Драматический театр, просп. Мира, 4",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.71947,
+        "longitude": 20.49271,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "paid",
+        "amount": null,
+        "currency": "RUB"
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Balet_Petra_Ilicha_CHaykovskogo_SHCHelkunchik_2026/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/drama-20261221-1900"
+    },
+    {
+      "id": "litstage-20261221-1930",
+      "name": "По-чёрному",
+      "localDate": "2026-12-21",
+      "startsAtLocal": "2026-12-21T19:30",
+      "endsAtLocal": null,
+      "placeId": null,
+      "venue": "Колледж сервиса и туризма, Ленинский просп., 42Б",
+      "town": "Калининград",
+      "coordinates": {
+        "latitude": 54.702064,
+        "longitude": 20.503669,
+        "precision": "unspecified"
+      },
+      "price": {
+        "status": "unknown",
+        "amount": null,
+        "currency": null
+      },
+      "sourceUrl": "https://visit-kaliningrad.ru/events/spectacles/Po_chernomu/",
+      "mapUrl": "https://pognali.irrabagon.ru/#events/litstage-20261221-1930"
+    }
+  ]
+}

@@ -13,7 +13,16 @@ const slice=(s,a,b)=>{
  return s.slice(i,j)
 };
 const scripts=[...HTML.matchAll(/<script(?![^>]*\bsrc=)[^>]*>([\s\S]*?)<\/script>/g)];
-for(const script of scripts)new vm.Script(script[1]);
+for(const script of scripts){
+ if(/\btype=["']application\/ld\+json["']/i.test(script[0].slice(0,script[0].indexOf('>'))))JSON.parse(script[1]);
+ else new vm.Script(script[1]);
+}
+if(kind==='public'&&!isFile){
+ const builder=require('./build-agent-data.cjs');builder.selfTest();
+ const {placesRaw,eventsRaw}=builder.dataset(root);
+ for(const [rel,payload] of Object.entries(builder.make(placesRaw,eventsRaw)))
+  assert.equal(read(rel),JSON.stringify(payload,null,2)+'\n','Stale agent data '+rel+'; run node scripts/build-agent-data.cjs .');
+}
 if(kind==='atlas'&&!isFile)for(const file of ['events.js','planner.js','preferences.js'])new vm.Script(read(file));
 const mkStore=()=>({getItem:()=>JSON.stringify({mode:'only',when:'all'}),setItem(){}});
 const make=()=>({

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Europe/Kaliningrad",
+  "name": "Погнали в область",
+  "website": "https://pognali.irrabagon.ru/",
+  "language": "ru",
+  "description": "Публичные места, события и ориентиры для поездок по Калининградской области.",
+  "datasets": {
+    "places": "https://pognali.irrabagon.ru/data/v1/places.json",
+    "events": "https://pognali.irrabagon.ru/data/v1/events.json",
+    "nearby": "https://pognali.irrabagon.ru/data/v1/nearby.json"
+  },
+  "eventEvidence": {
+    "firstEventDateInDataset": "2026-12-15",
+    "lastEventDateInDataset": "2026-12-21",
+    "datesWithListedEvents": [
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19",
+      "2026-12-20",
+      "2026-12-21"
+    ],
+    "collectionHorizonConfirmed": false,
+    "exhaustive": false,
+    "sourceCheckedAt": null
+  },
+  "interpretation": [
+    "Даты относятся только к опубликованным записям. Нет записи не означает, что событий нет.",
+    "Проверяйте актуальность на странице источника. Не обещайте посещение уже начавшегося события с неизвестным временем окончания.",
+    "Локальные даты и время относятся к Europe/Kaliningrad. Неизвестная цена не означает бесплатный вход.",
+    "Расстояния округлены и рассчитаны по прямой, не по дороге. Координаты могут быть приблизительными или с неизвестной точностью.",
+    "Ссылки #events/ открывают карточку доступного события, это не отдельные HTML-страницы."
+  ]
+}

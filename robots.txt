@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://pognali.irrabagon.ru/sitemap.xml

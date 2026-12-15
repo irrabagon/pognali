@@ -1,0 +1,3713 @@
+{
+  "schemaVersion": 1,
+  "timeZone": "Europe/Kaliningrad",
+  "distanceMethod": "rounded great-circle distance; not driving distance or duration",
+  "maxRadiusKm": 35,
+  "maxNeighborsPerPlace": 5,
+  "nearby": [
+    {
+      "fromPlaceId": "p1",
+      "places": [
+        {
+          "placeId": "sokolniki-beach",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rudau-melnikovo",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-schaaken",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p2",
+      "places": [
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "filinskaya-bay",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p3",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sokolniki-beach",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p3",
+      "places": [
+        {
+          "placeId": "filinskaya-bay",
+          "distanceKmRounded": 4,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-sinyavino",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p4",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p4",
+      "places": [
+        {
+          "placeId": "lake-sinyavino",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p3",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "filinskaya-bay",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p5",
+      "places": [
+        {
+          "placeId": "p6",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p19",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "svetly-marine-canal-walk",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p14",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p6",
+      "places": [
+        {
+          "placeId": "p5",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p19",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p14",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "svetly-marine-canal-walk",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p7",
+      "places": [
+        {
+          "placeId": "rybachy-pier",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rossitten-forest-trail",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "pilkopa-trail",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 27,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 28,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p8",
+      "places": [
+        {
+          "placeId": "svetly-marine-canal-walk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p5",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p9",
+      "places": [
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-botenen",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schaaken",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p10",
+      "places": [
+        {
+          "placeId": "labiau-brewery-polessk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p11",
+      "places": [
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p28",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "heinrichswalde-slavsk",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p12",
+      "places": [
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-history",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 4,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p13",
+      "places": [
+        {
+          "placeId": "pravdinsk-lava-footbridge",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "domnovo",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p14",
+      "places": [
+        {
+          "placeId": "p19",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p6",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p5",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zinten-water-tower",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kornevka-river",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p15",
+      "places": [
+        {
+          "placeId": "kirha-muehlhausen",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "domnovo",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kornevka-river",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zinten-water-tower",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p16",
+      "places": [
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-shemyakin",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p17",
+      "places": [
+        {
+          "placeId": "linkenhof-vesyoly",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "millenium-tumanovka",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "znamensk-lava-mouth",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p18",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p18",
+      "places": [
+        {
+          "placeId": "znamensk-lava-mouth",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p17",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p19",
+      "places": [
+        {
+          "placeId": "p6",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p14",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p5",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "svetly-marine-canal-walk",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p20",
+      "places": [
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "protochnoye-lake-borovikovo",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p21",
+      "places": [
+        {
+          "placeId": "bolshoe-mohovoe",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zaalau-kamenskoe",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "golovkino-polessky-canal",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "slavsk",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p22",
+      "places": [
+        {
+          "placeId": "patefon-zheleznodorozhny",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p23",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p23",
+      "places": [
+        {
+          "placeId": "patefon-zheleznodorozhny",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p22",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p24",
+      "places": [
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p26",
+      "places": [
+        {
+          "placeId": "semiklyuchye-krasnolesye",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p28",
+      "places": [
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p29",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p29",
+      "places": [
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p28",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p30",
+      "places": [
+        {
+          "placeId": "p18",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "znamensk-lava-mouth",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p17",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p31",
+      "places": [
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "pravdinsk-lava-footbridge",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p32",
+      "places": [
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "p33",
+      "places": [
+        {
+          "placeId": "ozyorsk-hydroelectric-station",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "semiklyuchye-krasnolesye",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "castle-kaymen",
+      "places": [
+        {
+          "placeId": "kirha-botenen",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-botenen",
+      "places": [
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "filinskaya-bay",
+      "places": [
+        {
+          "placeId": "p3",
+          "distanceKmRounded": 4,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-sinyavino",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p4",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "krone-forest-park",
+      "places": [
+        {
+          "placeId": "ashmann-park",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "sokolniki-beach",
+      "places": [
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p1",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rudau-melnikovo",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "ashmann-park",
+      "places": [
+        {
+          "placeId": "krone-forest-park",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "blue-lakes-pribrezhny",
+      "places": [
+        {
+          "placeId": "krone-forest-park",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "shenfliz-lake",
+      "places": [
+        {
+          "placeId": "krone-forest-park",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "ashmann-park",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "pilkopa-trail",
+      "places": [
+        {
+          "placeId": "rybachy-pier",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rossitten-forest-trail",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p7",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kornevka-river",
+      "places": [
+        {
+          "placeId": "zinten-water-tower",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "pravdinsk-lava-footbridge",
+      "places": [
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "domnovo",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "polessk-eagle-bridge",
+      "places": [
+        {
+          "placeId": "labiau-brewery-polessk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p10",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "golovkino-polessky-canal",
+      "places": [
+        {
+          "placeId": "bolshoe-mohovoe",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "rybachy-pier",
+      "places": [
+        {
+          "placeId": "p7",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rossitten-forest-trail",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "pilkopa-trail",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 27,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 28,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "rossitten-forest-trail",
+      "places": [
+        {
+          "placeId": "rybachy-pier",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p7",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "pilkopa-trail",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 27,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 29,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "brachert-cliff-trail",
+      "places": [
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "filinskaya-bay",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p3",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-sinyavino",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "zabava-river-mouth",
+      "places": [
+        {
+          "placeId": "sokolniki-beach",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p1",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rudau-melnikovo",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "svetly-marine-canal-walk",
+      "places": [
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p5",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "znamensk-lava-mouth",
+      "places": [
+        {
+          "placeId": "p18",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p17",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "lake-sinyavino",
+      "places": [
+        {
+          "placeId": "p4",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p3",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "filinskaya-bay",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "zinten-water-tower",
+      "places": [
+        {
+          "placeId": "kornevka-river",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 19,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-gross-legitten",
+      "places": [
+        {
+          "placeId": "p10",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "labiau-brewery-polessk",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "labiau-brewery-polessk",
+      "places": [
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p10",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "millenium-tumanovka",
+      "places": [
+        {
+          "placeId": "linkenhof-vesyoly",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p17",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "linkenhof-vesyoly",
+      "places": [
+        {
+          "placeId": "millenium-tumanovka",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p17",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "semiklyuchye-krasnolesye",
+      "places": [
+        {
+          "placeId": "p26",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "rybnoye-lake-lesistoye",
+      "places": [
+        {
+          "placeId": "protochnoye-lake-borovikovo",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p20",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "protochnoye-lake-borovikovo",
+      "places": [
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p20",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "dozor-hill-vishtynets",
+      "places": [
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "protochnoye-lake-borovikovo",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p26",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "ozyorsk-hydroelectric-station",
+      "places": [
+        {
+          "placeId": "p33",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "semiklyuchye-krasnolesye",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "sheshupe-dam-krasnoznamensk",
+      "places": [
+        {
+          "placeId": "krasnoznamensk-local-museum",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dobrovolsk-water-tower",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p29",
+          "distanceKmRounded": 25,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 31,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 31,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "krasnoznamensk-local-museum",
+      "places": [
+        {
+          "placeId": "sheshupe-dam-krasnoznamensk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dobrovolsk-water-tower",
+          "distanceKmRounded": 19,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p29",
+          "distanceKmRounded": 25,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 31,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 31,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "dobrovolsk-water-tower",
+      "places": [
+        {
+          "placeId": "nesterov-water-tower",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "krasnoznamensk-local-museum",
+          "distanceKmRounded": 19,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sheshupe-dam-krasnoznamensk",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-shemyakin",
+          "distanceKmRounded": 26,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "chernyakhovsk-gorodskaya-dolina",
+      "places": [
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-history",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "chernyakhovsk-gorbaty-bridge",
+      "places": [
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-history",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "nesterov-water-tower",
+      "places": [
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dobrovolsk-water-tower",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p20",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "gusev-pissa-riverside",
+      "places": [
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-shemyakin",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "gusev-ivanov-museum",
+      "places": [
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-shemyakin",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "rudau-melnikovo",
+      "places": [
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sokolniki-beach",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p1",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-schaaken",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "domnovo",
+      "places": [
+        {
+          "placeId": "pravdinsk-lava-footbridge",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p15",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-muehlhausen",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 20,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-arnau",
+      "places": [
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "bolshoe-mohovoe",
+      "places": [
+        {
+          "placeId": "golovkino-polessky-canal",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "waldwinkel-school",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p21",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "slavsk",
+          "distanceKmRounded": 19,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "brandenburg-ushakovo",
+      "places": [
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "svetly-marine-canal-walk",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "castle-neuhausen",
+      "places": [
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "ashmann-park",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "castle-schaaken",
+      "places": [
+        {
+          "placeId": "kirha-schaaken",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p1",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rudau-melnikovo",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "castle-waldau",
+      "places": [
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-heiligenwalde",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "druzhba",
+      "places": [
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "georgenburg-stud",
+      "places": [
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-history",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 4,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "heinrichswalde-slavsk",
+      "places": [
+        {
+          "placeId": "slavsk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kaukehmen-yasnoe",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kaukehmen-yasnoe",
+      "places": [
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "heinrichswalde-slavsk",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "slavsk",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-alt-lappienen",
+      "places": [
+        {
+          "placeId": "kaukehmen-yasnoe",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mysovka",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "bolshoe-mohovoe",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "golovkino-polessky-canal",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "slavsk",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-heiligenwalde",
+      "places": [
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "millenium-tumanovka",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "linkenhof-vesyoly",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-kumehnen",
+      "places": [
+        {
+          "placeId": "p2",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brachert-cliff-trail",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zabava-river-mouth",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sokolniki-beach",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p8",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-muehlhausen",
+      "places": [
+        {
+          "placeId": "kirha-tarau",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p15",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "domnovo",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 21,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-powunden",
+      "places": [
+        {
+          "placeId": "castle-schaaken",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rudau-melnikovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schaaken",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p1",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-schaaken",
+      "places": [
+        {
+          "placeId": "castle-schaaken",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-powunden",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-schoenwalde",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-schoenwalde",
+      "places": [
+        {
+          "placeId": "castle-neuhausen",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-waldau",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-arnau",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-botenen",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "castle-kaymen",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "kirha-tarau",
+      "places": [
+        {
+          "placeId": "kirha-muehlhausen",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "shenfliz-lake",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mushkino-safari",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "lake-marinovo",
+      "places": [
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "protochnoye-lake-borovikovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p26",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "mazur-lock1-museum",
+      "places": [
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p31",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p30",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p13",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "museum-chistye-prudy",
+      "places": [
+        {
+          "placeId": "p26",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "lake-marinovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "semiklyuchye-krasnolesye",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "dozor-hill-vishtynets",
+          "distanceKmRounded": 8,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rybnoye-lake-lesistoye",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "mysovka",
+      "places": [
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kaukehmen-yasnoe",
+          "distanceKmRounded": 18,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "pilkopa-trail",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "golovkino-polessky-canal",
+          "distanceKmRounded": 24,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "bolshoe-mohovoe",
+          "distanceKmRounded": 26,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "neman",
+      "places": [
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p28",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p29",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "slavsk",
+      "places": [
+        {
+          "placeId": "heinrichswalde-slavsk",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kaukehmen-yasnoe",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-alt-lappienen",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "trakehnen-yasnaya-polyana",
+      "places": [
+        {
+          "placeId": "nesterov-water-tower",
+          "distanceKmRounded": 11,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 15,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "waldwinkel-school",
+      "places": [
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "labiau-brewery-polessk",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p10",
+          "distanceKmRounded": 9,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "golovkino-polessky-canal",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "rinderort-lighthouse",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "zaalau-kamenskoe",
+      "places": [
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 17,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "sovetsk-history",
+      "places": [
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p28",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "tilsit-ragnit-cheese",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "heinrichswalde-slavsk",
+          "distanceKmRounded": 14,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "chernyakhovsk-history",
+      "places": [
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "insterburg-castle",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "tilsit-ragnit-cheese",
+      "places": [
+        {
+          "placeId": "p28",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "neman",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p29",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "sovetsk-history",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p11",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "insterburg-castle",
+      "places": [
+        {
+          "placeId": "chernyakhovsk-gorbaty-bridge",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-history",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "chernyakhovsk-gorodskaya-dolina",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p12",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "georgenburg-stud",
+          "distanceKmRounded": 3,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "rinderort-lighthouse",
+      "places": [
+        {
+          "placeId": "p10",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "polessk-eagle-bridge",
+          "distanceKmRounded": 5,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "labiau-brewery-polessk",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kirha-gross-legitten",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p9",
+          "distanceKmRounded": 10,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "gusev-shemyakin",
+      "places": [
+        {
+          "placeId": "gusev-ivanov-museum",
+          "distanceKmRounded": 1,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p16",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "gusev-pissa-riverside",
+          "distanceKmRounded": 2,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "trakehnen-yasnaya-polyana",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "museum-chistye-prudy",
+          "distanceKmRounded": 23,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "patefon-zheleznodorozhny",
+      "places": [
+        {
+          "placeId": "p22",
+          "distanceKmRounded": 0,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p23",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "p32",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "druzhba",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "mazur-lock1-museum",
+          "distanceKmRounded": 16,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    },
+    {
+      "fromPlaceId": "mushkino-safari",
+      "places": [
+        {
+          "placeId": "p24",
+          "distanceKmRounded": 6,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "brandenburg-ushakovo",
+          "distanceKmRounded": 7,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "kornevka-river",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "zinten-water-tower",
+          "distanceKmRounded": 12,
+          "usesApproximateCoordinates": false,
+          "usesUnspecifiedPrecision": false
+        },
+        {
+          "placeId": "blue-lakes-pribrezhny",
+          "distanceKmRounded": 13,
+          "usesApproximateCoordinates": true,
+          "usesUnspecifiedPrecision": false
+        }
+      ]
+    }
+  ]
+}
